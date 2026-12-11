@@ -327,6 +327,41 @@ h1 em {
   height: auto;
   display: block;
 }
+.phase-comparison {
+  position: relative;
+  overflow: hidden;
+}
+.phase-comparison .night-half {
+  position: absolute;
+  inset: 0;
+  clip-path: inset(0 0 0 50%);
+}
+.phase-comparison::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 1px;
+  background: #ffffff70;
+}
+.phase-label {
+  position: absolute;
+  bottom: 16px;
+  padding: 8px 12px;
+  border: 1px solid #ffffff30;
+  border-radius: 6px;
+  background: #101510ed;
+  color: #e8edde;
+  font-size: 0.875rem;
+  line-height: 1.2;
+}
+.day-label {
+  left: 16px;
+}
+.night-label {
+  right: 16px;
+}
 .image-caption {
   text-align: center;
   color: #75816f;

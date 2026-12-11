@@ -18,8 +18,11 @@ export const content = {
     productTitle: 'Tu racconti. Il mondo prende vita.',
     master: 'Vista Master',
     player: 'Vista giocatori',
-    previewAlt: 'Schermata reale della campagna dimostrativa di GitRealms',
-    caption: 'Una campagna dimostrativa. Le tue avventure restano tue.',
+    previewAlt: 'Daggerford in GitRealms',
+    day: 'Giorno',
+    night: 'Notte',
+    caption:
+      'Daggerford, al vostro tavolo. Vista giocatori: confronto delle varianti giorno e notte.',
     featureLabel: 'LA REGIA RESTA A TE',
     featureHeading: 'Uno schermo in più.\nTutto il vostro immaginario.',
     features: [
@@ -110,8 +113,10 @@ export const content = {
     productTitle: 'You tell the story. The world comes alive.',
     master: 'GM view',
     player: 'Player view',
-    previewAlt: 'Actual screenshot of the GitRealms demo campaign',
-    caption: 'A demo campaign. Your adventures stay yours.',
+    previewAlt: 'Daggerford in GitRealms',
+    day: 'Day',
+    night: 'Night',
+    caption: 'Daggerford, around your table. Player view compares the day and night variants.',
     featureLabel: 'YOU DIRECT THE ADVENTURE',
     featureHeading: 'One more screen.\nAll your imagination.',
     features: [
