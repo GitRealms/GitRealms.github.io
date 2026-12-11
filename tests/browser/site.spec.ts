@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test';
+import { site } from '../../src/config.ts';
 
 test('static Italian and English pages, keyboard view tabs and FAQ work', async ({ page }) => {
   const errors: string[] = [];
@@ -10,12 +11,23 @@ test('static Italian and English pages, keyboard view tabs and FAQ work', async 
   await page.keyboard.press('ArrowRight');
   await expect(page.locator('#player-tab')).toHaveAttribute('aria-selected', 'true');
   await expect(page.locator('#player-preview')).toBeVisible();
+  await expect(page.locator('.day-label')).toHaveText('Giorno');
+  await expect(page.locator('.night-label')).toHaveText('Notte');
+  const day = page.locator('#player-preview img').first();
+  const night = page.locator('#player-preview .night-half');
+  await expect(day).toHaveJSProperty('naturalWidth', 1440);
+  await expect(night).toHaveJSProperty('naturalWidth', 1440);
+  expect(await day.boundingBox()).toEqual(await night.boundingBox());
+  await expect(night).toHaveCSS('clip-path', 'inset(0px 0px 0px 50%)');
   await page.locator('.faq summary').first().click();
   await expect(page.locator('.faq details').first()).toHaveAttribute('open', '');
   await page.locator('.header-right [lang=en]').click();
   await expect(page).toHaveURL(/\/en\/$/);
   await expect(page.locator('html')).toHaveAttribute('lang', 'en');
   await expect(page.locator('h1')).toContainText('Your world.');
+  await page.locator('#player-tab').click();
+  await expect(page.locator('.day-label')).toHaveText('Day');
+  await expect(page.locator('.night-label')).toHaveText('Night');
   await expect(page.locator('a.button.primary').first()).toHaveAttribute('href', '/app/');
   await expect(page.locator('.product-frame img').first()).toHaveJSProperty('naturalWidth', 1440);
   await page.screenshot({ path: 'test-results/site-desktop.png', fullPage: true });
@@ -62,21 +74,21 @@ test('embedded PWA loads its assets under /app and its offline cache leaves the 
   context,
 }) => {
   await page.goto('/app/');
-  await expect(page.locator('#app-version')).toHaveText('v0.0.1');
+  await expect(page.locator('#app-version')).toHaveText(site.appRelease);
   await page.locator('#welcome [data-action=demo]').click();
   await expect(page.locator('#save-status')).toContainText('Salvato nel browser');
   await page.evaluate(async () => {
     await navigator.serviceWorker.ready;
   });
   await page.reload();
-  await expect(page.locator('#app-version')).toHaveText('v0.0.1');
+  await expect(page.locator('#app-version')).toHaveText(site.appRelease);
   const scope = await page.evaluate(
     async () => (await navigator.serviceWorker.getRegistration())?.scope,
   );
   expect(scope).toBe('http://localhost:4175/app/');
   await context.setOffline(true);
   await page.reload();
-  await expect(page.locator('#app-version')).toHaveText('v0.0.1');
+  await expect(page.locator('#app-version')).toHaveText(site.appRelease);
   await context.setOffline(false);
   await page.goto('/en/');
   await expect(page.locator('h1')).toContainText('Your world.');
