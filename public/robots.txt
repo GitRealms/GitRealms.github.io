@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gitrealms.github.io/sitemap.xml

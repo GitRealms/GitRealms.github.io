@@ -1,0 +1,9 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+.software/
+.DS_Store
+
+/index.html
+/en/index.html

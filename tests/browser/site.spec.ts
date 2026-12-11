@@ -1,0 +1,84 @@
+import { test, expect } from '@playwright/test';
+
+test('static Italian and English pages, keyboard view tabs and FAQ work', async ({ page }) => {
+  const errors: string[] = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.goto('/');
+  await expect(page.locator('h1')).toContainText('Il tuo mondo.');
+  await expect(page.locator('#master-preview')).toBeVisible();
+  await page.locator('#master-tab').focus();
+  await page.keyboard.press('ArrowRight');
+  await expect(page.locator('#player-tab')).toHaveAttribute('aria-selected', 'true');
+  await expect(page.locator('#player-preview')).toBeVisible();
+  await page.locator('.faq summary').first().click();
+  await expect(page.locator('.faq details').first()).toHaveAttribute('open', '');
+  await page.locator('.header-right [lang=en]').click();
+  await expect(page).toHaveURL(/\/en\/$/);
+  await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+  await expect(page.locator('h1')).toContainText('Your world.');
+  await expect(page.locator('a.button.primary').first()).toHaveAttribute('href', '/app/');
+  await expect(page.locator('.product-frame img').first()).toHaveJSProperty('naturalWidth', 1440);
+  await page.screenshot({ path: 'test-results/site-desktop.png', fullPage: true });
+  expect(errors).toEqual([]);
+});
+
+test('mobile navigation and both languages fit without horizontal overflow', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/');
+  await page.locator('.menu-toggle').click();
+  await expect(page.locator('#navigation')).toBeVisible();
+  await page.locator('#navigation a[href="#how"]').click();
+  await expect(page.locator('.menu-toggle')).toHaveAttribute('aria-expanded', 'false');
+  for (const path of ['/', '/en/']) {
+    await page.goto(path);
+    const layout = await page.evaluate(() => ({
+      width: innerWidth,
+      scroll: document.documentElement.scrollWidth,
+      overflow: [...document.querySelectorAll('body *')]
+        .map((e) => ({ tag: e.tagName, cls: e.className, right: e.getBoundingClientRect().right }))
+        .filter((e) => e.right > innerWidth + 1)
+        .slice(0, 8),
+    }));
+    await page.screenshot({
+      path: `test-results/mobile-${path === '/' ? 'it' : 'en'}.png`,
+      fullPage: true,
+    });
+    expect(layout.scroll <= layout.width, JSON.stringify(layout)).toBe(true);
+  }
+  await page.screenshot({ path: 'test-results/site-mobile.png', fullPage: true });
+});
+
+test('the website remains readable with JavaScript disabled', async ({ browser }) => {
+  const context = await browser.newContext({ javaScriptEnabled: false });
+  const page = await context.newPage();
+  await page.goto('http://localhost:4175/en/');
+  await expect(page.locator('h1')).toContainText('Your world.');
+  await expect(page.locator('.faq summary').first()).toBeVisible();
+  await context.close();
+});
+
+test('embedded PWA loads its assets under /app and its offline cache leaves the website intact', async ({
+  page,
+  context,
+}) => {
+  await page.goto('/app/');
+  await expect(page.locator('#app-version')).toHaveText('v0.0.1');
+  await page.locator('#welcome [data-action=demo]').click();
+  await expect(page.locator('#save-status')).toContainText('Salvato nel browser');
+  await page.evaluate(async () => {
+    await navigator.serviceWorker.ready;
+  });
+  await page.reload();
+  await expect(page.locator('#app-version')).toHaveText('v0.0.1');
+  const scope = await page.evaluate(
+    async () => (await navigator.serviceWorker.getRegistration())?.scope,
+  );
+  expect(scope).toBe('http://localhost:4175/app/');
+  await context.setOffline(true);
+  await page.reload();
+  await expect(page.locator('#app-version')).toHaveText('v0.0.1');
+  await context.setOffline(false);
+  await page.goto('/en/');
+  await expect(page.locator('h1')).toContainText('Your world.');
+  expect(await page.evaluate(() => navigator.serviceWorker.controller)).toBeNull();
+});
