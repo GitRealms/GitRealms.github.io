@@ -4,6 +4,6 @@ export const site = {
   organization: 'https://github.com/GitRealms',
   appPath: '/app/',
   appRelease: 'v0.0.1',
-  donateUrl: '',
+  donateUrl: 'https://ko-fi.com/gitrealms',
 } as const;
 export type Language = 'it' | 'en';
