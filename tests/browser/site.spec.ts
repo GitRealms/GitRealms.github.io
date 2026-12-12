@@ -1,11 +1,19 @@
 import { test, expect } from '@playwright/test';
-import { site } from '../../src/config.ts';
+import { site, sourceZip } from '../../src/config.ts';
 
 test('static Italian and English pages, keyboard view tabs and FAQ work', async ({ page }) => {
   const errors: string[] = [];
   page.on('pageerror', (e) => errors.push(e.message));
   await page.goto('/');
   await expect(page.locator('h1')).toContainText('Il tuo mondo.');
+  await expect(page.locator('.purpose')).toContainText('Baldur’s Gate II');
+  await page.locator('#navigation a[href="#installation"]').click();
+  await expect(page.locator('#installation h2')).toContainText('Non serve essere programmatori.');
+  await expect(page.locator('.local-install pre')).toHaveText('npm install\nnpm run dev');
+  await expect(
+    page.getByRole('link', { name: `Scarica ZIP · ${site.appRelease}` }),
+  ).toHaveAttribute('href', sourceZip);
+  await expect(page.locator('.recommended a.button')).toHaveAttribute('href', '/app/');
   await expect(page.locator('#master-preview')).toBeVisible();
   await page.locator('#master-tab').focus();
   await page.keyboard.press('ArrowRight');
@@ -25,6 +33,11 @@ test('static Italian and English pages, keyboard view tabs and FAQ work', async 
   await expect(page).toHaveURL(/\/en\/$/);
   await expect(page.locator('html')).toHaveAttribute('lang', 'en');
   await expect(page.locator('h1')).toContainText('Your world.');
+  await expect(page.locator('.purpose')).toContainText('Baldur’s Gate II');
+  await expect(page.locator('#installation h2')).toContainText('No programming skills needed.');
+  await expect(
+    page.getByRole('link', { name: `Download ZIP · ${site.appRelease}` }),
+  ).toHaveAttribute('href', sourceZip);
   await page.locator('#player-tab').click();
   await expect(page.locator('.day-label')).toHaveText('Day');
   await expect(page.locator('.night-label')).toHaveText('Night');
@@ -65,6 +78,10 @@ test('the website remains readable with JavaScript disabled', async ({ browser }
   const page = await context.newPage();
   await page.goto('http://localhost:4175/en/');
   await expect(page.locator('h1')).toContainText('Your world.');
+  await expect(page.locator('#installation pre')).toHaveText('npm install\nnpm run dev');
+  await expect(
+    page.getByRole('link', { name: `Download ZIP · ${site.appRelease}` }),
+  ).toHaveAttribute('href', sourceZip);
   await expect(page.locator('.faq summary').first()).toBeVisible();
   await context.close();
 });

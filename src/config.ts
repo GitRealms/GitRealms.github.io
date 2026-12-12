@@ -3,7 +3,9 @@ export const site = {
   repository: 'https://github.com/GitRealms/Git-Realms',
   organization: 'https://github.com/GitRealms',
   appPath: '/app/',
-  appRelease: 'v0.0.4',
+  appRelease: 'v0.0.5',
   donateUrl: 'https://ko-fi.com/gitrealms',
 } as const;
 export type Language = 'it' | 'en';
+
+export const sourceZip = `${site.repository}/archive/refs/tags/${site.appRelease}.zip`;
