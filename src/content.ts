@@ -24,11 +24,13 @@ export const content = {
     productTitle: 'Tu racconti. Il mondo prende vita.',
     master: 'Vista Master',
     player: 'Vista giocatori',
-    previewAlt: 'Daggerford in GitRealms',
+    previewAlt: 'Le rovine di Valdombra in GitRealms',
+    masterLegend: ['Rosa: passaggi segreti', 'Rosso: trappole', 'Aree scure: nebbia da rivelare'],
+    playerLegend: 'Solo ciò che il Master rivela. Giorno a sinistra, notte a destra.',
     day: 'Giorno',
     night: 'Notte',
     caption:
-      'Daggerford, al vostro tavolo. Vista giocatori: confronto delle varianti giorno e notte.',
+      'Una scena dimostrativa tra rovine, caverne e spazi all’aperto. Porte, trappole e nebbia sono gestite nell’app.',
     featureLabel: 'LA REGIA RESTA A TE',
     featureHeading: 'Uno schermo in più.\nTutto il vostro immaginario.',
     features: [
@@ -182,10 +184,13 @@ export const content = {
     productTitle: 'You tell the story. The world comes alive.',
     master: 'GM view',
     player: 'Player view',
-    previewAlt: 'Daggerford in GitRealms',
+    previewAlt: 'The Ruins of Valdombra in GitRealms',
+    masterLegend: ['Pink: secret passages', 'Red: traps', 'Dark areas: fog to reveal'],
+    playerLegend: 'Only what the GM reveals. Day on the left, night on the right.',
     day: 'Day',
     night: 'Night',
-    caption: 'Daggerford, around your table. Player view compares the day and night variants.',
+    caption:
+      'A demo scene combining ruins, caves and outdoor areas. Doors, traps and fog are controlled in the app.',
     featureLabel: 'YOU DIRECT THE ADVENTURE',
     featureHeading: 'One more screen.\nAll your imagination.',
     features: [

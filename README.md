@@ -43,9 +43,9 @@ Imposta un URL HTTPS in `donateUrl` per attivare il pulsante di sostegno. Finch�
 
 Il logo fantasy originale e le icone sono riutilizzati senza modificarli. L'icona `public/assets/icon-512.png` è disponibile anche per il profilo dell'organizzazione GitHub; l'avatar si aggiorna dalle impostazioni dell'organizzazione con un account owner.
 
-Gli screenshot mostrano la mappa di Daggerford creata dal progetto, con appunti e pin dimostrativi. La vista giocatori affianca metà dello screenshot diurno e metà di quello notturno tramite CSS: è un confronto delle varianti, non uno schermo diviso durante il gioco.
+Gli screenshot mostrano le rovine di Valdombra: una mappa originale giorno/notte con dungeon, caverne e spazi all’aperto. Porte segrete, trappole, nebbia e appunti dimostrativi sono renderizzati dalla PWA reale. La console Master ha screenshot distinti in italiano e inglese. La vista giocatori affianca metà dello screenshot diurno e metà di quello notturno tramite CSS: è un confronto delle varianti, non uno schermo diviso durante il gioco.
 
-Per aggiornarli, avvia la PWA locale su `http://localhost:4173` ed esegui `node scripts/capture-demo.mjs /percorso/a/daggerford/maps`. Lo script legge esclusivamente `01_daggerford_giorno.png` e `01_daggerford_notte.png`: non importa metadati o appunti della campagna e non modifica i file originali. Nel repository vengono pubblicati solo gli screenshot ottimizzati.
+Le mappe sorgente sono in `demo/maps/`. Dopo aver compilato sito e PWA come sopra, avvia `npm run preview` ed esegui `node scripts/capture-dungeon.mjs` in un secondo terminale. Lo script crea una campagna dimostrativa in un contesto browser isolato, verifica che porte e trappole nascoste restino private e salva gli screenshot JPEG in `public/assets/`. Le anteprime PNG e lo ZIP importabile vengono salvati in `output/previews/`, esclusa da Git. Non legge né modifica campagne personali. Vedi [demo/README.md](demo/README.md).
 
 ## Licenza
 

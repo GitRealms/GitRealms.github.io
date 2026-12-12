@@ -14,8 +14,8 @@ test('both languages have static content, matching SEO links and a real app entr
     assert.ok(html.includes('href="/app/"'));
     assert.equal(html.includes('href="#"'), false);
     assert.ok(html.includes(site.repository));
-    assert.ok(html.includes('/assets/master-daggerford.jpg'));
-    assert.ok(html.includes('/assets/player-daggerford-day.jpg'));
+    assert.ok(html.includes(`/assets/master-valdombra-${language}.jpg`));
+    assert.ok(html.includes('/assets/player-valdombra-day.jpg'));
     assert.equal(html.includes('undefined'), false);
   }
 });

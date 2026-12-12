@@ -15,6 +15,14 @@ test('static Italian and English pages, keyboard view tabs and FAQ work', async 
   ).toHaveAttribute('href', sourceZip);
   await expect(page.locator('.recommended a.button')).toHaveAttribute('href', '/app/');
   await expect(page.locator('#master-preview')).toBeVisible();
+  await expect(page.locator('#master-preview img')).toHaveAttribute(
+    'src',
+    '/assets/master-valdombra-it.jpg',
+  );
+  await expect(page.locator('#master-preview .preview-legend')).toContainText(
+    'Rosa: passaggi segreti',
+  );
+  await page.locator('.product').screenshot({ path: 'test-results/home-master.png' });
   await page.locator('#master-tab').focus();
   await page.keyboard.press('ArrowRight');
   await expect(page.locator('#player-tab')).toHaveAttribute('aria-selected', 'true');
@@ -23,16 +31,28 @@ test('static Italian and English pages, keyboard view tabs and FAQ work', async 
   await expect(page.locator('.night-label')).toHaveText('Notte');
   const day = page.locator('#player-preview img').first();
   const night = page.locator('#player-preview .night-half');
-  await expect(day).toHaveJSProperty('naturalWidth', 1440);
-  await expect(night).toHaveJSProperty('naturalWidth', 1440);
-  expect(await day.boundingBox()).toEqual(await night.boundingBox());
+  await expect(day).toHaveJSProperty('naturalWidth', 1600);
+  await expect(night).toHaveJSProperty('naturalWidth', 1600);
+  // Read both rectangles in the same frame: smooth anchor scrolling moves the viewport.
+  const boxes = await page.locator('#player-preview').evaluate((panel) =>
+    [...panel.querySelectorAll('img')].map((image) => {
+      const { x, y, width, height } = image.getBoundingClientRect();
+      return { x, y, width, height };
+    }),
+  );
+  expect(boxes[0]).toEqual(boxes[1]);
   await expect(night).toHaveCSS('clip-path', 'inset(0px 0px 0px 50%)');
+  await page.locator('.product').screenshot({ path: 'test-results/home-player.png' });
   await page.locator('.faq summary').first().click();
   await expect(page.locator('.faq details').first()).toHaveAttribute('open', '');
   await page.locator('.header-right [lang=en]').click();
   await expect(page).toHaveURL(/\/en\/$/);
   await expect(page.locator('html')).toHaveAttribute('lang', 'en');
   await expect(page.locator('h1')).toContainText('Your world.');
+  await expect(page.locator('#master-preview img')).toHaveAttribute(
+    'src',
+    '/assets/master-valdombra-en.jpg',
+  );
   await expect(page.locator('.purpose')).toContainText('Baldur’s Gate II');
   await expect(page.locator('#installation h2')).toContainText('No programming skills needed.');
   await expect(
@@ -42,7 +62,7 @@ test('static Italian and English pages, keyboard view tabs and FAQ work', async 
   await expect(page.locator('.day-label')).toHaveText('Day');
   await expect(page.locator('.night-label')).toHaveText('Night');
   await expect(page.locator('a.button.primary').first()).toHaveAttribute('href', '/app/');
-  await expect(page.locator('.product-frame img').first()).toHaveJSProperty('naturalWidth', 1440);
+  await expect(page.locator('.product-frame img').first()).toHaveJSProperty('naturalWidth', 1600);
   await page.screenshot({ path: 'test-results/site-desktop.png', fullPage: true });
   expect(errors).toEqual([]);
 });
@@ -78,6 +98,10 @@ test('the website remains readable with JavaScript disabled', async ({ browser }
   const page = await context.newPage();
   await page.goto('http://localhost:4175/en/');
   await expect(page.locator('h1')).toContainText('Your world.');
+  await expect(page.locator('#master-preview img')).toHaveAttribute(
+    'src',
+    '/assets/master-valdombra-en.jpg',
+  );
   await expect(page.locator('#installation pre')).toHaveText('npm install\nnpm run dev');
   await expect(
     page.getByRole('link', { name: `Download ZIP · ${site.appRelease}` }),
@@ -109,5 +133,9 @@ test('embedded PWA loads its assets under /app and its offline cache leaves the 
   await context.setOffline(false);
   await page.goto('/en/');
   await expect(page.locator('h1')).toContainText('Your world.');
+  await expect(page.locator('#master-preview img')).toHaveAttribute(
+    'src',
+    '/assets/master-valdombra-en.jpg',
+  );
   expect(await page.evaluate(() => navigator.serviceWorker.controller)).toBeNull();
 });
