@@ -93,7 +93,7 @@ summary {
 }
 nav {
   display: flex;
-  gap: 32px;
+  gap: 24px;
 }
 nav a,
 .github-link {
@@ -256,6 +256,92 @@ h1 em {
 .product {
   padding-top: 10px;
 }
+.purpose {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  padding-block: 0 90px;
+}
+.purpose-copy p,
+.installation-intro,
+.install-card > p {
+  color: #9baa96;
+  line-height: 1.85;
+  font-size: 0.94rem;
+}
+.purpose-copy p:last-child {
+  margin-bottom: 0;
+}
+.purpose h2 {
+  font-size: clamp(30px, 3.2vw, 44px);
+}
+.installation {
+  padding-block: 100px 0;
+}
+.installation-intro {
+  max-width: 650px;
+  margin-bottom: 35px;
+}
+.installation-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+.install-card {
+  min-width: 0;
+  padding: 32px;
+  border: 1px solid #ffffff20;
+  border-radius: 10px;
+}
+.install-card.recommended {
+  border-color: #c6f34a50;
+  background: #c6f34a06;
+}
+.install-card > .eyebrow {
+  color: #c6f34a;
+  font-size: 0.75rem;
+}
+.install-card h3 {
+  font-size: 30px;
+  margin-bottom: 22px;
+}
+.install-card h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 8px;
+}
+.install-card .steps li {
+  padding-left: 36px;
+  margin-bottom: 24px;
+}
+.install-card .steps li:before {
+  top: 0;
+}
+.install-card .steps p {
+  max-width: none;
+}
+.install-card .button {
+  margin-top: 28px;
+}
+.install-card > .setup-note,
+.install-card > .zip-note {
+  font-size: 0.82rem;
+  color: #8e9c88;
+  margin: 20px 0 0;
+}
+.local-install pre {
+  padding: 18px;
+  border-radius: 6px;
+  background: #080e08;
+  color: #d3ec9f;
+  font-size: 0.9rem;
+  line-height: 1.8;
+  overflow-x: auto;
+}
+.local-install > .text-link {
+  margin-top: 18px;
+}
 .section-top {
   display: flex;
   gap: 24px;
@@ -367,6 +453,35 @@ h1 em {
   color: #75816f;
   font-size: 0.76rem;
   margin: 18px 0 0;
+}
+.preview-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  padding: 18px 20px;
+  margin: 0;
+  color: #b7c0b4;
+  font-size: 0.82rem;
+  line-height: 1.6;
+  border-top: 1px solid #ffffff16;
+}
+.preview-legend span {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+}
+.preview-legend i {
+  width: 9px;
+  height: 9px;
+  border: 1px solid #ffffff45;
+  border-radius: 2px;
+  background: #394237;
+}
+.preview-legend .legend-0 {
+  background: #e879f9;
+}
+.preview-legend .legend-1 {
+  background: #f06565;
 }
 .features {
   padding-block: 120px;
@@ -579,7 +694,8 @@ h2 {
     gap: 18px;
   }
   .how-grid,
-  .project {
+  .project,
+  .purpose {
     gap: 55px;
   }
   .hero-emblem img {
@@ -693,9 +809,24 @@ h2 {
     padding-block: 70px;
   }
   .how-grid,
-  .project {
+  .project,
+  .purpose,
+  .installation-grid {
     grid-template-columns: 1fr;
     gap: 40px;
+  }
+  .purpose {
+    padding-bottom: 60px;
+    gap: 12px;
+  }
+  .installation {
+    padding-top: 70px;
+  }
+  .installation-grid {
+    gap: 20px;
+  }
+  .install-card {
+    padding: 24px;
   }
   .install-note {
     max-width: 100%;

@@ -4,25 +4,33 @@ export const content = {
     description:
       'Una plancia gratuita e open source per giocare di ruolo dal vivo. Mappe sulla TV, miniature fisiche e nebbia gestita dal Master. Anche offline.',
     skip: 'Vai al contenuto',
-    nav: ['Il tavolo', 'Come funziona', 'Il progetto'],
+    nav: ['Il tavolo', 'Come funziona', 'Installazione', 'Il progetto'],
     menu: 'Apri il menu',
     eyebrow: 'PER CHI SI RITROVA AL TAVOLO',
     heading: 'Il tuo mondo.',
     emphasis: 'Al vostro tavolo.',
     intro:
-      'Mappe su uno schermo. Miniature vere. Una plancia per dare spazio alla tua avventura, senza perdere il piacere di giocare insieme.',
+      'La tua campagna di carta, dadi e miniature prende vita su una mappa. Il Master guida l’esplorazione, il gruppo continua a giocare attorno allo stesso tavolo.',
     open: 'Apri GitRealms',
     source: 'Esplora il codice',
     note: 'Gratuito. Open source. Anche offline.',
+    purposeLabel: 'DAL GIOCO SU CARTA A UN MONDO DA ESPLORARE',
+    purposeHeading: 'L’atmosfera di Baldur’s Gate II.\nLa libertà del vostro tavolo.',
+    purposeBody:
+      'GitRealms nasce da una campagna giocata su carta e dal desiderio di darle una dimensione visiva ispirata all’esplorazione di Baldur’s Gate II: scoprire la mappa poco alla volta, aprire una porta e vedere cosa c’è oltre, passare dal giorno alla notte.',
+    purposePrinciple:
+      'Il gioco di ruolo resta nelle vostre mani. Il Master racconta, interpreta e decide cosa rivelare; i giocatori tirano dadi e muovono miniature vere. Lo schermo accompagna la partita: regole, combattimenti e scelte continuano a essere gestiti dalle persone al tavolo.',
     productLabel: 'IL TAVOLO DEL MASTER',
     productTitle: 'Tu racconti. Il mondo prende vita.',
     master: 'Vista Master',
     player: 'Vista giocatori',
-    previewAlt: 'Daggerford in GitRealms',
+    previewAlt: 'Le rovine di Valdombra in GitRealms',
+    masterLegend: ['Rosa: passaggi segreti', 'Rosso: trappole', 'Aree scure: nebbia da rivelare'],
+    playerLegend: 'Solo ciò che il Master rivela. Giorno a sinistra, notte a destra.',
     day: 'Giorno',
     night: 'Notte',
     caption:
-      'Daggerford, al vostro tavolo. Vista giocatori: confronto delle varianti giorno e notte.',
+      'Una scena dimostrativa tra rovine, caverne e spazi all’aperto. Porte, trappole e nebbia sono gestite nell’app.',
     featureLabel: 'LA REGIA RESTA A TE',
     featureHeading: 'Uno schermo in più.\nTutto il vostro immaginario.',
     features: [
@@ -57,6 +65,63 @@ export const content = {
     ],
     install:
       'Installa la PWA dal browser per riaprirla anche offline, dopo il primo caricamento. Per l’accesso diretto alle cartelle usa Chrome, Edge o Brave su desktop.',
+    installation: {
+      label: 'POCHI PASSI, NESSUN CODICE DA SCRIVERE',
+      heading: 'Pronto a giocare.\nNon serve essere programmatori.',
+      intro:
+        'Puoi usare subito l’app pronta dal browser, oppure avviarla da una cartella sul tuo computer. Scegli il percorso che preferisci.',
+      recommended: 'IL MODO PIÙ SEMPLICE',
+      browserHeading: 'Installa dal browser',
+      browserSteps: [
+        [
+          'Apri GitRealms',
+          'Usa Chrome o Edge sul computer e apri l’app con il pulsante qui sotto. Non servono Node.js, terminale o un account.',
+        ],
+        [
+          'Installa l’app',
+          'Attendi il caricamento, poi scegli l’icona di installazione nella barra degli indirizzi oppure la voce di installazione nel menu del browser.',
+        ],
+        [
+          'Prepara la tua partita',
+          'Apri l’app dalla sua icona e carica la campagna. Prima di giocare senza rete, riaprila offline sullo stesso computer per verificare che sia tutto pronto.',
+        ],
+      ],
+      browserNote:
+        'La prima apertura richiede Internet. Poi l’app e la campagna già caricata possono funzionare offline. Per lavorare direttamente con le cartelle, usa un browser desktop compatibile e concedi l’accesso quando richiesto. Conserva una copia su disco o uno ZIP della campagna.',
+      localHeading: 'Avvia da una cartella',
+      localIntro:
+        'Bastano Node.js, uno ZIP e due comandi da copiare. Non devi modificare il codice.',
+      localSteps: [
+        {
+          title: 'Installa Node.js',
+          text: 'Scegli un installer LTS, versione 24 o successiva. npm è incluso.',
+          link: 'Scarica Node.js',
+          href: 'https://nodejs.org/en/download',
+        },
+        {
+          title: 'Scarica ed estrai lo ZIP',
+          text: 'Salva i sorgenti della versione indicata qui sotto ed estrai tutto in una cartella.',
+          link: 'Scarica ZIP',
+          href: '',
+        },
+        {
+          title: 'Apri il terminale nella cartella con package.json',
+          text: 'Su Windows: clic destro nella cartella → Apri nel terminale. Su macOS: apri Terminale, scrivi cd seguito da uno spazio, trascina la cartella nella finestra e premi Invio.',
+          link: '',
+          href: '',
+        },
+        {
+          title: 'Copia questi due comandi, uno alla volta',
+          text: 'Il primo prepara l’app e richiede Internet; il secondo la avvia sul tuo computer.',
+          link: '',
+          href: '',
+        },
+      ],
+      commands: 'npm install\nnpm run dev',
+      localNote:
+        'Apri http://localhost:5173 nel browser e lascia il terminale aperto mentre giochi. Per avviarla di nuovo basta npm run dev nella stessa cartella. Questo avvio serve l’app dal computer; per installarla e riaprirla offline usa il percorso dal browser oppure la guida completa.',
+      zipNote: 'ZIP dei sorgenti · Node.js necessario',
+    },
     projectLabel: 'COSTRUITO PER LA PROSSIMA SESSIONE',
     projectHeading: 'Un piccolo progetto.\nUn mondo da condividere.',
     projectBody:
@@ -99,24 +164,33 @@ export const content = {
     description:
       'A free, open-source tabletop RPG companion. Maps on your TV, physical miniatures and fog controlled by the Game Master. Works offline, too.',
     skip: 'Skip to content',
-    nav: ['The table', 'How it works', 'The project'],
+    nav: ['The table', 'How it works', 'Installation', 'The project'],
     menu: 'Open menu',
     eyebrow: 'FOR PEOPLE WHO GATHER AROUND A TABLE',
     heading: 'Your world.',
     emphasis: 'Around your table.',
     intro:
-      'Maps on a screen. Real miniatures. A companion for your next adventure, keeping the joy of playing face to face.',
+      'Bring your pen-and-paper campaign to life on a map, with real dice and miniatures. The GM guides exploration while everyone keeps playing around the same table.',
     open: 'Open GitRealms',
     source: 'Explore the code',
     note: 'Free. Open source. Works offline.',
+    purposeLabel: 'FROM PEN AND PAPER TO A WORLD TO EXPLORE',
+    purposeHeading: 'The atmosphere of Baldur’s Gate II.\nThe freedom of your table.',
+    purposeBody:
+      'GitRealms grew out of a pen-and-paper campaign and a wish to give it a visual dimension inspired by exploration in Baldur’s Gate II: uncover the map a little at a time, open a door to see what lies beyond, and watch day turn into night.',
+    purposePrinciple:
+      'Roleplaying stays in your hands. The GM narrates, plays the characters and decides what to reveal; players roll real dice and move physical miniatures. The screen supports the session: rules, combat and choices are still handled by the people around the table.',
     productLabel: 'THE GAME MASTER’S TABLE',
     productTitle: 'You tell the story. The world comes alive.',
     master: 'GM view',
     player: 'Player view',
-    previewAlt: 'Daggerford in GitRealms',
+    previewAlt: 'The Ruins of Valdombra in GitRealms',
+    masterLegend: ['Pink: secret passages', 'Red: traps', 'Dark areas: fog to reveal'],
+    playerLegend: 'Only what the GM reveals. Day on the left, night on the right.',
     day: 'Day',
     night: 'Night',
-    caption: 'Daggerford, around your table. Player view compares the day and night variants.',
+    caption:
+      'A demo scene combining ruins, caves and outdoor areas. Doors, traps and fog are controlled in the app.',
     featureLabel: 'YOU DIRECT THE ADVENTURE',
     featureHeading: 'One more screen.\nAll your imagination.',
     features: [
@@ -151,6 +225,63 @@ export const content = {
     ],
     install:
       'Install the PWA from your browser to reopen it offline after the first load. Use desktop Chrome, Edge or Brave for direct folder access.',
+    installation: {
+      label: 'A FEW STEPS, NO CODE TO WRITE',
+      heading: 'Ready to play.\nNo programming skills needed.',
+      intro:
+        'Open the ready-to-use app in your browser, or run it from a folder on your computer. Choose whichever suits you.',
+      recommended: 'THE SIMPLEST WAY',
+      browserHeading: 'Install from your browser',
+      browserSteps: [
+        [
+          'Open GitRealms',
+          'Use Chrome or Edge on your computer and open the app with the button below. No Node.js, terminal or account needed.',
+        ],
+        [
+          'Install the app',
+          'Let it finish loading, then use the install icon in the address bar or the installation option in your browser’s menu.',
+        ],
+        [
+          'Prepare your session',
+          'Launch it from its icon and load your campaign. Before playing without a connection, reopen it offline on the same computer to check everything is ready.',
+        ],
+      ],
+      browserNote:
+        'The first visit needs Internet. After that, the app and previously loaded campaign can work offline. For direct folder access, use a compatible desktop browser and grant access when prompted. Keep a disk copy or ZIP backup of your campaign.',
+      localHeading: 'Run from a folder',
+      localIntro:
+        'All you need is Node.js, a ZIP and two commands to copy. You don’t need to edit any code.',
+      localSteps: [
+        {
+          title: 'Install Node.js',
+          text: 'Choose an LTS installer, version 24 or later. npm is included.',
+          link: 'Download Node.js',
+          href: 'https://nodejs.org/en/download',
+        },
+        {
+          title: 'Download and extract the ZIP',
+          text: 'Save the source code for the version shown below and extract everything into a folder.',
+          link: 'Download ZIP',
+          href: '',
+        },
+        {
+          title: 'Open a terminal in the folder containing package.json',
+          text: 'On Windows: right-click inside the folder → Open in Terminal. On macOS: open Terminal, type cd followed by a space, drag the folder into the window and press Enter.',
+          link: '',
+          href: '',
+        },
+        {
+          title: 'Copy these two commands, one at a time',
+          text: 'The first prepares the app and needs Internet; the second starts it on your computer.',
+          link: '',
+          href: '',
+        },
+      ],
+      commands: 'npm install\nnpm run dev',
+      localNote:
+        'Open http://localhost:5173 in your browser and leave the terminal open while you play. Next time, just run npm run dev in the same folder. This serves the app from your computer; to install it for offline use, follow the browser route or the full guide.',
+      zipNote: 'Source code ZIP · Requires Node.js',
+    },
     projectLabel: 'BUILT FOR THE NEXT SESSION',
     projectHeading: 'A small project.\nA world to share.',
     projectBody:
