@@ -191,7 +191,9 @@ try {
     db.close();
   });
   await master.reload();
-  await expect(master.locator('#map-title')).toHaveText('Il santuario sotto le rovine');
+  await expect(master.locator('#map-select option:checked')).toHaveText(
+    'Il santuario sotto le rovine',
+  );
   await expect(master.locator('.map-base-image')).toHaveJSProperty('naturalWidth', 1536);
   const player = await context.newPage();
   await player.addInitScript(() => {
@@ -224,32 +226,40 @@ try {
   await master.screenshot({ path: `${output}/master-dungeon-notes.png` });
   await master.locator('[data-tab=entities]').click();
   await master.locator('[data-entity=doors]').first().click();
-  await expect(master.locator('[name=has-door]')).toBeChecked();
+  await expect(master.locator('[name=has-door]')).toHaveCount(0);
   await expect(master.locator('[name=has-trap]')).toBeChecked();
   await master.screenshot({ path: `${output}/master-dungeon-door-trap.png` });
   await master.keyboard.press('Escape');
   for (const phase of ['day', 'night']) {
-    await master.locator(`[data-phase=${phase}]`).click();
+    const toggle = master.locator('[data-action=phase-toggle]');
+    if ((await toggle.getAttribute('data-phase')) !== phase) await toggle.click();
     await expect.poll(() => player.evaluate(() => window.publicState?.phase)).toBe(phase);
-    await expect
-      .poll(async () =>
-        player.locator('.map-base-image').evaluate(async (img) => {
-          await img.decode();
-          const canvas = document.createElement('canvas');
-          canvas.width = canvas.height = 1;
-          canvas.getContext('2d').drawImage(img, 0, 0, 1, 1);
-          return canvas.toDataURL();
-        }),
-      )
-      .toBe(
-        await master.locator('.map-base-image').evaluate(async (img) => {
-          await img.decode();
-          const canvas = document.createElement('canvas');
-          canvas.width = canvas.height = 1;
-          canvas.getContext('2d').drawImage(img, 0, 0, 1, 1);
-          return canvas.toDataURL();
-        }),
-      );
+    const expectedImage = await master.evaluate(
+      async (source) => {
+        const image = new Image();
+        image.src = `data:image/png;base64,${source}`;
+        await image.decode();
+        const canvas = document.createElement('canvas');
+        canvas.width = canvas.height = 1;
+        canvas.getContext('2d').drawImage(image, 0, 0, 1, 1);
+        return canvas.toDataURL();
+      },
+      maps[phase === 'day' ? 0 : 1].buffer.toString('base64'),
+    );
+    // Wait for the requested image on both surfaces, not just the state message.
+    for (const surface of [master, player]) {
+      await expect
+        .poll(() =>
+          surface.locator('.map-base-image').evaluate(async (img) => {
+            await img.decode();
+            const canvas = document.createElement('canvas');
+            canvas.width = canvas.height = 1;
+            canvas.getContext('2d').drawImage(img, 0, 0, 1, 1);
+            return canvas.toDataURL();
+          }),
+        )
+        .toBe(expectedImage);
+    }
     await player.evaluate(
       () => new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve))),
     );
@@ -259,7 +269,8 @@ try {
       quality: 90,
     });
   }
-  await master.locator('[data-phase=day]').click();
+  const toggle = master.locator('[data-action=phase-toggle]');
+  if ((await toggle.getAttribute('data-phase')) !== 'day') await toggle.click();
   await master.locator('[data-action=save]').click();
   await expect(master.locator('#save-status')).toContainText('Salvato nel browser');
   await master.locator('[data-action=campaign-menu]').click();
@@ -300,7 +311,9 @@ try {
     db.close();
   });
   await master.reload();
-  await expect(master.locator('#map-title')).toHaveText('The sanctuary beneath the ruins');
+  await expect(master.locator('#map-select option:checked')).toHaveText(
+    'The sanctuary beneath the ruins',
+  );
   await master.locator('[data-tab=entities]').click();
   await expect(master.locator('#player-status')).toContainText('Player connected');
   await master.mouse.move(2, 2);

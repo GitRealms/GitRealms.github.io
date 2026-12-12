@@ -30,7 +30,7 @@ export const content = {
     day: 'Giorno',
     night: 'Notte',
     caption:
-      'Una scena dimostrativa tra rovine, caverne e spazi all’aperto. Porte, trappole e nebbia sono gestite nell’app.',
+      'Una scena dimostrativa tra rovine, caverne e spazi all’aperto. Una sola barra per scegliere la mappa, passare dal giorno alla notte e gestire lo schermo dei giocatori.',
     featureLabel: 'LA REGIA RESTA A TE',
     featureHeading: 'Uno schermo in più.\nTutto il vostro immaginario.',
     features: [
@@ -190,7 +190,7 @@ export const content = {
     day: 'Day',
     night: 'Night',
     caption:
-      'A demo scene combining ruins, caves and outdoor areas. Doors, traps and fog are controlled in the app.',
+      'A demo scene combining ruins, caves and outdoor areas. One toolbar to choose the map, switch between day and night and control the players’ screen.',
     featureLabel: 'YOU DIRECT THE ADVENTURE',
     featureHeading: 'One more screen.\nAll your imagination.',
     features: [
