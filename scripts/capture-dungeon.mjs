@@ -79,7 +79,7 @@ try {
     map.grid.visible = false;
     map.viewport = { x: 0, y: 0, zoom: 1.08 };
     map.notes =
-      '## I segreti di Valdombra\nIl cortile è già esplorato. Oltre le porte, una biblioteca dimenticata e grotte illuminate dai cristalli.\n\n**La regia resta al Master**\n- Rivela una stanza alla volta con la nebbia.\n- Il rosa indica un passaggio segreto.\n- Il rosso delimita una trappola armata.\n- La porta della biblioteca è anche una trappola: un solo elemento.\n\n**Atmosfera:** acqua nella fontana, passi sulla pietra e bagliori nelle grotte.\n\nDadi e miniature restano sul tavolo.';
+      '## I segreti di Valdombra\nIl cortile è già esplorato. Oltre le porte, una biblioteca dimenticata e grotte illuminate dai cristalli.\n\n**La regia resta al Master**\n- Rivela le aree con pennello o poligono.\n- Il rosa indica un passaggio segreto.\n- Il rosso delimita una trappola armata.\n- La porta della biblioteca è anche una trappola: un solo elemento.\n\n**Atmosfera:** acqua nella fontana, passi sulla pietra e bagliori nelle grotte.\n\nDadi e miniature restano sul tavolo.';
     map.doors = [
       door('Biblioteca · porta con trappola', 751, 304, 64, 0, {
         components: {
@@ -214,6 +214,10 @@ try {
   await expect(master.locator('#player-status')).toContainText('Player collegato');
 
   await master.locator('[data-tab=entities]').click();
+  await expect(master.locator('[data-tool=room-rect], [data-tool=room-poly]')).toHaveCount(0);
+  await master.locator('[data-tool=reveal]').click();
+  await master.locator('[data-fog-mode=polygon]').click();
+  await expect(master.locator('[data-fog-mode=polygon]')).toHaveAttribute('aria-pressed', 'true');
   await master.mouse.move(2, 2);
   await master.screenshot({ path: `${output}/master-dungeon.png` });
   await master.screenshot({
@@ -316,6 +320,10 @@ try {
   );
   await master.locator('[data-tab=entities]').click();
   await expect(master.locator('#player-status')).toContainText('Player connected');
+  await master.locator('[data-tool=reveal]').click();
+  await master.locator('[data-fog-mode=polygon]').click();
+  await expect(master.locator('[data-fog-mode=polygon]')).toHaveText('Polygon');
+  await expect(master.locator('[data-fog-mode=brush]')).toHaveText('Brush');
   await master.mouse.move(2, 2);
   await master.screenshot({
     path: `${root}/public/assets/master-valdombra-en.jpg`,

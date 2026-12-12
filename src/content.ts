@@ -40,7 +40,7 @@ export const content = {
       ],
       [
         'I segreti sono del Master.',
-        'Rivela la nebbia al momento giusto. Prepara porte, trappole, incontri e appunti nella tua finestra. Decidi tu cosa mostrare.',
+        'Rivela o copri la nebbia con pennello o poligono, quando serve. Prepara porte, trappole, incontri e appunti nella tua finestra. Decidi tu cosa mostrare.',
       ],
       [
         'Le campagne sono tue.',
@@ -200,7 +200,7 @@ export const content = {
       ],
       [
         'The GM keeps the secrets.',
-        'Reveal the fog at the right moment. Prepare doors, traps, encounters and notes in your own window. You decide what to share.',
+        'Reveal or cover fog with a brush or polygon, whenever you need. Prepare doors, traps, encounters and notes in your own window. You decide what to share.',
       ],
       [
         'You own the campaign.',
