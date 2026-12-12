@@ -43,7 +43,7 @@ Imposta un URL HTTPS in `donateUrl` per attivare il pulsante di sostegno. Finch�
 
 Il logo fantasy originale e le icone sono riutilizzati senza modificarli. L'icona `public/assets/icon-512.png` è disponibile anche per il profilo dell'organizzazione GitHub; l'avatar si aggiorna dalle impostazioni dell'organizzazione con un account owner.
 
-Gli screenshot sono acquisiti con GitRealms 0.1.0: mostrano la barra unica della mappa, il conteggio mappe e il toggle sole/luna. Il menu laterale conserva l’accesso a immagini e animazioni. La pubblicazione richiede che il tag `v0.1.0` sia già disponibile nel repository software.
+Gli screenshot sono acquisiti con GitRealms 0.1.1: mostrano la barra unica della mappa, il conteggio mappe, il toggle sole/luna e la scelta Poligono/Pennello per rivelare o coprire la nebbia. Gli strumenti Stanza non sono più presenti. Il menu laterale conserva l’accesso a immagini e animazioni. La pubblicazione richiede che il tag `v0.1.1` sia già disponibile nel repository software.
 
 Gli screenshot mostrano le rovine di Valdombra: una mappa originale giorno/notte con dungeon, caverne e spazi all’aperto. Porte segrete, trappole, nebbia e appunti dimostrativi sono renderizzati dalla PWA reale. La console Master ha screenshot distinti in italiano e inglese. La vista giocatori affianca metà dello screenshot diurno e metà di quello notturno tramite CSS: è un confronto delle varianti, non uno schermo diviso durante il gioco.
 

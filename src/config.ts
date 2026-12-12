@@ -3,7 +3,7 @@ export const site = {
   repository: 'https://github.com/GitRealms/Git-Realms',
   organization: 'https://github.com/GitRealms',
   appPath: '/app/',
-  appRelease: 'v0.1.0',
+  appRelease: 'v0.1.1',
   donateUrl: 'https://ko-fi.com/gitrealms',
 } as const;
 export type Language = 'it' | 'en';
