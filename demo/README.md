@@ -14,6 +14,6 @@ Segui le istruzioni nel README principale per compilare il sito e includere la P
 node scripts/capture-dungeon.mjs
 ```
 
-Lo script usa Chrome in un contesto isolato, crea tutti gli elementi dimostrativi e verifica il filtro dei segreti sulla vista giocatori. Produce le console Master italiana e inglese e le viste giocatori giorno/notte in `public/assets/`. Anteprime aggiuntive e campagna ZIP importabile rimangono in `output/previews/`, esclusa da Git.
+Lo script usa Chrome in un contesto isolato e apre la campagna Valdombra inclusa in GitRealms 0.2.0: NPC, luoghi, fatti, legami, documento e geometrie provengono dalla stessa demo che si prova nell’app. Verifica che segreti e dati NPC restino privati. Produce console Master e taccuino in italiano e inglese, oltre alle viste giocatori giorno/notte in `public/assets/`. Le traduzioni del contenuto fittizio sono applicate soltanto alla copia isolata usata per gli screenshot inglesi. Anteprime aggiuntive e campagna ZIP importabile rimangono in `output/previews/`, esclusa da Git.
 
-Per usare una PWA locale diversa, imposta `GITREALMS_CAPTURE_URL` con il suo indirizzo. I due argomenti facoltativi sono la cartella delle mappe e quella delle anteprime. La campagna aperta nel browser personale non viene toccata.
+Per usare una PWA locale diversa, imposta `GITREALMS_CAPTURE_URL` con il suo indirizzo. L’argomento facoltativo indica la cartella delle anteprime. `PLAYWRIGHT_CHANNEL` permette di scegliere un browser diverso da Chrome. La campagna aperta nel browser personale non viene toccata.

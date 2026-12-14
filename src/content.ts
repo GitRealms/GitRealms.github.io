@@ -24,13 +24,37 @@ export const content = {
     productTitle: 'Tu racconti. Il mondo prende vita.',
     master: 'Vista Master',
     player: 'Vista giocatori',
+    notebook: 'Taccuino',
+    notebookAlt: 'La scheda di Bram nel taccuino, accanto alla mappa di Valdombra',
+    notebookLegend: ['Verde: amico', 'Azzurro: neutrale', 'Rosso: nemico'],
     previewAlt: 'Le rovine di Valdombra in GitRealms',
     masterLegend: ['Rosa: passaggi segreti', 'Rosso: trappole', 'Aree scure: nebbia da rivelare'],
     playerLegend: 'Solo ciò che il Master rivela. Giorno a sinistra, notte a destra.',
     day: 'Giorno',
     night: 'Notte',
     caption:
-      'Una scena dimostrativa tra rovine, caverne e spazi all’aperto. Una sola barra per scegliere la mappa, passare dal giorno alla notte e gestire lo schermo dei giocatori.',
+      'La demo inclusa nell’app: rovine, caverne e spazi all’aperto. Esplora la console Master, il taccuino accanto alla mappa e ciò che vedono i giocatori.',
+    journal: {
+      label: 'NOVITÀ · 0.2.0',
+      heading: 'Il contesto,\naccanto alla mappa.',
+      intro:
+        'Chi è l’oste? Cosa ha in tasca? Chi conosce? Apri la scheda dal pin o dal taccuino e ritrova le informazioni senza cambiare finestra. Un pannello ampio lascia visibile parte della mappa anche sul notebook.',
+      points: [
+        [
+          'Una persona, una scheda',
+          'Descrizione, ritratto e statistiche facoltative restano insieme. La stessa scheda può essere collegata a pin su mappe diverse.',
+        ],
+        [
+          'I fatti della vostra partita',
+          'In Situazione annoti ciò che è accaduto davvero, anche un dettaglio inventato al volo. In Legami ritrovi persone e luoghi collegati.',
+        ],
+        [
+          'I materiali, dove servono',
+          'Collega immagini e PDF al pin e mostrali ai giocatori dalla scheda. Gli appunti restano privati; condividi soltanto il materiale scelto.',
+        ],
+      ],
+      note: 'Scheda · Situazione · Materiali · Legami. Modifichi, poi salvi: Annulla scarta la bozza.',
+    },
     featureLabel: 'LA REGIA RESTA A TE',
     featureHeading: 'Uno schermo in più.\nTutto il vostro immaginario.',
     features: [
@@ -184,13 +208,37 @@ export const content = {
     productTitle: 'You tell the story. The world comes alive.',
     master: 'GM view',
     player: 'Player view',
+    notebook: 'Campaign notebook',
+    notebookAlt: 'Bram’s profile in the notebook alongside the Valdombra map',
+    notebookLegend: ['Green: friendly', 'Light blue: neutral', 'Red: hostile'],
     previewAlt: 'The Ruins of Valdombra in GitRealms',
     masterLegend: ['Pink: secret passages', 'Red: traps', 'Dark areas: fog to reveal'],
     playerLegend: 'Only what the GM reveals. Day on the left, night on the right.',
     day: 'Day',
     night: 'Night',
     caption:
-      'A demo scene combining ruins, caves and outdoor areas. One toolbar to choose the map, switch between day and night and control the players’ screen.',
+      'The demo included in the app: ruins, caves and outdoor areas. Explore the GM console, the notebook alongside the map and what the players see.',
+    journal: {
+      label: 'NEW · 0.2.0',
+      heading: 'The context,\nright beside the map.',
+      intro:
+        'Who is the innkeeper? What is in his pocket? Who does he know? Open a profile from a pin or the notebook and find the details without switching windows. A wide panel keeps part of the map visible, even on a laptop.',
+      points: [
+        [
+          'One person, one profile',
+          'Keep descriptions, portraits and optional stats together. Link the same profile to pins on different maps.',
+        ],
+        [
+          'Facts from your game',
+          'Use Current situation to record what actually happened, including details improvised at the table. Use Connections to find related people and places.',
+        ],
+        [
+          'Materials where you need them',
+          'Attach images and PDFs to a pin and show them to players from its profile. Notes stay private; share only the material you choose.',
+        ],
+      ],
+      note: 'Profile · Current situation · Materials · Connections. Edit, then save: Cancel discards the draft.',
+    },
     featureLabel: 'YOU DIRECT THE ADVENTURE',
     featureHeading: 'One more screen.\nAll your imagination.',
     features: [

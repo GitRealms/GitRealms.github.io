@@ -25,6 +25,18 @@ test('static Italian and English pages, keyboard view tabs and FAQ work', async 
   await page.locator('.product').screenshot({ path: 'test-results/home-master.png' });
   await page.locator('#master-tab').focus();
   await page.keyboard.press('ArrowRight');
+  await expect(page.locator('#notebook-tab')).toHaveAttribute('aria-selected', 'true');
+  await expect(page.locator('#notebook-preview')).toBeVisible();
+  await expect(page.locator('#notebook-preview img')).toHaveAttribute(
+    'src',
+    '/assets/notebook-valdombra-it.jpg',
+  );
+  await expect(page.locator('#notebook-preview img')).toHaveJSProperty('naturalWidth', 1600);
+  await expect(page.locator('#notebook-preview .preview-legend')).toContainText(
+    'Azzurro: neutrale',
+  );
+  await page.locator('.product').screenshot({ path: 'test-results/home-notebook.png' });
+  await page.keyboard.press('ArrowRight');
   await expect(page.locator('#player-tab')).toHaveAttribute('aria-selected', 'true');
   await expect(page.locator('#player-preview')).toBeVisible();
   await expect(page.locator('.day-label')).toHaveText('Giorno');
@@ -58,6 +70,13 @@ test('static Italian and English pages, keyboard view tabs and FAQ work', async 
   await expect(
     page.getByRole('link', { name: `Download ZIP · ${site.appRelease}` }),
   ).toHaveAttribute('href', sourceZip);
+  await page.locator('#notebook-tab').click();
+  await expect(page.locator('#notebook-preview img')).toHaveAttribute(
+    'src',
+    '/assets/notebook-valdombra-en.jpg',
+  );
+  await expect(page.locator('#notebook-preview img')).toHaveJSProperty('naturalWidth', 1600);
+  await expect(page.locator('.journal-showcase')).toContainText('One person, one profile');
   await page.locator('#player-tab').click();
   await expect(page.locator('.day-label')).toHaveText('Day');
   await expect(page.locator('.night-label')).toHaveText('Night');
@@ -102,6 +121,7 @@ test('the website remains readable with JavaScript disabled', async ({ browser }
     'src',
     '/assets/master-valdombra-en.jpg',
   );
+  await expect(page.locator('.journal-showcase')).toContainText('One person, one profile');
   await expect(page.locator('#installation pre')).toHaveText('npm install\nnpm run dev');
   await expect(
     page.getByRole('link', { name: `Download ZIP · ${site.appRelease}` }),
@@ -130,6 +150,15 @@ test('embedded PWA loads its assets under /app and its offline cache leaves the 
   await context.setOffline(true);
   await page.reload();
   await expect(page.locator('#app-version')).toHaveText(site.appRelease);
+  await page.locator('.rail [data-action=journal]').click();
+  await page.locator('[data-journal-row="demo-bram"]').click();
+  await expect(page.locator('#journal-name')).toHaveText('Bram, l’oste');
+  await page.locator('[data-journal-tab=situation]').click();
+  await expect(page.locator('[data-journal-fact]').first()).toHaveValue(
+    'Ha una chiave d’ottone nella tasca interna del gilet.',
+  );
+  await page.locator('[data-journal-tab=materials]').click();
+  await expect(page.locator('.journal-material img')).toHaveJSProperty('naturalWidth', 600);
   await context.setOffline(false);
   await page.goto('/en/');
   await expect(page.locator('h1')).toContainText('Your world.');
