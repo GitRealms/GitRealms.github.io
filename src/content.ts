@@ -66,7 +66,7 @@ export const content = {
       intro:
         'Carica una collection, prepara le schede e ritrovale durante la sessione. Il bestiario resta separato dalle campagne: ogni creatura aggiunta alla mappa ha i propri PF e appunti.',
       coverage:
-        'La collection iniziale D&D 2014 include 32 creature illustrate: 30 dal SRD 5.1 e 2 homebrew, Pixie e Bullywug, con GS indicativo. Statistiche e azioni in inglese.',
+        'La collection D&D 2014 include creature illustrate dal SRD 5.1 e i modelli homebrew Pixie e Bullywug, con GS indicativo. Nomi e descrizioni IT/EN. Statistiche e azioni in inglese.',
       points: [
         [
           'Carica una collection',
@@ -83,7 +83,7 @@ export const content = {
       ],
       download: 'Scarica la collection 2014',
       collections: 'Esplora le collection',
-      fileNote: 'JSON con 32 ritratti · circa 2,5 MB · senza account',
+      fileNote: 'JSON con ritratti · senza account',
       licenseNote: 'Dati SRD: CC BY 4.0. Testi homebrew e ritratti originali: MIT.',
       license: 'Fonti e licenze',
       screenshotAlt:
@@ -287,7 +287,7 @@ export const content = {
       intro:
         'Load a collection, prepare profiles and find them during your session. Your bestiary stays separate from campaigns: each creature added to a map has its own HP and notes.',
       coverage:
-        'The D&D 2014 starter collection includes 32 illustrated creatures: 30 from SRD 5.1 and two homebrew entries, Pixie and Bullywug, with estimated CR. Statistics and actions are in English.',
+        'The D&D 2014 starter collection includes illustrated SRD 5.1 creatures and the homebrew entries Pixie and Bullywug, with estimated CR. Names and descriptions in IT/EN. Statistics and actions are in English.',
       points: [
         [
           'Load a collection',
@@ -304,7 +304,7 @@ export const content = {
       ],
       download: 'Download the 2014 collection',
       collections: 'Explore collections',
-      fileNote: 'JSON with 32 portraits · about 2.5 MB · no account needed',
+      fileNote: 'JSON with portraits · no account needed',
       licenseNote: 'SRD data: CC BY 4.0. Homebrew text and original portraits: MIT.',
       license: 'Sources and licenses',
       screenshotAlt: 'GitRealms creature picker with Collection filter, CR and portrait preview',
