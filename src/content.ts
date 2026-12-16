@@ -4,7 +4,7 @@ export const content = {
     description:
       'Una plancia gratuita e open source per giocare di ruolo dal vivo. Mappe sulla TV, miniature fisiche e nebbia gestita dal Master. Anche offline.',
     skip: 'Vai al contenuto',
-    nav: ['Il tavolo', 'Come funziona', 'Installazione', 'Il progetto'],
+    nav: ['Il tavolo', 'Come funziona', 'Installazione', 'Il progetto', 'Bestiario'],
     menu: 'Apri il menu',
     eyebrow: 'PER CHI SI RITROVA AL TAVOLO',
     heading: 'Il tuo mondo.',
@@ -28,17 +28,21 @@ export const content = {
     notebookAlt: 'La scheda di Bram nel taccuino, accanto alla mappa di Valdombra',
     notebookLegend: ['Verde: amico', 'Azzurro: neutrale', 'Rosso: nemico'],
     previewAlt: 'Le rovine di Valdombra in GitRealms',
-    masterLegend: ['Rosa: passaggi segreti', 'Rosso: trappole', 'Aree scure: nebbia da rivelare'],
+    masterLegend: [
+      'Rosa: passaggi segreti',
+      'Poligoni rossi: trappole',
+      'Aree scure: nebbia da rivelare',
+    ],
     playerLegend: 'Solo ciò che il Master rivela. Giorno a sinistra, notte a destra.',
     day: 'Giorno',
     night: 'Notte',
     caption:
-      'La demo inclusa nell’app: rovine, caverne e spazi all’aperto. Esplora la console Master, il taccuino accanto alla mappa e ciò che vedono i giocatori.',
+      'La demo inclusa nell’app: rovine, caverne e spazi all’aperto. Esplora la console Master, il taccuino, il bestiario e ciò che vedono i giocatori. Menu separati per pin e aree, drawer leggibili e stato applicato con Salva.',
     journal: {
-      label: 'NOVITÀ · 0.2.0',
+      label: 'IL TACCUINO DEL MASTER',
       heading: 'Il contesto,\naccanto alla mappa.',
       intro:
-        'Chi è l’oste? Cosa ha in tasca? Chi conosce? Apri la scheda dal pin o dal taccuino e ritrova le informazioni senza cambiare finestra. Un pannello ampio lascia visibile parte della mappa anche sul notebook.',
+        'Chi è l’oste? Cosa ha in tasca? Chi conosce? Apri la scheda dal pin o dal taccuino e ritrova le informazioni senza cambiare finestra. Schede, creazione e modifica usano drawer ampi e coerenti, con i comandi sempre raggiungibili, anche sul notebook.',
       points: [
         [
           'Una persona, una scheda',
@@ -54,6 +58,43 @@ export const content = {
         ],
       ],
       note: 'Scheda · Situazione · Materiali · Legami. Modifichi, poi salvi: Annulla scarta la bozza.',
+    },
+    bestiary: {
+      tab: 'Bestiario',
+      label: 'LE CREATURE, PRONTE AL TAVOLO',
+      heading: 'Un bestiario personale.\nTante avventure possibili.',
+      intro:
+        'Carica una collection, prepara le schede e ritrovale durante la sessione. Il bestiario resta separato dalle campagne: ogni creatura aggiunta alla mappa ha i propri PF e appunti.',
+      coverage:
+        'La collection iniziale D&D 2014 include 32 creature illustrate: 30 dal SRD 5.1 e 2 homebrew, Pixie e Bullywug, con GS indicativo. Statistiche e azioni in inglese.',
+      points: [
+        [
+          'Carica una collection',
+          'Scarica il JSON e scegli Bestiario → Carica nell’app. Immagini e statistiche sono nello stesso file, disponibile offline dopo l’importazione.',
+        ],
+        [
+          'Rendilo tuo',
+          'Da Gestisci il bestiario crei, modifichi ed elimini i tuoi modelli. Il filtro Collection distingue i cataloghi; esporta la copia personale per conservarla.',
+        ],
+        [
+          'Porta una creatura sulla mappa',
+          'Aggiungi pin → Creatura apre subito la scelta dal bestiario. Puoi anche crearne una soltanto sulla mappa. Le miniature restano fisiche; dalla scheda mostri ai giocatori il ritratto quando vuoi.',
+        ],
+      ],
+      download: 'Scarica la collection 2014',
+      collections: 'Esplora le collection',
+      fileNote: 'JSON con 32 ritratti · circa 2,5 MB · senza account',
+      licenseNote: 'Dati SRD: CC BY 4.0. Testi homebrew e ritratti originali: MIT.',
+      license: 'Fonti e licenze',
+      screenshotAlt:
+        'Il selettore delle creature in GitRealms: filtro Collection, GS e anteprima del ritratto',
+      galleryAlt: [
+        'Goblin esploratore',
+        'Zombie nel cimitero',
+        'Lupo nel bosco innevato',
+        'Armatura animata',
+      ],
+      legend: 'Scegli una scheda dal bestiario oppure crea una creatura solo sulla mappa.',
     },
     featureLabel: 'LA REGIA RESTA A TE',
     featureHeading: 'Uno schermo in più.\nTutto il vostro immaginario.',
@@ -76,7 +117,7 @@ export const content = {
     steps: [
       [
         'Apri una campagna',
-        'Prova la demo oppure crea una nuova avventura e carica le tue mappe. Le varianti giorno e notte sono facoltative.',
+        'Prova la demo oppure crea una nuova avventura e carica le tue mappe. Le varianti giorno e notte sono facoltative. Aggiungi pin raccoglie NPC, creature, tesori e porte; Aggiungi area contiene trappole e incantesimi.',
       ],
       [
         'Collega lo schermo',
@@ -181,14 +222,14 @@ export const content = {
     footer: 'Per chi gioca insieme, dal vivo.',
     license: 'Licenza MIT',
     guide: 'Manuale e documentazione',
-    releaseLabel: 'PWA pubblicata',
+    releaseLabel: 'Versione attuale',
   },
   en: {
     title: 'GitRealms — Your world. Around your table.',
     description:
       'A free, open-source tabletop RPG companion. Maps on your TV, physical miniatures and fog controlled by the Game Master. Works offline, too.',
     skip: 'Skip to content',
-    nav: ['The table', 'How it works', 'Installation', 'The project'],
+    nav: ['The table', 'How it works', 'Installation', 'The project', 'Bestiary'],
     menu: 'Open menu',
     eyebrow: 'FOR PEOPLE WHO GATHER AROUND A TABLE',
     heading: 'Your world.',
@@ -212,17 +253,17 @@ export const content = {
     notebookAlt: 'Bram’s profile in the notebook alongside the Valdombra map',
     notebookLegend: ['Green: friendly', 'Light blue: neutral', 'Red: hostile'],
     previewAlt: 'The Ruins of Valdombra in GitRealms',
-    masterLegend: ['Pink: secret passages', 'Red: traps', 'Dark areas: fog to reveal'],
+    masterLegend: ['Pink: secret passages', 'Red polygons: traps', 'Dark areas: fog to reveal'],
     playerLegend: 'Only what the GM reveals. Day on the left, night on the right.',
     day: 'Day',
     night: 'Night',
     caption:
-      'The demo included in the app: ruins, caves and outdoor areas. Explore the GM console, the notebook alongside the map and what the players see.',
+      'The demo included in the app: ruins, caves and outdoor areas. Explore the GM console, the notebook, the bestiary and what the players see. Separate pin and area menus, readable drawers and changes applied on Save.',
     journal: {
-      label: 'NEW · 0.2.0',
+      label: 'THE GM’S NOTEBOOK',
       heading: 'The context,\nright beside the map.',
       intro:
-        'Who is the innkeeper? What is in his pocket? Who does he know? Open a profile from a pin or the notebook and find the details without switching windows. A wide panel keeps part of the map visible, even on a laptop.',
+        'Who is the innkeeper? What is in his pocket? Who does he know? Open a profile from a pin or the notebook and find the details without switching windows. Profiles, creation and editing use consistent wide drawers with actions always within reach, even on a laptop.',
       points: [
         [
           'One person, one profile',
@@ -238,6 +279,42 @@ export const content = {
         ],
       ],
       note: 'Profile · Current situation · Materials · Connections. Edit, then save: Cancel discards the draft.',
+    },
+    bestiary: {
+      tab: 'Bestiary',
+      label: 'CREATURES READY FOR YOUR TABLE',
+      heading: 'A personal bestiary.\nMany adventures ahead.',
+      intro:
+        'Load a collection, prepare profiles and find them during your session. Your bestiary stays separate from campaigns: each creature added to a map has its own HP and notes.',
+      coverage:
+        'The D&D 2014 starter collection includes 32 illustrated creatures: 30 from SRD 5.1 and two homebrew entries, Pixie and Bullywug, with estimated CR. Statistics and actions are in English.',
+      points: [
+        [
+          'Load a collection',
+          'Download the JSON and choose Bestiary → Load in the app. Images and statistics share one file, available offline after importing.',
+        ],
+        [
+          'Make it yours',
+          'Manage bestiary lets you create, edit and delete your own templates. The Collection filter separates catalogs; export your personal copy for backup.',
+        ],
+        [
+          'Place a creature on the map',
+          'Add pin → Creature opens the bestiary picker immediately. You can also create a creature only on the map. Miniatures remain physical; show players a portrait from its profile when you choose.',
+        ],
+      ],
+      download: 'Download the 2014 collection',
+      collections: 'Explore collections',
+      fileNote: 'JSON with 32 portraits · about 2.5 MB · no account needed',
+      licenseNote: 'SRD data: CC BY 4.0. Homebrew text and original portraits: MIT.',
+      license: 'Sources and licenses',
+      screenshotAlt: 'GitRealms creature picker with Collection filter, CR and portrait preview',
+      galleryAlt: [
+        'Goblin scout',
+        'Zombie in a graveyard',
+        'Wolf in a snowy forest',
+        'Animated armor',
+      ],
+      legend: 'Choose a bestiary profile or create a creature only on the map.',
     },
     featureLabel: 'YOU DIRECT THE ADVENTURE',
     featureHeading: 'One more screen.\nAll your imagination.',
@@ -260,7 +337,7 @@ export const content = {
     steps: [
       [
         'Open a campaign',
-        'Try the demo or create a new adventure and load your maps. Day and night variants are optional.',
+        'Try the demo or create a new adventure and load your maps. Day and night variants are optional. Add pin groups NPCs, creatures, treasure and doors; Add area contains traps and spell areas.',
       ],
       [
         'Connect the screen',
@@ -365,6 +442,6 @@ export const content = {
     footer: 'For people who play together, in person.',
     license: 'MIT License',
     guide: 'Manual and documentation',
-    releaseLabel: 'Published PWA',
+    releaseLabel: 'Current version',
   },
 } as const;

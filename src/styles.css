@@ -705,10 +705,7 @@ h2 {
     min-height: 590px;
   }
 }
-@media (max-width: 760px) {
-  .container {
-    width: calc(100% - 40px);
-  }
+@media (max-width: 960px) {
   .header-inner {
     min-height: 82px;
   }
@@ -747,6 +744,11 @@ h2 {
   .menu-open #navigation {
     display: flex;
     flex-direction: column;
+  }
+}
+@media (max-width: 760px) {
+  .container {
+    width: calc(100% - 40px);
   }
   .hero {
     padding-block: 45px 55px;
@@ -915,5 +917,91 @@ h2 {
   .view-tabs {
     flex-wrap: wrap;
     max-width: 100%;
+  }
+}
+
+.release-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+  padding: 8px 12px;
+  border: 1px solid #c6f34a38;
+  border-radius: 6px;
+  color: #b7c3ad;
+  font-size: 0.82rem;
+}
+.release-badge strong {
+  color: #d3f67b;
+}
+.release-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #c6f34a;
+}
+.view-tabs {
+  flex-wrap: wrap;
+}
+.bestiary-showcase {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 48px;
+  padding-block: 80px;
+  border-top: 1px solid #ffffff12;
+}
+.bestiary-copy h2 {
+  margin-bottom: 24px;
+}
+.bestiary-intro {
+  color: #bcc4b5;
+  line-height: 1.8;
+}
+.bestiary-coverage,
+.bestiary-points p {
+  color: #9da795;
+  line-height: 1.8;
+}
+.bestiary-actions {
+  margin-top: 26px;
+}
+.bestiary-file-note,
+.bestiary-license {
+  font-size: 0.8rem;
+  color: #929e87;
+  line-height: 1.7;
+}
+.bestiary-portraits {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.bestiary-portraits img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: 1px solid #c6f34a26;
+  border-radius: 8px;
+}
+.bestiary-points {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+}
+.bestiary-points h3 {
+  font-family: Georgia, serif;
+  font-size: 1.3rem;
+}
+@media (max-width: 760px) {
+  .bestiary-showcase {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 26px;
+    padding-block: 48px;
+  }
+  .bestiary-points {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
   }
 }
