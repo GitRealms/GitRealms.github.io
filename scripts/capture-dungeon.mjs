@@ -1,3 +1,4 @@
+import { site } from '../src/config.ts';
 import { chromium, expect } from '@playwright/test';
 import { mkdir } from 'node:fs/promises';
 import { resolve } from 'node:path';
@@ -10,7 +11,7 @@ await mkdir(output, { recursive: true });
 const browser = await chromium.launch({ channel: process.env.PLAYWRIGHT_CHANNEL || 'chrome' });
 try {
   const context = await browser.newContext({
-    viewport: { width: 1600, height: 1100 },
+    viewport: { width: 1600, height: 900 },
     deviceScaleFactor: 1,
     serviceWorkers: 'block',
   });
@@ -18,7 +19,7 @@ try {
   const master = await context.newPage();
   master.on('pageerror', (error) => errors.push(error.message));
   await master.goto(app);
-  await expect(master.locator('#app-version')).toHaveText('v0.2.0');
+  await expect(master.locator('#app-version')).toHaveText(site.appRelease);
   await master.locator('#welcome [data-action=demo]').click();
   await expect(master.locator('#save-status')).toContainText('Salvato nel browser');
   await expect(master.locator('.map-base-image')).toHaveJSProperty('naturalWidth', 1536);
@@ -67,11 +68,26 @@ try {
     await master.screenshot({ path: `${output}/notebook-materials-${language}.png` });
     await master.locator('[data-journal-action=close]').click();
   };
+  const bestiary = async (language) => {
+    await master.locator('#bestiary-actions-trigger').click();
+    await master.locator('#bestiary-actions [data-action=load-bestiary]').click();
+    await master.locator('[data-beast-action=starter]').click();
+    await expect(master.locator('#bestiary-dialog strong')).toHaveText('32');
+    await master.locator('[data-beast-action=close]').first().click();
+    await master.locator('#create-element').click();
+    await master.locator('#create-menu [data-tool=monster]').click();
+    await master.locator('#beast-collection').selectOption('DND-2014-Starter');
+    await master.locator('#beast-select').selectOption('srd51-goblin');
+    await expect(master.locator('#beast-preview img')).toHaveJSProperty('naturalWidth', 512);
+    await capture(`bestiary-valdombra-${language}`);
+    await master.locator('[data-beast-action=close]').first().click();
+  };
   await master.locator('[data-tab=entities]').click();
   await master.locator('[data-tool=reveal]').click();
   await master.locator('[data-fog-mode=polygon]').click();
   await capture('master-valdombra-it');
   await notebook('it');
+  await bestiary('it');
 
   for (const phase of ['day', 'night']) {
     const toggle = master.locator('[data-action=phase-toggle]');
@@ -106,13 +122,15 @@ try {
     await capture(`player-valdombra-${phase}`, player);
   }
   await master.locator('[data-action=phase-toggle]').click();
-  await master.locator('[data-action=save]').click();
+  await master.locator('#campaign-actions-trigger').click();
+  await master.locator('#campaign-actions [data-action=save]').click();
   await expect(master.locator('#save-status')).toContainText('Salvato nel browser');
   await master.locator('[data-action=campaign-menu]').click();
   const download = master.waitForEvent('download');
   await master.locator('[data-action=export]').click();
   await (await download).saveAs(`${output}/valdombra-demo.zip`);
-  await master.keyboard.press('Escape');
+  if (await master.locator('#modal').isVisible())
+    await master.locator('#modal [data-action=close-modal]').first().click();
   await master.locator('#language-select').selectOption('en');
   // Translate only the public, fictional demo used for these English screenshots.
   // Authored campaign content is never translated by the app itself.
@@ -183,8 +201,9 @@ try {
   await master.locator('[data-fog-mode=polygon]').click();
   await capture('master-valdombra-en');
   await notebook('en');
+  await bestiary('en');
   expect(errors).toEqual([]);
-  console.log(`Captured GitRealms 0.2.0 and exported the bundled demo in ${output}`);
+  console.log(`Captured GitRealms ${site.appRelease} and exported the bundled demo in ${output}`);
 } finally {
   await browser.close();
 }

@@ -1,11 +1,14 @@
 import { test, expect } from '@playwright/test';
-import { site, sourceZip } from '../../src/config.ts';
+import { site, sourceZip, bestiaryDownload } from '../../src/config.ts';
 
 test('static Italian and English pages, keyboard view tabs and FAQ work', async ({ page }) => {
   const errors: string[] = [];
   page.on('pageerror', (e) => errors.push(e.message));
   await page.goto('/');
   await expect(page.locator('h1')).toContainText('Il tuo mondo.');
+  await expect(page.locator('.release-badge')).toContainText(site.appRelease);
+  await expect(page.locator('.bestiary-download')).toHaveAttribute('href', bestiaryDownload);
+  await expect(page.locator('#bestiary')).toContainText('32');
   await expect(page.locator('.purpose')).toContainText('Baldur’s Gate II');
   await page.locator('#navigation a[href="#installation"]').click();
   await expect(page.locator('#installation h2')).toContainText('Non serve essere programmatori.');
@@ -15,6 +18,7 @@ test('static Italian and English pages, keyboard view tabs and FAQ work', async 
   ).toHaveAttribute('href', sourceZip);
   await expect(page.locator('.recommended a.button')).toHaveAttribute('href', '/app/');
   await expect(page.locator('#master-preview')).toBeVisible();
+  await expect(page.locator('#master-preview img')).toHaveJSProperty('naturalHeight', 900);
   await expect(page.locator('#master-preview img')).toHaveAttribute(
     'src',
     '/assets/master-valdombra-it.jpg',
@@ -36,6 +40,9 @@ test('static Italian and English pages, keyboard view tabs and FAQ work', async 
     'Azzurro: neutrale',
   );
   await page.locator('.product').screenshot({ path: 'test-results/home-notebook.png' });
+  await page.keyboard.press('ArrowRight');
+  await expect(page.locator('#bestiary-tab')).toHaveAttribute('aria-selected', 'true');
+  await expect(page.locator('#bestiary-preview img')).toHaveJSProperty('naturalWidth', 1600);
   await page.keyboard.press('ArrowRight');
   await expect(page.locator('#player-tab')).toHaveAttribute('aria-selected', 'true');
   await expect(page.locator('#player-preview')).toBeVisible();
@@ -109,6 +116,13 @@ test('mobile navigation and both languages fit without horizontal overflow', asy
     });
     expect(layout.scroll <= layout.width, JSON.stringify(layout)).toBe(true);
   }
+  for (const width of [800, 900, 1024]) {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto('/en/');
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(
+      width,
+    );
+  }
   await page.screenshot({ path: 'test-results/site-mobile.png', fullPage: true });
 });
 
@@ -126,6 +140,9 @@ test('the website remains readable with JavaScript disabled', async ({ browser }
   await expect(
     page.getByRole('link', { name: `Download ZIP · ${site.appRelease}` }),
   ).toHaveAttribute('href', sourceZip);
+  await expect(page.locator('#bestiary')).toContainText('32 illustrated creatures');
+  await expect(page.locator('.bestiary-download')).toHaveAttribute('href', bestiaryDownload);
+  await expect(page.locator('.release-badge')).toContainText(site.appRelease);
   await expect(page.locator('.faq summary').first()).toBeVisible();
   await context.close();
 });
@@ -167,4 +184,19 @@ test('embedded PWA loads its assets under /app and its offline cache leaves the 
     '/assets/master-valdombra-en.jpg',
   );
   expect(await page.evaluate(() => navigator.serviceWorker.controller)).toBeNull();
+});
+
+test('bestiary downloads directly as a portable JSON without navigating away or requiring GitHub', async ({
+  page,
+}) => {
+  await page.goto('/');
+  const event = page.waitForEvent('download');
+  await page.locator('.bestiary-download').click();
+  const file = await event;
+  expect(file.suggestedFilename()).toBe(`${site.bestiaryCollection}.json`);
+  const { readFile } = await import('node:fs/promises');
+  const pack = JSON.parse(await readFile((await file.path())!, 'utf8'));
+  expect(pack.entries).toHaveLength(32);
+  expect(pack.collection.id).toBe(site.bestiaryCollection);
+  expect(new URL(page.url()).pathname).toBe('/');
 });

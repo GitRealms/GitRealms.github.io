@@ -7,3 +7,5 @@ public/assets/
 .software/
 index.html
 en/index.html
+# Generated collection packs mirrored byte-for-byte from GitRealms/Bestiary.
+public/downloads/*.json
