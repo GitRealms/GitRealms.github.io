@@ -35,10 +35,14 @@ test('current release and bestiary coverage remain consistent in both static lan
     assert.ok(html.includes(`href="${site.bestiary}/tree/main/collections"`));
     assert.ok(html.includes('id="bestiary"'));
     assert.ok(html.includes(`/assets/bestiary-valdombra-${language}.jpg`));
-    assert.ok(content[language].bestiary.coverage.includes('32'));
+    assert.ok(content[language].bestiary.coverage.includes('IT/EN'));
     assert.ok(content[language].bestiary.coverage.includes('2014'));
     assert.ok(content[language].bestiary.coverage.includes('homebrew'));
-    assert.equal(html.includes('330'), false);
+    assert.doesNotMatch(
+      content[language].bestiary.coverage,
+      /(?<![\d.])\d+ (?:creatures?|illustrated creatures)\b/,
+    );
+    assert.doesNotMatch(content[language].bestiary.fileNote, /\d+ (?:ritratti|portraits)/);
     assert.equal(html.includes('0.2.0'), false);
     assert.equal(html.includes('0.3.0'), false);
     assert.ok(html.includes('width="1600" height="900"'));
@@ -53,10 +57,20 @@ test('direct bestiary download is a complete portable collection with embedded p
   assert.equal(pack.format, 'gitrealms-bestiary');
   assert.equal(pack.version, 1);
   assert.equal(pack.collection.id, site.bestiaryCollection);
-  assert.equal(pack.entries.length, 32);
+  assert.equal(pack.collection.version, '0.2.0');
+  assert.equal(pack.entries.length, pack.collection.coverage.total);
   assert.ok(
-    pack.entries.every((beast: { portrait: string }) =>
-      /^data:image\/webp;base64,/.test(beast.portrait),
+    pack.entries.every(
+      (beast: {
+        portrait: string;
+        englishName: string;
+        description: string;
+        descriptionIt: string;
+      }) =>
+        /^data:image\/webp;base64,/.test(beast.portrait) &&
+        beast.englishName &&
+        beast.description &&
+        beast.descriptionIt,
     ),
   );
   assert.ok(pack.attribution.includes('Creative Commons Attribution 4.0'));

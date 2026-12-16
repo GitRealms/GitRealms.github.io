@@ -8,7 +8,7 @@ test('static Italian and English pages, keyboard view tabs and FAQ work', async 
   await expect(page.locator('h1')).toContainText('Il tuo mondo.');
   await expect(page.locator('.release-badge')).toContainText(site.appRelease);
   await expect(page.locator('.bestiary-download')).toHaveAttribute('href', bestiaryDownload);
-  await expect(page.locator('#bestiary')).toContainText('32');
+  await expect(page.locator('#bestiary')).toContainText('Nomi e descrizioni IT/EN');
   await expect(page.locator('.purpose')).toContainText('Baldur’s Gate II');
   await page.locator('#navigation a[href="#installation"]').click();
   await expect(page.locator('#installation h2')).toContainText('Non serve essere programmatori.');
@@ -140,7 +140,7 @@ test('the website remains readable with JavaScript disabled', async ({ browser }
   await expect(
     page.getByRole('link', { name: `Download ZIP · ${site.appRelease}` }),
   ).toHaveAttribute('href', sourceZip);
-  await expect(page.locator('#bestiary')).toContainText('32 illustrated creatures');
+  await expect(page.locator('#bestiary')).toContainText('Names and descriptions in IT/EN');
   await expect(page.locator('.bestiary-download')).toHaveAttribute('href', bestiaryDownload);
   await expect(page.locator('.release-badge')).toContainText(site.appRelease);
   await expect(page.locator('.faq summary').first()).toBeVisible();
@@ -196,7 +196,8 @@ test('bestiary downloads directly as a portable JSON without navigating away or 
   expect(file.suggestedFilename()).toBe(`${site.bestiaryCollection}.json`);
   const { readFile } = await import('node:fs/promises');
   const pack = JSON.parse(await readFile((await file.path())!, 'utf8'));
-  expect(pack.entries).toHaveLength(32);
+  expect(pack.entries).toHaveLength(pack.collection.coverage.total);
+  expect(pack.entries.every((entry: { descriptionIt?: string }) => entry.descriptionIt)).toBe(true);
   expect(pack.collection.id).toBe(site.bestiaryCollection);
   expect(new URL(page.url()).pathname).toBe('/');
 });
