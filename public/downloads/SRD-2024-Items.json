@@ -1,0 +1,6949 @@
+{
+  "format": "gitrealms-items",
+  "version": 1,
+  "name": "D&D 2024 · SRD 5.2.1",
+  "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode. Item names and pricing data have been extracted and reformatted.",
+  "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf",
+  "entries": [
+    {
+      "id": "equipment-acid",
+      "name": "Acid",
+      "category": "equipment",
+      "page": 94,
+      "price": {
+        "amount": 25,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-airship",
+      "name": "Airship",
+      "category": "equipment",
+      "page": 101,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "transport"
+    },
+    {
+      "id": "equipment-alchemist-s-fire",
+      "name": "Alchemist’s Fire",
+      "category": "equipment",
+      "page": 94,
+      "price": {
+        "amount": 50,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-alchemist-s-supplies",
+      "name": "Alchemist’s Supplies",
+      "category": "equipment",
+      "page": 93,
+      "price": {
+        "amount": 50,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-antitoxin",
+      "name": "Antitoxin",
+      "category": "equipment",
+      "page": 96,
+      "price": {
+        "amount": 50,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-arcane-focus-crystal",
+      "name": "Arcane Focus: Crystal",
+      "category": "equipment",
+      "page": 96,
+      "price": {
+        "amount": 10,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "focus"
+    },
+    {
+      "id": "equipment-arcane-focus-orb",
+      "name": "Arcane Focus: Orb",
+      "category": "equipment",
+      "page": 96,
+      "price": {
+        "amount": 20,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "focus"
+    },
+    {
+      "id": "equipment-arcane-focus-rod",
+      "name": "Arcane Focus: Rod",
+      "category": "equipment",
+      "page": 96,
+      "price": {
+        "amount": 10,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "focus"
+    },
+    {
+      "id": "equipment-arcane-focus-staff-also-a-quarterstaff",
+      "name": "Arcane Focus: Staff (also a Quarterstaff)",
+      "category": "equipment",
+      "page": 96,
+      "price": {
+        "amount": 5,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "focus"
+    },
+    {
+      "id": "equipment-arcane-focus-wand",
+      "name": "Arcane Focus: Wand",
+      "category": "equipment",
+      "page": 96,
+      "price": {
+        "amount": 10,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "focus"
+    },
+    {
+      "id": "equipment-arrows",
+      "name": "Arrows",
+      "category": "equipment",
+      "page": 96,
+      "price": {
+        "amount": 1,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "ammunition",
+      "quantity": 20
+    },
+    {
+      "id": "equipment-backpack",
+      "name": "Backpack",
+      "category": "equipment",
+      "page": 96,
+      "price": {
+        "amount": 2,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-bagpipes",
+      "name": "Bagpipes",
+      "category": "equipment",
+      "page": 94,
+      "price": {
+        "amount": 30,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-ball-bearings",
+      "name": "Ball Bearings",
+      "category": "equipment",
+      "page": 96,
+      "price": {
+        "amount": 1,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear",
+      "quantity": 1000
+    },
+    {
+      "id": "equipment-barrel",
+      "name": "Barrel",
+      "category": "equipment",
+      "page": 96,
+      "price": {
+        "amount": 2,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-basket",
+      "name": "Basket",
+      "category": "equipment",
+      "page": 96,
+      "price": {
+        "amount": 4,
+        "currency": "SP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-battleaxe",
+      "name": "Battleaxe",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 10,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-bedroll",
+      "name": "Bedroll",
+      "category": "equipment",
+      "page": 96,
+      "price": {
+        "amount": 1,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-bell",
+      "name": "Bell",
+      "category": "equipment",
+      "page": 96,
+      "price": {
+        "amount": 1,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-blanket",
+      "name": "Blanket",
+      "category": "equipment",
+      "page": 96,
+      "price": {
+        "amount": 5,
+        "currency": "SP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-block-and-tackle",
+      "name": "Block and Tackle",
+      "category": "equipment",
+      "page": 96,
+      "price": {
+        "amount": 1,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-blowgun",
+      "name": "Blowgun",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 10,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-bolts",
+      "name": "Bolts",
+      "category": "equipment",
+      "page": 96,
+      "price": {
+        "amount": 1,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "ammunition",
+      "quantity": 20
+    },
+    {
+      "id": "equipment-book",
+      "name": "Book",
+      "category": "equipment",
+      "page": 96,
+      "price": {
+        "amount": 25,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-bottle-glass",
+      "name": "Bottle, Glass",
+      "category": "equipment",
+      "page": 96,
+      "price": {
+        "amount": 2,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-breastplate",
+      "name": "Breastplate",
+      "category": "equipment",
+      "page": 92,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "armor"
+    },
+    {
+      "id": "equipment-brewer-s-supplies",
+      "name": "Brewer’s Supplies",
+      "category": "equipment",
+      "page": 93,
+      "price": {
+        "amount": 20,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-bucket",
+      "name": "Bucket",
+      "category": "equipment",
+      "page": 96,
+      "price": {
+        "amount": 5,
+        "currency": "CP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-bullets-firearm",
+      "name": "Bullets, Firearm",
+      "category": "equipment",
+      "page": 96,
+      "price": {
+        "amount": 3,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "ammunition",
+      "quantity": 10
+    },
+    {
+      "id": "equipment-bullets-sling",
+      "name": "Bullets, Sling",
+      "category": "equipment",
+      "page": 96,
+      "price": {
+        "amount": 4,
+        "currency": "CP"
+      },
+      "pricing": "listed",
+      "subcategory": "ammunition",
+      "quantity": 20
+    },
+    {
+      "id": "equipment-burglar-s-pack",
+      "name": "Burglar’s Pack",
+      "category": "equipment",
+      "page": 96,
+      "price": {
+        "amount": 16,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-calligrapher-s-supplies",
+      "name": "Calligrapher’s Supplies",
+      "category": "equipment",
+      "page": 93,
+      "price": {
+        "amount": 10,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-caltrops",
+      "name": "Caltrops",
+      "category": "equipment",
+      "page": 96,
+      "price": {
+        "amount": 1,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear",
+      "quantity": 20
+    },
+    {
+      "id": "equipment-camel",
+      "name": "Camel",
+      "category": "equipment",
+      "page": 100,
+      "price": {
+        "amount": 50,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "mount"
+    },
+    {
+      "id": "equipment-candle",
+      "name": "Candle",
+      "category": "equipment",
+      "page": 96,
+      "price": {
+        "amount": 1,
+        "currency": "CP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-carpenter-s-tools",
+      "name": "Carpenter’s Tools",
+      "category": "equipment",
+      "page": 93,
+      "price": {
+        "amount": 8,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-carriage",
+      "name": "Carriage",
+      "category": "equipment",
+      "page": 100,
+      "price": {
+        "amount": 100,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "transport"
+    },
+    {
+      "id": "equipment-cart",
+      "name": "Cart",
+      "category": "equipment",
+      "page": 100,
+      "price": {
+        "amount": 15,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "transport"
+    },
+    {
+      "id": "equipment-cartographer-s-tools",
+      "name": "Cartographer’s Tools",
+      "category": "equipment",
+      "page": 93,
+      "price": {
+        "amount": 15,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-case-crossbow-bolt",
+      "name": "Case, Crossbow Bolt",
+      "category": "equipment",
+      "page": 96,
+      "price": {
+        "amount": 1,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-case-map-or-scroll",
+      "name": "Case, Map or Scroll",
+      "category": "equipment",
+      "page": 96,
+      "price": {
+        "amount": 1,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-chain",
+      "name": "Chain",
+      "category": "equipment",
+      "page": 96,
+      "price": {
+        "amount": 5,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-chain-mail",
+      "name": "Chain Mail",
+      "category": "equipment",
+      "page": 92,
+      "price": {
+        "amount": 75,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "armor"
+    },
+    {
+      "id": "equipment-chain-shirt",
+      "name": "Chain Shirt",
+      "category": "equipment",
+      "page": 92,
+      "price": {
+        "amount": 50,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "armor"
+    },
+    {
+      "id": "equipment-chariot",
+      "name": "Chariot",
+      "category": "equipment",
+      "page": 100,
+      "price": {
+        "amount": 250,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "transport"
+    },
+    {
+      "id": "equipment-chest",
+      "name": "Chest",
+      "category": "equipment",
+      "page": 97,
+      "price": {
+        "amount": 5,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-climber-s-kit",
+      "name": "Climber’s Kit",
+      "category": "equipment",
+      "page": 97,
+      "price": {
+        "amount": 25,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-clothes-fine",
+      "name": "Clothes, Fine",
+      "category": "equipment",
+      "page": 97,
+      "price": {
+        "amount": 15,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-clothes-traveler-s",
+      "name": "Clothes, Traveler’s",
+      "category": "equipment",
+      "page": 97,
+      "price": {
+        "amount": 2,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-club",
+      "name": "Club",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 1,
+        "currency": "SP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-cobbler-s-tools",
+      "name": "Cobbler’s Tools",
+      "category": "equipment",
+      "page": 93,
+      "price": {
+        "amount": 5,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-component-pouch",
+      "name": "Component Pouch",
+      "category": "equipment",
+      "page": 97,
+      "price": {
+        "amount": 25,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-cook-s-utensils",
+      "name": "Cook’s Utensils",
+      "category": "equipment",
+      "page": 93,
+      "price": {
+        "amount": 1,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-costume",
+      "name": "Costume",
+      "category": "equipment",
+      "page": 97,
+      "price": {
+        "amount": 5,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-crowbar",
+      "name": "Crowbar",
+      "category": "equipment",
+      "page": 97,
+      "price": {
+        "amount": 2,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-dagger",
+      "name": "Dagger",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 2,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-dart",
+      "name": "Dart",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 5,
+        "currency": "CP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-dice",
+      "name": "Dice",
+      "category": "equipment",
+      "page": 94,
+      "price": {
+        "amount": 1,
+        "currency": "SP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-diplomat-s-pack",
+      "name": "Diplomat’s Pack",
+      "category": "equipment",
+      "page": 97,
+      "price": {
+        "amount": 39,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-disguise-kit",
+      "name": "Disguise Kit",
+      "category": "equipment",
+      "page": 94,
+      "price": {
+        "amount": 25,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-dragonchess",
+      "name": "Dragonchess",
+      "category": "equipment",
+      "page": 94,
+      "price": {
+        "amount": 1,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-druidic-focus-sprig-of-mistletoe",
+      "name": "Druidic Focus: Sprig of mistletoe",
+      "category": "equipment",
+      "page": 97,
+      "price": {
+        "amount": 1,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "focus"
+    },
+    {
+      "id": "equipment-druidic-focus-wooden-staff-also-a-quarterstaff",
+      "name": "Druidic Focus: Wooden staff (also a Quarterstaff)",
+      "category": "equipment",
+      "page": 97,
+      "price": {
+        "amount": 5,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "focus"
+    },
+    {
+      "id": "equipment-druidic-focus-yew-wand",
+      "name": "Druidic Focus: Yew wand",
+      "category": "equipment",
+      "page": 97,
+      "price": {
+        "amount": 10,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "focus"
+    },
+    {
+      "id": "equipment-drum",
+      "name": "Drum",
+      "category": "equipment",
+      "page": 94,
+      "price": {
+        "amount": 6,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-dulcimer",
+      "name": "Dulcimer",
+      "category": "equipment",
+      "page": 94,
+      "price": {
+        "amount": 25,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-dungeoneer-s-pack",
+      "name": "Dungeoneer’s Pack",
+      "category": "equipment",
+      "page": 97,
+      "price": {
+        "amount": 12,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-elephant",
+      "name": "Elephant",
+      "category": "equipment",
+      "page": 100,
+      "price": {
+        "amount": 200,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "mount"
+    },
+    {
+      "id": "equipment-entertainer-s-pack",
+      "name": "Entertainer’s Pack",
+      "category": "equipment",
+      "page": 97,
+      "price": {
+        "amount": 40,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-explorer-s-pack",
+      "name": "Explorer’s Pack",
+      "category": "equipment",
+      "page": 97,
+      "price": {
+        "amount": 10,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-feed-per-day",
+      "name": "Feed per day",
+      "category": "equipment",
+      "page": 100,
+      "price": {
+        "amount": 5,
+        "currency": "CP"
+      },
+      "pricing": "listed",
+      "subcategory": "transport"
+    },
+    {
+      "id": "equipment-flail",
+      "name": "Flail",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 10,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-flask",
+      "name": "Flask",
+      "category": "equipment",
+      "page": 97,
+      "price": {
+        "amount": 2,
+        "currency": "CP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-flute",
+      "name": "Flute",
+      "category": "equipment",
+      "page": 94,
+      "price": {
+        "amount": 2,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-forgery-kit",
+      "name": "Forgery Kit",
+      "category": "equipment",
+      "page": 94,
+      "price": {
+        "amount": 15,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-galley",
+      "name": "Galley",
+      "category": "equipment",
+      "page": 101,
+      "price": {
+        "amount": 30000,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "transport"
+    },
+    {
+      "id": "equipment-glaive",
+      "name": "Glaive",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 20,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-glassblower-s-tools",
+      "name": "Glassblower’s Tools",
+      "category": "equipment",
+      "page": 93,
+      "price": {
+        "amount": 30,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-grappling-hook",
+      "name": "Grappling Hook",
+      "category": "equipment",
+      "page": 97,
+      "price": {
+        "amount": 2,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-greataxe",
+      "name": "Greataxe",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 30,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-greatclub",
+      "name": "Greatclub",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 2,
+        "currency": "SP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-greatsword",
+      "name": "Greatsword",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 50,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-halberd",
+      "name": "Halberd",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 20,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-half-plate-armor",
+      "name": "Half Plate Armor",
+      "category": "equipment",
+      "page": 92,
+      "price": {
+        "amount": 750,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "armor"
+    },
+    {
+      "id": "equipment-hand-crossbow",
+      "name": "Hand Crossbow",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 75,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-handaxe",
+      "name": "Handaxe",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 5,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-healer-s-kit",
+      "name": "Healer’s Kit",
+      "category": "equipment",
+      "page": 97,
+      "price": {
+        "amount": 5,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-heavy-crossbow",
+      "name": "Heavy Crossbow",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 50,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-herbalism-kit",
+      "name": "Herbalism Kit",
+      "category": "equipment",
+      "page": 94,
+      "price": {
+        "amount": 5,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-hide-armor",
+      "name": "Hide Armor",
+      "category": "equipment",
+      "page": 92,
+      "price": {
+        "amount": 10,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "armor"
+    },
+    {
+      "id": "equipment-holy-symbol-amulet-worn-or-held",
+      "name": "Holy Symbol: Amulet (worn or held)",
+      "category": "equipment",
+      "page": 97,
+      "price": {
+        "amount": 5,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "focus"
+    },
+    {
+      "id": "equipment-holy-symbol-emblem-borne-on-fabric-or-a-shield",
+      "name": "Holy Symbol: Emblem (borne on fabric or a Shield)",
+      "category": "equipment",
+      "page": 97,
+      "price": {
+        "amount": 5,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "focus"
+    },
+    {
+      "id": "equipment-holy-symbol-reliquary-held",
+      "name": "Holy Symbol: Reliquary (held)",
+      "category": "equipment",
+      "page": 97,
+      "price": {
+        "amount": 5,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "focus"
+    },
+    {
+      "id": "equipment-holy-water",
+      "name": "Holy Water",
+      "category": "equipment",
+      "page": 97,
+      "price": {
+        "amount": 25,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-horn",
+      "name": "Horn",
+      "category": "equipment",
+      "page": 94,
+      "price": {
+        "amount": 3,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-horse-draft",
+      "name": "Horse, Draft",
+      "category": "equipment",
+      "page": 100,
+      "price": {
+        "amount": 50,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "mount"
+    },
+    {
+      "id": "equipment-horse-riding",
+      "name": "Horse, Riding",
+      "category": "equipment",
+      "page": 100,
+      "price": {
+        "amount": 75,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "mount"
+    },
+    {
+      "id": "equipment-hunting-trap",
+      "name": "Hunting Trap",
+      "category": "equipment",
+      "page": 97,
+      "price": {
+        "amount": 5,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-ink",
+      "name": "Ink",
+      "category": "equipment",
+      "page": 98,
+      "price": {
+        "amount": 10,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-ink-pen",
+      "name": "Ink Pen",
+      "category": "equipment",
+      "page": 98,
+      "price": {
+        "amount": 2,
+        "currency": "CP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-javelin",
+      "name": "Javelin",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 5,
+        "currency": "SP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-jeweler-s-tools",
+      "name": "Jeweler’s Tools",
+      "category": "equipment",
+      "page": 93,
+      "price": {
+        "amount": 25,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-jug",
+      "name": "Jug",
+      "category": "equipment",
+      "page": 98,
+      "price": {
+        "amount": 2,
+        "currency": "CP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-keelboat",
+      "name": "Keelboat",
+      "category": "equipment",
+      "page": 101,
+      "price": {
+        "amount": 3000,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "transport"
+    },
+    {
+      "id": "equipment-ladder",
+      "name": "Ladder",
+      "category": "equipment",
+      "page": 98,
+      "price": {
+        "amount": 1,
+        "currency": "SP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-lamp",
+      "name": "Lamp",
+      "category": "equipment",
+      "page": 98,
+      "price": {
+        "amount": 5,
+        "currency": "SP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-lance",
+      "name": "Lance",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 10,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-lantern-bullseye",
+      "name": "Lantern, Bullseye",
+      "category": "equipment",
+      "page": 98,
+      "price": {
+        "amount": 10,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-lantern-hooded",
+      "name": "Lantern, Hooded",
+      "category": "equipment",
+      "page": 98,
+      "price": {
+        "amount": 5,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-leather-armor",
+      "name": "Leather Armor",
+      "category": "equipment",
+      "page": 92,
+      "price": {
+        "amount": 10,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "armor"
+    },
+    {
+      "id": "equipment-leatherworker-s-tools",
+      "name": "Leatherworker’s Tools",
+      "category": "equipment",
+      "page": 93,
+      "price": {
+        "amount": 5,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-light-crossbow",
+      "name": "Light Crossbow",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 25,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-light-hammer",
+      "name": "Light Hammer",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 2,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-lock",
+      "name": "Lock",
+      "category": "equipment",
+      "page": 98,
+      "price": {
+        "amount": 10,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-longbow",
+      "name": "Longbow",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 50,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-longship",
+      "name": "Longship",
+      "category": "equipment",
+      "page": 101,
+      "price": {
+        "amount": 10000,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "transport"
+    },
+    {
+      "id": "equipment-longsword",
+      "name": "Longsword",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 15,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-lute",
+      "name": "Lute",
+      "category": "equipment",
+      "page": 94,
+      "price": {
+        "amount": 35,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-lyre",
+      "name": "Lyre",
+      "category": "equipment",
+      "page": 94,
+      "price": {
+        "amount": 30,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-mace",
+      "name": "Mace",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 5,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-magnifying-glass",
+      "name": "Magnifying Glass",
+      "category": "equipment",
+      "page": 98,
+      "price": {
+        "amount": 100,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-manacles",
+      "name": "Manacles",
+      "category": "equipment",
+      "page": 98,
+      "price": {
+        "amount": 2,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-map",
+      "name": "Map",
+      "category": "equipment",
+      "page": 98,
+      "price": {
+        "amount": 1,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-mason-s-tools",
+      "name": "Mason’s Tools",
+      "category": "equipment",
+      "page": 93,
+      "price": {
+        "amount": 10,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-mastiff",
+      "name": "Mastiff",
+      "category": "equipment",
+      "page": 100,
+      "price": {
+        "amount": 25,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "mount"
+    },
+    {
+      "id": "equipment-maul",
+      "name": "Maul",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 10,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-mirror",
+      "name": "Mirror",
+      "category": "equipment",
+      "page": 98,
+      "price": {
+        "amount": 5,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-morningstar",
+      "name": "Morningstar",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 15,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-mule",
+      "name": "Mule",
+      "category": "equipment",
+      "page": 100,
+      "price": {
+        "amount": 8,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "mount"
+    },
+    {
+      "id": "equipment-musket",
+      "name": "Musket",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 500,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-navigator-s-tools",
+      "name": "Navigator’s Tools",
+      "category": "equipment",
+      "page": 94,
+      "price": {
+        "amount": 25,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-needles",
+      "name": "Needles",
+      "category": "equipment",
+      "page": 96,
+      "price": {
+        "amount": 1,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "ammunition",
+      "quantity": 50
+    },
+    {
+      "id": "equipment-net",
+      "name": "Net",
+      "category": "equipment",
+      "page": 98,
+      "price": {
+        "amount": 1,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-oil",
+      "name": "Oil",
+      "category": "equipment",
+      "page": 98,
+      "price": {
+        "amount": 1,
+        "currency": "SP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-padded-armor",
+      "name": "Padded Armor",
+      "category": "equipment",
+      "page": 92,
+      "price": {
+        "amount": 5,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "armor"
+    },
+    {
+      "id": "equipment-painter-s-supplies",
+      "name": "Painter’s Supplies",
+      "category": "equipment",
+      "page": 93,
+      "price": {
+        "amount": 10,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-pan-flute",
+      "name": "Pan Flute",
+      "category": "equipment",
+      "page": 94,
+      "price": {
+        "amount": 12,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-paper",
+      "name": "Paper",
+      "category": "equipment",
+      "page": 99,
+      "price": {
+        "amount": 2,
+        "currency": "SP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-parchment",
+      "name": "Parchment",
+      "category": "equipment",
+      "page": 99,
+      "price": {
+        "amount": 1,
+        "currency": "SP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-perfume",
+      "name": "Perfume",
+      "category": "equipment",
+      "page": 99,
+      "price": {
+        "amount": 5,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-pike",
+      "name": "Pike",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 5,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-pistol",
+      "name": "Pistol",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 250,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-plate-armor",
+      "name": "Plate Armor",
+      "category": "equipment",
+      "page": 92,
+      "price": {
+        "amount": 1500,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "armor"
+    },
+    {
+      "id": "equipment-playing-cards",
+      "name": "Playing Cards",
+      "category": "equipment",
+      "page": 94,
+      "price": {
+        "amount": 5,
+        "currency": "SP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-poison-basic",
+      "name": "Poison, Basic",
+      "category": "equipment",
+      "page": 99,
+      "price": {
+        "amount": 100,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-poisoner-s-kit",
+      "name": "Poisoner’s Kit",
+      "category": "equipment",
+      "page": 94,
+      "price": {
+        "amount": 50,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-pole",
+      "name": "Pole",
+      "category": "equipment",
+      "page": 99,
+      "price": {
+        "amount": 5,
+        "currency": "CP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-pony",
+      "name": "Pony",
+      "category": "equipment",
+      "page": 100,
+      "price": {
+        "amount": 30,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "mount"
+    },
+    {
+      "id": "equipment-pot-iron",
+      "name": "Pot, Iron",
+      "category": "equipment",
+      "page": 99,
+      "price": {
+        "amount": 2,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-potter-s-tools",
+      "name": "Potter’s Tools",
+      "category": "equipment",
+      "page": 93,
+      "price": {
+        "amount": 10,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-pouch",
+      "name": "Pouch",
+      "category": "equipment",
+      "page": 99,
+      "price": {
+        "amount": 5,
+        "currency": "SP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-priest-s-pack",
+      "name": "Priest’s Pack",
+      "category": "equipment",
+      "page": 99,
+      "price": {
+        "amount": 33,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-quarterstaff",
+      "name": "Quarterstaff",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 2,
+        "currency": "SP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-quiver",
+      "name": "Quiver",
+      "category": "equipment",
+      "page": 99,
+      "price": {
+        "amount": 1,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-ram-portable",
+      "name": "Ram, Portable",
+      "category": "equipment",
+      "page": 99,
+      "price": {
+        "amount": 4,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-rapier",
+      "name": "Rapier",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 25,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-rations",
+      "name": "Rations",
+      "category": "equipment",
+      "page": 99,
+      "price": {
+        "amount": 5,
+        "currency": "SP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-ring-mail",
+      "name": "Ring Mail",
+      "category": "equipment",
+      "page": 92,
+      "price": {
+        "amount": 30,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "armor"
+    },
+    {
+      "id": "equipment-robe",
+      "name": "Robe",
+      "category": "equipment",
+      "page": 99,
+      "price": {
+        "amount": 1,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-rope",
+      "name": "Rope",
+      "category": "equipment",
+      "page": 99,
+      "price": {
+        "amount": 1,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-rowboat",
+      "name": "Rowboat",
+      "category": "equipment",
+      "page": 101,
+      "price": {
+        "amount": 50,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "transport"
+    },
+    {
+      "id": "equipment-sack",
+      "name": "Sack",
+      "category": "equipment",
+      "page": 99,
+      "price": {
+        "amount": 1,
+        "currency": "CP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-saddle-exotic",
+      "name": "Saddle, Exotic",
+      "category": "equipment",
+      "page": 100,
+      "price": {
+        "amount": 60,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "transport"
+    },
+    {
+      "id": "equipment-saddle-military",
+      "name": "Saddle, Military",
+      "category": "equipment",
+      "page": 100,
+      "price": {
+        "amount": 20,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "transport"
+    },
+    {
+      "id": "equipment-saddle-riding",
+      "name": "Saddle, Riding",
+      "category": "equipment",
+      "page": 100,
+      "price": {
+        "amount": 10,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "transport"
+    },
+    {
+      "id": "equipment-sailing-ship",
+      "name": "Sailing Ship",
+      "category": "equipment",
+      "page": 101,
+      "price": {
+        "amount": 10000,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "transport"
+    },
+    {
+      "id": "equipment-scale-mail",
+      "name": "Scale Mail",
+      "category": "equipment",
+      "page": 92,
+      "price": {
+        "amount": 50,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "armor"
+    },
+    {
+      "id": "equipment-scholar-s-pack",
+      "name": "Scholar’s Pack",
+      "category": "equipment",
+      "page": 99,
+      "price": {
+        "amount": 40,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-scimitar",
+      "name": "Scimitar",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 25,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-shawm",
+      "name": "Shawm",
+      "category": "equipment",
+      "page": 94,
+      "price": {
+        "amount": 2,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-shield",
+      "name": "Shield",
+      "category": "equipment",
+      "page": 92,
+      "price": {
+        "amount": 10,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "armor"
+    },
+    {
+      "id": "equipment-shortbow",
+      "name": "Shortbow",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 25,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-shortsword",
+      "name": "Shortsword",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 10,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-shovel",
+      "name": "Shovel",
+      "category": "equipment",
+      "page": 99,
+      "price": {
+        "amount": 2,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-sickle",
+      "name": "Sickle",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 1,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-signal-whistle",
+      "name": "Signal Whistle",
+      "category": "equipment",
+      "page": 99,
+      "price": {
+        "amount": 5,
+        "currency": "CP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-sled",
+      "name": "Sled",
+      "category": "equipment",
+      "page": 100,
+      "price": {
+        "amount": 20,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "transport"
+    },
+    {
+      "id": "equipment-sling",
+      "name": "Sling",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 1,
+        "currency": "SP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-smith-s-tools",
+      "name": "Smith’s Tools",
+      "category": "equipment",
+      "page": 93,
+      "price": {
+        "amount": 20,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-spear",
+      "name": "Spear",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 1,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-spikes-iron",
+      "name": "Spikes, Iron",
+      "category": "equipment",
+      "page": 100,
+      "price": {
+        "amount": 1,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear",
+      "quantity": 10
+    },
+    {
+      "id": "equipment-splint-armor",
+      "name": "Splint Armor",
+      "category": "equipment",
+      "page": 92,
+      "price": {
+        "amount": 200,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "armor"
+    },
+    {
+      "id": "equipment-spyglass",
+      "name": "Spyglass",
+      "category": "equipment",
+      "page": 100,
+      "price": {
+        "amount": 1000,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-stabling-per-day",
+      "name": "Stabling per day",
+      "category": "equipment",
+      "page": 100,
+      "price": {
+        "amount": 5,
+        "currency": "SP"
+      },
+      "pricing": "listed",
+      "subcategory": "transport"
+    },
+    {
+      "id": "equipment-string",
+      "name": "String",
+      "category": "equipment",
+      "page": 100,
+      "price": {
+        "amount": 1,
+        "currency": "SP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-studded-leather-armor",
+      "name": "Studded Leather Armor",
+      "category": "equipment",
+      "page": 92,
+      "price": {
+        "amount": 45,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "armor"
+    },
+    {
+      "id": "equipment-tent",
+      "name": "Tent",
+      "category": "equipment",
+      "page": 100,
+      "price": {
+        "amount": 2,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-thieves-tools",
+      "name": "Thieves’ Tools",
+      "category": "equipment",
+      "page": 94,
+      "price": {
+        "amount": 25,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-three-dragon-ante",
+      "name": "Three-Dragon Ante",
+      "category": "equipment",
+      "page": 94,
+      "price": {
+        "amount": 1,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-tinderbox",
+      "name": "Tinderbox",
+      "category": "equipment",
+      "page": 100,
+      "price": {
+        "amount": 5,
+        "currency": "SP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-tinker-s-tools",
+      "name": "Tinker’s Tools",
+      "category": "equipment",
+      "page": 94,
+      "price": {
+        "amount": 50,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-torch",
+      "name": "Torch",
+      "category": "equipment",
+      "page": 100,
+      "price": {
+        "amount": 1,
+        "currency": "CP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-trident",
+      "name": "Trident",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 5,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-vial",
+      "name": "Vial",
+      "category": "equipment",
+      "page": 100,
+      "price": {
+        "amount": 1,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-viol",
+      "name": "Viol",
+      "category": "equipment",
+      "page": 94,
+      "price": {
+        "amount": 30,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-wagon",
+      "name": "Wagon",
+      "category": "equipment",
+      "page": 100,
+      "price": {
+        "amount": 35,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "transport"
+    },
+    {
+      "id": "equipment-war-pick",
+      "name": "War Pick",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 5,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-warhammer",
+      "name": "Warhammer",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 15,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-warhorse",
+      "name": "Warhorse",
+      "category": "equipment",
+      "page": 100,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "mount"
+    },
+    {
+      "id": "equipment-warship",
+      "name": "Warship",
+      "category": "equipment",
+      "page": 101,
+      "price": {
+        "amount": 25000,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "transport"
+    },
+    {
+      "id": "equipment-waterskin",
+      "name": "Waterskin",
+      "category": "equipment",
+      "page": 100,
+      "price": {
+        "amount": 2,
+        "currency": "SP"
+      },
+      "pricing": "listed",
+      "subcategory": "gear"
+    },
+    {
+      "id": "equipment-weaver-s-tools",
+      "name": "Weaver’s Tools",
+      "category": "equipment",
+      "page": 94,
+      "price": {
+        "amount": 1,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "equipment-whip",
+      "name": "Whip",
+      "category": "equipment",
+      "page": 91,
+      "price": {
+        "amount": 2,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "weapon"
+    },
+    {
+      "id": "equipment-woodcarver-s-tools",
+      "name": "Woodcarver’s Tools",
+      "category": "equipment",
+      "page": 94,
+      "price": {
+        "amount": 1,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "subcategory": "tool"
+    },
+    {
+      "id": "magic-adamantine-armor",
+      "name": "Adamantine Armor",
+      "category": "magic",
+      "page": 209,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Uncommon",
+      "subcategory": "armor",
+      "attunement": false,
+      "baseItem": "Any Medium or Heavy, Except Hide Armor"
+    },
+    {
+      "id": "magic-ammunition-1",
+      "name": "Ammunition (+1)",
+      "category": "magic",
+      "page": 209,
+      "price": {
+        "amount": 200,
+        "currency": "GP"
+      },
+      "pricing": "ammunition-bundle",
+      "rarity": "Uncommon",
+      "subcategory": "weapon",
+      "attunement": false,
+      "quantity": 10
+    },
+    {
+      "id": "magic-ammunition-2",
+      "name": "Ammunition (+2)",
+      "category": "magic",
+      "page": 209,
+      "price": {
+        "amount": 2000,
+        "currency": "GP"
+      },
+      "pricing": "ammunition-bundle",
+      "rarity": "Rare",
+      "subcategory": "weapon",
+      "attunement": false,
+      "quantity": 10
+    },
+    {
+      "id": "magic-ammunition-3",
+      "name": "Ammunition (+3)",
+      "category": "magic",
+      "page": 209,
+      "price": {
+        "amount": 20000,
+        "currency": "GP"
+      },
+      "pricing": "ammunition-bundle",
+      "rarity": "Very Rare",
+      "subcategory": "weapon",
+      "attunement": false,
+      "quantity": 10
+    },
+    {
+      "id": "magic-ammunition-of-slaying",
+      "name": "Ammunition of Slaying",
+      "category": "magic",
+      "page": 209,
+      "price": {
+        "amount": 20000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Very Rare",
+      "subcategory": "weapon",
+      "attunement": false
+    },
+    {
+      "id": "magic-amulet-of-health",
+      "name": "Amulet of Health",
+      "category": "magic",
+      "page": 209,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-amulet-of-proof-against-detection-and-location",
+      "name": "Amulet of Proof against Detection and Location",
+      "category": "magic",
+      "page": 209,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-amulet-of-the-planes",
+      "name": "Amulet of the Planes",
+      "category": "magic",
+      "page": 209,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-animated-shield",
+      "name": "Animated Shield",
+      "category": "magic",
+      "page": 209,
+      "price": {
+        "amount": 40010,
+        "currency": "GP"
+      },
+      "pricing": "rarity-with-base",
+      "rarity": "Very Rare",
+      "subcategory": "armor",
+      "attunement": true,
+      "baseItem": "equipment-shield"
+    },
+    {
+      "id": "magic-apparatus-of-the-crab",
+      "name": "Apparatus of the Crab",
+      "category": "magic",
+      "page": 210,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Legendary",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-armor-1",
+      "name": "Armor (+1)",
+      "category": "magic",
+      "page": 210,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Rare",
+      "subcategory": "armor",
+      "attunement": false,
+      "baseItem": "Any Light, Medium, or Heavy"
+    },
+    {
+      "id": "magic-armor-2",
+      "name": "Armor (+2)",
+      "category": "magic",
+      "page": 210,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Very Rare",
+      "subcategory": "armor",
+      "attunement": false,
+      "baseItem": "Any Light, Medium, or Heavy"
+    },
+    {
+      "id": "magic-armor-3",
+      "name": "Armor (+3)",
+      "category": "magic",
+      "page": 210,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Legendary",
+      "subcategory": "armor",
+      "attunement": false,
+      "baseItem": "Any Light, Medium, or Heavy"
+    },
+    {
+      "id": "magic-armor-of-invulnerability",
+      "name": "Armor of Invulnerability",
+      "category": "magic",
+      "page": 210,
+      "price": {
+        "amount": 201500,
+        "currency": "GP"
+      },
+      "pricing": "rarity-with-base",
+      "rarity": "Legendary",
+      "subcategory": "armor",
+      "attunement": true,
+      "baseItem": "equipment-plate-armor"
+    },
+    {
+      "id": "magic-armor-of-resistance",
+      "name": "Armor of Resistance",
+      "category": "magic",
+      "page": 210,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Rare",
+      "subcategory": "armor",
+      "attunement": true,
+      "baseItem": "Any Light, Medium, or Heavy"
+    },
+    {
+      "id": "magic-armor-of-vulnerability",
+      "name": "Armor of Vulnerability",
+      "category": "magic",
+      "page": 211,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Rare",
+      "subcategory": "armor",
+      "attunement": true,
+      "baseItem": "Any Light, Medium, or Heavy"
+    },
+    {
+      "id": "magic-arrow-catching-shield",
+      "name": "Arrow-Catching Shield",
+      "category": "magic",
+      "page": 211,
+      "price": {
+        "amount": 4010,
+        "currency": "GP"
+      },
+      "pricing": "rarity-with-base",
+      "rarity": "Rare",
+      "subcategory": "armor",
+      "attunement": true,
+      "baseItem": "equipment-shield"
+    },
+    {
+      "id": "magic-bag-of-beans",
+      "name": "Bag of Beans",
+      "category": "magic",
+      "page": 211,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-bag-of-devouring",
+      "name": "Bag of Devouring",
+      "category": "magic",
+      "page": 212,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-bag-of-holding",
+      "name": "Bag of Holding",
+      "category": "magic",
+      "page": 212,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-bag-of-tricks",
+      "name": "Bag of Tricks",
+      "category": "magic",
+      "page": 212,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-bead-of-force",
+      "name": "Bead of Force",
+      "category": "magic",
+      "page": 212,
+      "price": {
+        "amount": 2000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-bead-of-nourishment",
+      "name": "Bead of Nourishment",
+      "category": "magic",
+      "page": 213,
+      "price": {
+        "amount": 50,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Common",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-belt-of-dwarvenkind",
+      "name": "Belt of Dwarvenkind",
+      "category": "magic",
+      "page": 213,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-belt-of-giant-strength-cloud",
+      "name": "Belt of Giant Strength (Cloud)",
+      "category": "magic",
+      "page": 213,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Legendary",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-belt-of-giant-strength-fire",
+      "name": "Belt of Giant Strength (Fire)",
+      "category": "magic",
+      "page": 213,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-belt-of-giant-strength-frost",
+      "name": "Belt of Giant Strength (Frost)",
+      "category": "magic",
+      "page": 213,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-belt-of-giant-strength-hill",
+      "name": "Belt of Giant Strength (Hill)",
+      "category": "magic",
+      "page": 213,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-belt-of-giant-strength-stone",
+      "name": "Belt of Giant Strength (Stone)",
+      "category": "magic",
+      "page": 213,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-belt-of-giant-strength-storm",
+      "name": "Belt of Giant Strength (Storm)",
+      "category": "magic",
+      "page": 213,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Legendary",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-berserker-axe",
+      "name": "Berserker Axe",
+      "category": "magic",
+      "page": 213,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Rare",
+      "subcategory": "weapon",
+      "attunement": true,
+      "baseItem": "Battleaxe, Greataxe, or Halberd"
+    },
+    {
+      "id": "magic-boots-of-elvenkind",
+      "name": "Boots of Elvenkind",
+      "category": "magic",
+      "page": 213,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-boots-of-levitation",
+      "name": "Boots of Levitation",
+      "category": "magic",
+      "page": 213,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-boots-of-speed",
+      "name": "Boots of Speed",
+      "category": "magic",
+      "page": 214,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-boots-of-striding-and-springing",
+      "name": "Boots of Striding and Springing",
+      "category": "magic",
+      "page": 214,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-boots-of-the-winterlands",
+      "name": "Boots of the Winterlands",
+      "category": "magic",
+      "page": 214,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-bowl-of-commanding-water-elementals",
+      "name": "Bowl of Commanding Water Elementals",
+      "category": "magic",
+      "page": 214,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-bracers-of-archery",
+      "name": "Bracers of Archery",
+      "category": "magic",
+      "page": 214,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-bracers-of-defense",
+      "name": "Bracers of Defense",
+      "category": "magic",
+      "page": 214,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-brazier-of-commanding-fire-elementals",
+      "name": "Brazier of Commanding Fire Elementals",
+      "category": "magic",
+      "page": 214,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-brooch-of-shielding",
+      "name": "Brooch of Shielding",
+      "category": "magic",
+      "page": 214,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-broom-of-flying",
+      "name": "Broom of Flying",
+      "category": "magic",
+      "page": 214,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-candle-of-invocation",
+      "name": "Candle of Invocation",
+      "category": "magic",
+      "page": 214,
+      "price": {
+        "amount": 20000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-cape-of-the-mountebank",
+      "name": "Cape of the Mountebank",
+      "category": "magic",
+      "page": 215,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-carpet-of-flying",
+      "name": "Carpet of Flying",
+      "category": "magic",
+      "page": 215,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-censer-of-controlling-air-elementals",
+      "name": "Censer of Controlling Air Elementals",
+      "category": "magic",
+      "page": 215,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-chime-of-opening",
+      "name": "Chime of Opening",
+      "category": "magic",
+      "page": 215,
+      "price": {
+        "amount": 2000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-circlet-of-blasting",
+      "name": "Circlet of Blasting",
+      "category": "magic",
+      "page": 215,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-cloak-of-arachnida",
+      "name": "Cloak of Arachnida",
+      "category": "magic",
+      "page": 215,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-cloak-of-displacement",
+      "name": "Cloak of Displacement",
+      "category": "magic",
+      "page": 215,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-cloak-of-elvenkind",
+      "name": "Cloak of Elvenkind",
+      "category": "magic",
+      "page": 215,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-cloak-of-invisibility",
+      "name": "Cloak of Invisibility",
+      "category": "magic",
+      "page": 215,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Legendary",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-cloak-of-protection",
+      "name": "Cloak of Protection",
+      "category": "magic",
+      "page": 216,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-cloak-of-the-bat",
+      "name": "Cloak of the Bat",
+      "category": "magic",
+      "page": 216,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-cloak-of-the-manta-ray",
+      "name": "Cloak of the Manta Ray",
+      "category": "magic",
+      "page": 216,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-crystal-ball",
+      "name": "Crystal Ball",
+      "category": "magic",
+      "page": 216,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-crystal-ball-of-mind-reading",
+      "name": "Crystal Ball of Mind Reading",
+      "category": "magic",
+      "page": 216,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Legendary",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-crystal-ball-of-telepathy",
+      "name": "Crystal Ball of Telepathy",
+      "category": "magic",
+      "page": 216,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Legendary",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-crystal-ball-of-true-seeing",
+      "name": "Crystal Ball of True Seeing",
+      "category": "magic",
+      "page": 216,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Legendary",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-cube-of-force",
+      "name": "Cube of Force",
+      "category": "magic",
+      "page": 216,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-cubic-gate",
+      "name": "Cubic Gate",
+      "category": "magic",
+      "page": 216,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Legendary",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-dagger-of-venom",
+      "name": "Dagger of Venom",
+      "category": "magic",
+      "page": 216,
+      "price": {
+        "amount": 4002,
+        "currency": "GP"
+      },
+      "pricing": "rarity-with-base",
+      "rarity": "Rare",
+      "subcategory": "weapon",
+      "attunement": false,
+      "baseItem": "equipment-dagger"
+    },
+    {
+      "id": "magic-dancing-sword",
+      "name": "Dancing Sword",
+      "category": "magic",
+      "page": 217,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Very Rare",
+      "subcategory": "weapon",
+      "attunement": true,
+      "baseItem": "Greatsword, Longsword, Rapier, Scimitar, or Shortsword"
+    },
+    {
+      "id": "magic-decanter-of-endless-water",
+      "name": "Decanter of Endless Water",
+      "category": "magic",
+      "page": 217,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-deck-of-illusions",
+      "name": "Deck of Illusions",
+      "category": "magic",
+      "page": 217,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-defender",
+      "name": "Defender",
+      "category": "magic",
+      "page": 218,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Legendary",
+      "subcategory": "weapon",
+      "attunement": true,
+      "baseItem": "Any Melee Weapon"
+    },
+    {
+      "id": "magic-demon-armor",
+      "name": "Demon Armor",
+      "category": "magic",
+      "page": 218,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Very Rare",
+      "subcategory": "armor",
+      "attunement": true,
+      "baseItem": "Any Light, Medium, or Heavy"
+    },
+    {
+      "id": "magic-dimensional-shackles",
+      "name": "Dimensional Shackles",
+      "category": "magic",
+      "page": 218,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-dragon-orb",
+      "name": "Dragon Orb",
+      "category": "magic",
+      "page": 218,
+      "price": null,
+      "pricing": "priceless",
+      "rarity": "Artifact",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-dragon-scale-mail",
+      "name": "Dragon Scale Mail",
+      "category": "magic",
+      "page": 218,
+      "price": {
+        "amount": 40050,
+        "currency": "GP"
+      },
+      "pricing": "rarity-with-base",
+      "rarity": "Very Rare",
+      "subcategory": "armor",
+      "attunement": true,
+      "baseItem": "equipment-scale-mail"
+    },
+    {
+      "id": "magic-dragon-slayer",
+      "name": "Dragon Slayer",
+      "category": "magic",
+      "page": 219,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Rare",
+      "subcategory": "weapon",
+      "attunement": false,
+      "baseItem": "Any Simple or Martial"
+    },
+    {
+      "id": "magic-dust-of-disappearance",
+      "name": "Dust of Disappearance",
+      "category": "magic",
+      "page": 219,
+      "price": {
+        "amount": 200,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-dust-of-dryness",
+      "name": "Dust of Dryness",
+      "category": "magic",
+      "page": 219,
+      "price": {
+        "amount": 200,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-dust-of-sneezing-and-choking",
+      "name": "Dust of Sneezing and Choking",
+      "category": "magic",
+      "page": 219,
+      "price": {
+        "amount": 200,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-dwarven-plate",
+      "name": "Dwarven Plate",
+      "category": "magic",
+      "page": 219,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Very Rare",
+      "subcategory": "armor",
+      "attunement": false,
+      "baseItem": "Half Plate Armor or Plate Armor"
+    },
+    {
+      "id": "magic-dwarven-thrower",
+      "name": "Dwarven Thrower",
+      "category": "magic",
+      "page": 219,
+      "price": {
+        "amount": 40015,
+        "currency": "GP"
+      },
+      "pricing": "rarity-with-base",
+      "rarity": "Very Rare",
+      "subcategory": "weapon",
+      "attunement": true,
+      "baseItem": "equipment-warhammer"
+    },
+    {
+      "id": "magic-efficient-quiver",
+      "name": "Efficient Quiver",
+      "category": "magic",
+      "page": 219,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-efreeti-bottle",
+      "name": "Efreeti Bottle",
+      "category": "magic",
+      "page": 220,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-elemental-gem",
+      "name": "Elemental Gem",
+      "category": "magic",
+      "page": 220,
+      "price": {
+        "amount": 200,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-elven-chain",
+      "name": "Elven Chain",
+      "category": "magic",
+      "page": 220,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Rare",
+      "subcategory": "armor",
+      "attunement": false,
+      "baseItem": "Chain Mail or Chain Shirt"
+    },
+    {
+      "id": "magic-energy-bow",
+      "name": "Energy Bow",
+      "category": "magic",
+      "page": 220,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Very Rare",
+      "subcategory": "weapon",
+      "attunement": true,
+      "baseItem": "Longbow or Shortbow"
+    },
+    {
+      "id": "magic-eversmoking-bottle",
+      "name": "Eversmoking Bottle",
+      "category": "magic",
+      "page": 220,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-eyes-of-charming",
+      "name": "Eyes of Charming",
+      "category": "magic",
+      "page": 221,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-eyes-of-minute-seeing",
+      "name": "Eyes of Minute Seeing",
+      "category": "magic",
+      "page": 221,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-eyes-of-the-eagle",
+      "name": "Eyes of the Eagle",
+      "category": "magic",
+      "page": 221,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-feather-token-anchor",
+      "name": "Feather Token (Anchor)",
+      "category": "magic",
+      "page": 221,
+      "price": {
+        "amount": 200,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-feather-token-bird",
+      "name": "Feather Token (Bird)",
+      "category": "magic",
+      "page": 221,
+      "price": {
+        "amount": 2000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-feather-token-fan",
+      "name": "Feather Token (Fan)",
+      "category": "magic",
+      "page": 221,
+      "price": {
+        "amount": 200,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-feather-token-swan-boat",
+      "name": "Feather Token (Swan Boat)",
+      "category": "magic",
+      "page": 221,
+      "price": {
+        "amount": 2000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-feather-token-tree",
+      "name": "Feather Token (Tree)",
+      "category": "magic",
+      "page": 221,
+      "price": {
+        "amount": 200,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-feather-token-whip",
+      "name": "Feather Token (Whip)",
+      "category": "magic",
+      "page": 221,
+      "price": {
+        "amount": 2000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-figurine-of-wondrous-power-bronze-griffon",
+      "name": "Figurine of Wondrous Power (Bronze Griffon)",
+      "category": "magic",
+      "page": 221,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-figurine-of-wondrous-power-ebony-fly",
+      "name": "Figurine of Wondrous Power (Ebony Fly)",
+      "category": "magic",
+      "page": 221,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-figurine-of-wondrous-power-golden-lions",
+      "name": "Figurine of Wondrous Power (Golden Lions)",
+      "category": "magic",
+      "page": 221,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-figurine-of-wondrous-power-ivory-goats",
+      "name": "Figurine of Wondrous Power (Ivory Goats)",
+      "category": "magic",
+      "page": 221,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-figurine-of-wondrous-power-marble-elephant",
+      "name": "Figurine of Wondrous Power (Marble Elephant)",
+      "category": "magic",
+      "page": 221,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-figurine-of-wondrous-power-obsidian-steed",
+      "name": "Figurine of Wondrous Power (Obsidian Steed)",
+      "category": "magic",
+      "page": 221,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-figurine-of-wondrous-power-onyx-dog",
+      "name": "Figurine of Wondrous Power (Onyx Dog)",
+      "category": "magic",
+      "page": 221,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-figurine-of-wondrous-power-serpentine-owl",
+      "name": "Figurine of Wondrous Power (Serpentine Owl)",
+      "category": "magic",
+      "page": 221,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-figurine-of-wondrous-power-silver-raven",
+      "name": "Figurine of Wondrous Power (Silver Raven)",
+      "category": "magic",
+      "page": 221,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-flame-tongue",
+      "name": "Flame Tongue",
+      "category": "magic",
+      "page": 223,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Rare",
+      "subcategory": "weapon",
+      "attunement": true,
+      "baseItem": "Any Melee Weapon"
+    },
+    {
+      "id": "magic-folding-boat",
+      "name": "Folding Boat",
+      "category": "magic",
+      "page": 223,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-frost-brand",
+      "name": "Frost Brand",
+      "category": "magic",
+      "page": 223,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Very Rare",
+      "subcategory": "weapon",
+      "attunement": true,
+      "baseItem": "Glaive, Greatsword, Longsword, Rapier, Scimitar, or Shortsword"
+    },
+    {
+      "id": "magic-gauntlets-of-ogre-power",
+      "name": "Gauntlets of Ogre Power",
+      "category": "magic",
+      "page": 223,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-gem-of-brightness",
+      "name": "Gem of Brightness",
+      "category": "magic",
+      "page": 223,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-gem-of-seeing",
+      "name": "Gem of Seeing",
+      "category": "magic",
+      "page": 223,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-giant-slayer",
+      "name": "Giant Slayer",
+      "category": "magic",
+      "page": 223,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Rare",
+      "subcategory": "weapon",
+      "attunement": false,
+      "baseItem": "Any Simple or Martial"
+    },
+    {
+      "id": "magic-glamoured-studded-leather",
+      "name": "Glamoured Studded Leather",
+      "category": "magic",
+      "page": 223,
+      "price": {
+        "amount": 4045,
+        "currency": "GP"
+      },
+      "pricing": "rarity-with-base",
+      "rarity": "Rare",
+      "subcategory": "armor",
+      "attunement": false,
+      "baseItem": "equipment-studded-leather-armor"
+    },
+    {
+      "id": "magic-gloves-of-missile-snaring",
+      "name": "Gloves of Missile Snaring",
+      "category": "magic",
+      "page": 224,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-gloves-of-swimming-and-climbing",
+      "name": "Gloves of Swimming and Climbing",
+      "category": "magic",
+      "page": 224,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-gloves-of-thievery",
+      "name": "Gloves of Thievery",
+      "category": "magic",
+      "page": 224,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-goggles-of-night",
+      "name": "Goggles of Night",
+      "category": "magic",
+      "page": 224,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-hammer-of-thunderbolts",
+      "name": "Hammer of Thunderbolts",
+      "category": "magic",
+      "page": 224,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Legendary",
+      "subcategory": "weapon",
+      "attunement": true,
+      "baseItem": "Maul or Warhammer"
+    },
+    {
+      "id": "magic-handy-haversack",
+      "name": "Handy Haversack",
+      "category": "magic",
+      "page": 224,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-hat-of-disguise",
+      "name": "Hat of Disguise",
+      "category": "magic",
+      "page": 224,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-hat-of-many-spells",
+      "name": "Hat of Many Spells",
+      "category": "magic",
+      "page": 224,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-headband-of-intellect",
+      "name": "Headband of Intellect",
+      "category": "magic",
+      "page": 225,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-helm-of-brilliance",
+      "name": "Helm of Brilliance",
+      "category": "magic",
+      "page": 225,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-helm-of-comprehending-languages",
+      "name": "Helm of Comprehending Languages",
+      "category": "magic",
+      "page": 226,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-helm-of-telepathy",
+      "name": "Helm of Telepathy",
+      "category": "magic",
+      "page": 226,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-helm-of-teleportation",
+      "name": "Helm of Teleportation",
+      "category": "magic",
+      "page": 226,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-holy-avenger",
+      "name": "Holy Avenger",
+      "category": "magic",
+      "page": 226,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Legendary",
+      "subcategory": "weapon",
+      "attunement": true,
+      "baseItem": "Any Simple or Martial"
+    },
+    {
+      "id": "magic-horn-of-blasting",
+      "name": "Horn of Blasting",
+      "category": "magic",
+      "page": 226,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-horn-of-valhalla",
+      "name": "Horn of Valhalla",
+      "category": "magic",
+      "page": 226,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-horseshoes-of-a-zephyr",
+      "name": "Horseshoes of a Zephyr",
+      "category": "magic",
+      "page": 226,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-horseshoes-of-speed",
+      "name": "Horseshoes of Speed",
+      "category": "magic",
+      "page": 227,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-immovable-rod",
+      "name": "Immovable Rod",
+      "category": "magic",
+      "page": 227,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "rod",
+      "attunement": false
+    },
+    {
+      "id": "magic-instant-fortress",
+      "name": "Instant Fortress",
+      "category": "magic",
+      "page": 227,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-ioun-stone-absorption",
+      "name": "Ioun Stone (Absorption)",
+      "category": "magic",
+      "page": 227,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-ioun-stone-agility",
+      "name": "Ioun Stone (Agility)",
+      "category": "magic",
+      "page": 227,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-ioun-stone-awareness",
+      "name": "Ioun Stone (Awareness)",
+      "category": "magic",
+      "page": 227,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-ioun-stone-fortitude",
+      "name": "Ioun Stone (Fortitude)",
+      "category": "magic",
+      "page": 227,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-ioun-stone-greater-absorption",
+      "name": "Ioun Stone (Greater Absorption)",
+      "category": "magic",
+      "page": 227,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Legendary",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-ioun-stone-insight",
+      "name": "Ioun Stone (Insight)",
+      "category": "magic",
+      "page": 227,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-ioun-stone-intellect",
+      "name": "Ioun Stone (Intellect)",
+      "category": "magic",
+      "page": 227,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-ioun-stone-leadership",
+      "name": "Ioun Stone (Leadership)",
+      "category": "magic",
+      "page": 227,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-ioun-stone-mastery",
+      "name": "Ioun Stone (Mastery)",
+      "category": "magic",
+      "page": 227,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Legendary",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-ioun-stone-protection",
+      "name": "Ioun Stone (Protection)",
+      "category": "magic",
+      "page": 227,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-ioun-stone-regeneration",
+      "name": "Ioun Stone (Regeneration)",
+      "category": "magic",
+      "page": 227,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Legendary",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-ioun-stone-reserve",
+      "name": "Ioun Stone (Reserve)",
+      "category": "magic",
+      "page": 227,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-ioun-stone-strength",
+      "name": "Ioun Stone (Strength)",
+      "category": "magic",
+      "page": 227,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-ioun-stone-sustenance",
+      "name": "Ioun Stone (Sustenance)",
+      "category": "magic",
+      "page": 227,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-iron-bands",
+      "name": "Iron Bands",
+      "category": "magic",
+      "page": 228,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-iron-flask",
+      "name": "Iron Flask",
+      "category": "magic",
+      "page": 228,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Legendary",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-javelin-of-lightning",
+      "name": "Javelin of Lightning",
+      "category": "magic",
+      "page": 228,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Uncommon",
+      "subcategory": "weapon",
+      "attunement": false,
+      "baseItem": "Javelin"
+    },
+    {
+      "id": "magic-lantern-of-revealing",
+      "name": "Lantern of Revealing",
+      "category": "magic",
+      "page": 228,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-luck-blade",
+      "name": "Luck Blade",
+      "category": "magic",
+      "page": 229,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Legendary",
+      "subcategory": "weapon",
+      "attunement": true,
+      "baseItem": "Glaive, Greatsword, Longsword, Rapier, Scimitar, Sickle, or Shortsword"
+    },
+    {
+      "id": "magic-mace-of-disruption",
+      "name": "Mace of Disruption",
+      "category": "magic",
+      "page": 229,
+      "price": {
+        "amount": 4005,
+        "currency": "GP"
+      },
+      "pricing": "rarity-with-base",
+      "rarity": "Rare",
+      "subcategory": "weapon",
+      "attunement": true,
+      "baseItem": "equipment-mace"
+    },
+    {
+      "id": "magic-mace-of-smiting",
+      "name": "Mace of Smiting",
+      "category": "magic",
+      "page": 229,
+      "price": {
+        "amount": 4005,
+        "currency": "GP"
+      },
+      "pricing": "rarity-with-base",
+      "rarity": "Rare",
+      "subcategory": "weapon",
+      "attunement": false,
+      "baseItem": "equipment-mace"
+    },
+    {
+      "id": "magic-mace-of-terror",
+      "name": "Mace of Terror",
+      "category": "magic",
+      "page": 229,
+      "price": {
+        "amount": 4005,
+        "currency": "GP"
+      },
+      "pricing": "rarity-with-base",
+      "rarity": "Rare",
+      "subcategory": "weapon",
+      "attunement": true,
+      "baseItem": "equipment-mace"
+    },
+    {
+      "id": "magic-mantle-of-spell-resistance",
+      "name": "Mantle of Spell Resistance",
+      "category": "magic",
+      "page": 229,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-manual-of-bodily-health",
+      "name": "Manual of Bodily Health",
+      "category": "magic",
+      "page": 229,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-manual-of-gainful-exercise",
+      "name": "Manual of Gainful Exercise",
+      "category": "magic",
+      "page": 229,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-manual-of-golems",
+      "name": "Manual of Golems",
+      "category": "magic",
+      "page": 229,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-manual-of-quickness-of-action",
+      "name": "Manual of Quickness of Action",
+      "category": "magic",
+      "page": 230,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-marvelous-pigments",
+      "name": "Marvelous Pigments",
+      "category": "magic",
+      "page": 230,
+      "price": {
+        "amount": 20000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-medallion-of-thoughts",
+      "name": "Medallion of Thoughts",
+      "category": "magic",
+      "page": 230,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-mirror-of-life-trapping",
+      "name": "Mirror of Life Trapping",
+      "category": "magic",
+      "page": 230,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-mithral-armor",
+      "name": "Mithral Armor",
+      "category": "magic",
+      "page": 231,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Uncommon",
+      "subcategory": "armor",
+      "attunement": false,
+      "baseItem": "Any Medium or Heavy, Except Hide Armor"
+    },
+    {
+      "id": "magic-mysterious-deck",
+      "name": "Mysterious Deck",
+      "category": "magic",
+      "page": 231,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Legendary",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-necklace-of-adaptation",
+      "name": "Necklace of Adaptation",
+      "category": "magic",
+      "page": 232,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-necklace-of-fireballs",
+      "name": "Necklace of Fireballs",
+      "category": "magic",
+      "page": 233,
+      "price": {
+        "amount": 2000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-necklace-of-prayer-beads",
+      "name": "Necklace of Prayer Beads",
+      "category": "magic",
+      "page": 233,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-nine-lives-stealer",
+      "name": "Nine Lives Stealer",
+      "category": "magic",
+      "page": 233,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Very Rare",
+      "subcategory": "weapon",
+      "attunement": true,
+      "baseItem": "Any Simple or Martial"
+    },
+    {
+      "id": "magic-oathbow",
+      "name": "Oathbow",
+      "category": "magic",
+      "page": 233,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Very Rare",
+      "subcategory": "weapon",
+      "attunement": true,
+      "baseItem": "Longbow or Shortbow"
+    },
+    {
+      "id": "magic-pearl-of-power",
+      "name": "Pearl of Power",
+      "category": "magic",
+      "page": 234,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-periapt-of-health",
+      "name": "Periapt of Health",
+      "category": "magic",
+      "page": 234,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-periapt-of-proof-against-poison",
+      "name": "Periapt of Proof against Poison",
+      "category": "magic",
+      "page": 234,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-periapt-of-wound-closure",
+      "name": "Periapt of Wound Closure",
+      "category": "magic",
+      "page": 234,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-pipes-of-haunting",
+      "name": "Pipes of Haunting",
+      "category": "magic",
+      "page": 234,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-pipes-of-the-sewers",
+      "name": "Pipes of the Sewers",
+      "category": "magic",
+      "page": 234,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-plate-armor-of-etherealness",
+      "name": "Plate Armor of Etherealness",
+      "category": "magic",
+      "page": 234,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Legendary",
+      "subcategory": "armor",
+      "attunement": true,
+      "baseItem": "Half Plate Armor or Plate Armor"
+    },
+    {
+      "id": "magic-portable-hole",
+      "name": "Portable Hole",
+      "category": "magic",
+      "page": 234,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-quarterstaff-of-the-acrobat",
+      "name": "Quarterstaff of the Acrobat",
+      "category": "magic",
+      "page": 237,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Very Rare",
+      "subcategory": "weapon",
+      "attunement": true,
+      "baseItem": "Quarterstaff"
+    },
+    {
+      "id": "magic-ring-of-animal-influence",
+      "name": "Ring of Animal Influence",
+      "category": "magic",
+      "page": 237,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "ring",
+      "attunement": false
+    },
+    {
+      "id": "magic-ring-of-djinni-summoning",
+      "name": "Ring of Djinni Summoning",
+      "category": "magic",
+      "page": 237,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Legendary",
+      "subcategory": "ring",
+      "attunement": true
+    },
+    {
+      "id": "magic-ring-of-elemental-command",
+      "name": "Ring of Elemental Command",
+      "category": "magic",
+      "page": 237,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Legendary",
+      "subcategory": "ring",
+      "attunement": true
+    },
+    {
+      "id": "magic-ring-of-evasion",
+      "name": "Ring of Evasion",
+      "category": "magic",
+      "page": 238,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "ring",
+      "attunement": true
+    },
+    {
+      "id": "magic-ring-of-feather-falling",
+      "name": "Ring of Feather Falling",
+      "category": "magic",
+      "page": 238,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "ring",
+      "attunement": true
+    },
+    {
+      "id": "magic-ring-of-free-action",
+      "name": "Ring of Free Action",
+      "category": "magic",
+      "page": 238,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "ring",
+      "attunement": true
+    },
+    {
+      "id": "magic-ring-of-invisibility",
+      "name": "Ring of Invisibility",
+      "category": "magic",
+      "page": 238,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Legendary",
+      "subcategory": "ring",
+      "attunement": true
+    },
+    {
+      "id": "magic-ring-of-jumping",
+      "name": "Ring of Jumping",
+      "category": "magic",
+      "page": 238,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "ring",
+      "attunement": true
+    },
+    {
+      "id": "magic-ring-of-mind-shielding",
+      "name": "Ring of Mind Shielding",
+      "category": "magic",
+      "page": 238,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "ring",
+      "attunement": true
+    },
+    {
+      "id": "magic-ring-of-protection",
+      "name": "Ring of Protection",
+      "category": "magic",
+      "page": 238,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "ring",
+      "attunement": true
+    },
+    {
+      "id": "magic-ring-of-regeneration",
+      "name": "Ring of Regeneration",
+      "category": "magic",
+      "page": 238,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "ring",
+      "attunement": true
+    },
+    {
+      "id": "magic-ring-of-resistance",
+      "name": "Ring of Resistance",
+      "category": "magic",
+      "page": 238,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "ring",
+      "attunement": false
+    },
+    {
+      "id": "magic-ring-of-shooting-stars",
+      "name": "Ring of Shooting Stars",
+      "category": "magic",
+      "page": 238,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "ring",
+      "attunement": true
+    },
+    {
+      "id": "magic-ring-of-spell-storing",
+      "name": "Ring of Spell Storing",
+      "category": "magic",
+      "page": 239,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "ring",
+      "attunement": true
+    },
+    {
+      "id": "magic-ring-of-spell-turning",
+      "name": "Ring of Spell Turning",
+      "category": "magic",
+      "page": 239,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Legendary",
+      "subcategory": "ring",
+      "attunement": true
+    },
+    {
+      "id": "magic-ring-of-swimming",
+      "name": "Ring of Swimming",
+      "category": "magic",
+      "page": 239,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "ring",
+      "attunement": false
+    },
+    {
+      "id": "magic-ring-of-telekinesis",
+      "name": "Ring of Telekinesis",
+      "category": "magic",
+      "page": 239,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "ring",
+      "attunement": true
+    },
+    {
+      "id": "magic-ring-of-the-ram",
+      "name": "Ring of the Ram",
+      "category": "magic",
+      "page": 239,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "ring",
+      "attunement": true
+    },
+    {
+      "id": "magic-ring-of-three-wishes",
+      "name": "Ring of Three Wishes",
+      "category": "magic",
+      "page": 239,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Legendary",
+      "subcategory": "ring",
+      "attunement": false
+    },
+    {
+      "id": "magic-ring-of-warmth",
+      "name": "Ring of Warmth",
+      "category": "magic",
+      "page": 239,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "ring",
+      "attunement": true
+    },
+    {
+      "id": "magic-ring-of-water-walking",
+      "name": "Ring of Water Walking",
+      "category": "magic",
+      "page": 239,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "ring",
+      "attunement": false
+    },
+    {
+      "id": "magic-ring-of-x-ray-vision",
+      "name": "Ring of X-ray Vision",
+      "category": "magic",
+      "page": 239,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "ring",
+      "attunement": true
+    },
+    {
+      "id": "magic-robe-of-eyes",
+      "name": "Robe of Eyes",
+      "category": "magic",
+      "page": 240,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-robe-of-scintillating-colors",
+      "name": "Robe of Scintillating Colors",
+      "category": "magic",
+      "page": 240,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-robe-of-stars",
+      "name": "Robe of Stars",
+      "category": "magic",
+      "page": 240,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-robe-of-the-archmagi",
+      "name": "Robe of the Archmagi",
+      "category": "magic",
+      "page": 240,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Legendary",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-robe-of-useful-items",
+      "name": "Robe of Useful Items",
+      "category": "magic",
+      "page": 240,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-rod-of-absorption",
+      "name": "Rod of Absorption",
+      "category": "magic",
+      "page": 241,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "rod",
+      "attunement": true
+    },
+    {
+      "id": "magic-rod-of-alertness",
+      "name": "Rod of Alertness",
+      "category": "magic",
+      "page": 241,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "rod",
+      "attunement": true
+    },
+    {
+      "id": "magic-rod-of-lordly-might",
+      "name": "Rod of Lordly Might",
+      "category": "magic",
+      "page": 241,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Legendary",
+      "subcategory": "rod",
+      "attunement": true
+    },
+    {
+      "id": "magic-rod-of-resurrection",
+      "name": "Rod of Resurrection",
+      "category": "magic",
+      "page": 242,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Legendary",
+      "subcategory": "rod",
+      "attunement": true
+    },
+    {
+      "id": "magic-rod-of-rulership",
+      "name": "Rod of Rulership",
+      "category": "magic",
+      "page": 242,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "rod",
+      "attunement": true
+    },
+    {
+      "id": "magic-rod-of-security",
+      "name": "Rod of Security",
+      "category": "magic",
+      "page": 242,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "rod",
+      "attunement": false
+    },
+    {
+      "id": "magic-rope-of-climbing",
+      "name": "Rope of Climbing",
+      "category": "magic",
+      "page": 242,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-rope-of-entanglement",
+      "name": "Rope of Entanglement",
+      "category": "magic",
+      "page": 242,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-scarab-of-protection",
+      "name": "Scarab of Protection",
+      "category": "magic",
+      "page": 243,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Legendary",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-scimitar-of-speed",
+      "name": "Scimitar of Speed",
+      "category": "magic",
+      "page": 243,
+      "price": {
+        "amount": 40025,
+        "currency": "GP"
+      },
+      "pricing": "rarity-with-base",
+      "rarity": "Very Rare",
+      "subcategory": "weapon",
+      "attunement": true,
+      "baseItem": "equipment-scimitar"
+    },
+    {
+      "id": "magic-sending-stones",
+      "name": "Sending Stones",
+      "category": "magic",
+      "page": 243,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-sentinel-shield",
+      "name": "Sentinel Shield",
+      "category": "magic",
+      "page": 243,
+      "price": {
+        "amount": 410,
+        "currency": "GP"
+      },
+      "pricing": "rarity-with-base",
+      "rarity": "Uncommon",
+      "subcategory": "armor",
+      "attunement": false,
+      "baseItem": "equipment-shield"
+    },
+    {
+      "id": "magic-shield-1",
+      "name": "Shield (+1)",
+      "category": "magic",
+      "page": 243,
+      "price": {
+        "amount": 410,
+        "currency": "GP"
+      },
+      "pricing": "rarity-with-base",
+      "rarity": "Uncommon",
+      "subcategory": "armor",
+      "attunement": false,
+      "baseItem": "equipment-shield"
+    },
+    {
+      "id": "magic-shield-2",
+      "name": "Shield (+2)",
+      "category": "magic",
+      "page": 243,
+      "price": {
+        "amount": 4010,
+        "currency": "GP"
+      },
+      "pricing": "rarity-with-base",
+      "rarity": "Rare",
+      "subcategory": "armor",
+      "attunement": false,
+      "baseItem": "equipment-shield"
+    },
+    {
+      "id": "magic-shield-3",
+      "name": "Shield (+3)",
+      "category": "magic",
+      "page": 243,
+      "price": {
+        "amount": 40010,
+        "currency": "GP"
+      },
+      "pricing": "rarity-with-base",
+      "rarity": "Very Rare",
+      "subcategory": "armor",
+      "attunement": false,
+      "baseItem": "equipment-shield"
+    },
+    {
+      "id": "magic-shield-of-missile-attraction",
+      "name": "Shield of Missile Attraction",
+      "category": "magic",
+      "page": 243,
+      "price": {
+        "amount": 4010,
+        "currency": "GP"
+      },
+      "pricing": "rarity-with-base",
+      "rarity": "Rare",
+      "subcategory": "armor",
+      "attunement": true,
+      "baseItem": "equipment-shield"
+    },
+    {
+      "id": "magic-shield-of-the-cavalier",
+      "name": "Shield of the Cavalier",
+      "category": "magic",
+      "page": 243,
+      "price": {
+        "amount": 40010,
+        "currency": "GP"
+      },
+      "pricing": "rarity-with-base",
+      "rarity": "Very Rare",
+      "subcategory": "armor",
+      "attunement": true,
+      "baseItem": "equipment-shield"
+    },
+    {
+      "id": "magic-slippers-of-spider-climbing",
+      "name": "Slippers of Spider Climbing",
+      "category": "magic",
+      "page": 244,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-sovereign-glue",
+      "name": "Sovereign Glue",
+      "category": "magic",
+      "page": 244,
+      "price": {
+        "amount": 100000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Legendary",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-spellguard-shield",
+      "name": "Spellguard Shield",
+      "category": "magic",
+      "page": 244,
+      "price": {
+        "amount": 40010,
+        "currency": "GP"
+      },
+      "pricing": "rarity-with-base",
+      "rarity": "Very Rare",
+      "subcategory": "armor",
+      "attunement": true,
+      "baseItem": "equipment-shield"
+    },
+    {
+      "id": "magic-sphere-of-annihilation",
+      "name": "Sphere of Annihilation",
+      "category": "magic",
+      "page": 244,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Legendary",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-staff-of-charming",
+      "name": "Staff of Charming",
+      "category": "magic",
+      "page": 245,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "staff",
+      "attunement": true
+    },
+    {
+      "id": "magic-staff-of-fire",
+      "name": "Staff of Fire",
+      "category": "magic",
+      "page": 245,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "staff",
+      "attunement": true
+    },
+    {
+      "id": "magic-staff-of-frost",
+      "name": "Staff of Frost",
+      "category": "magic",
+      "page": 245,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "staff",
+      "attunement": true
+    },
+    {
+      "id": "magic-staff-of-healing",
+      "name": "Staff of Healing",
+      "category": "magic",
+      "page": 245,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "staff",
+      "attunement": true
+    },
+    {
+      "id": "magic-staff-of-power",
+      "name": "Staff of Power",
+      "category": "magic",
+      "page": 245,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "staff",
+      "attunement": true
+    },
+    {
+      "id": "magic-staff-of-striking",
+      "name": "Staff of Striking",
+      "category": "magic",
+      "page": 246,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "staff",
+      "attunement": true
+    },
+    {
+      "id": "magic-staff-of-swarming-insects",
+      "name": "Staff of Swarming Insects",
+      "category": "magic",
+      "page": 246,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "staff",
+      "attunement": true
+    },
+    {
+      "id": "magic-staff-of-the-magi",
+      "name": "Staff of the Magi",
+      "category": "magic",
+      "page": 246,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Legendary",
+      "subcategory": "staff",
+      "attunement": true
+    },
+    {
+      "id": "magic-staff-of-the-python",
+      "name": "Staff of the Python",
+      "category": "magic",
+      "page": 247,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "staff",
+      "attunement": true
+    },
+    {
+      "id": "magic-staff-of-the-woodlands",
+      "name": "Staff of the Woodlands",
+      "category": "magic",
+      "page": 247,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "staff",
+      "attunement": true
+    },
+    {
+      "id": "magic-staff-of-thunder-and-lightning",
+      "name": "Staff of Thunder and Lightning",
+      "category": "magic",
+      "page": 247,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "staff",
+      "attunement": true
+    },
+    {
+      "id": "magic-staff-of-withering",
+      "name": "Staff of Withering",
+      "category": "magic",
+      "page": 248,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "staff",
+      "attunement": true
+    },
+    {
+      "id": "magic-stone-of-controlling-earth-elementals",
+      "name": "Stone of Controlling Earth Elementals",
+      "category": "magic",
+      "page": 248,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-stone-of-good-luck-luckstone",
+      "name": "Stone of Good Luck (Luckstone)",
+      "category": "magic",
+      "page": 248,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-sun-blade",
+      "name": "Sun Blade",
+      "category": "magic",
+      "page": 248,
+      "price": {
+        "amount": 4015,
+        "currency": "GP"
+      },
+      "pricing": "rarity-with-base",
+      "rarity": "Rare",
+      "subcategory": "weapon",
+      "attunement": true,
+      "baseItem": "equipment-longsword"
+    },
+    {
+      "id": "magic-sword-of-life-stealing",
+      "name": "Sword of Life Stealing",
+      "category": "magic",
+      "page": 248,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Rare",
+      "subcategory": "weapon",
+      "attunement": true,
+      "baseItem": "Glaive, Greatsword, Longsword, Rapier, Scimitar, or Shortsword"
+    },
+    {
+      "id": "magic-sword-of-sharpness",
+      "name": "Sword of Sharpness",
+      "category": "magic",
+      "page": 248,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Very Rare",
+      "subcategory": "weapon",
+      "attunement": true,
+      "baseItem": "Glaive, Greatsword, Longsword, or Scimitar"
+    },
+    {
+      "id": "magic-sword-of-wounding",
+      "name": "Sword of Wounding",
+      "category": "magic",
+      "page": 248,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Rare",
+      "subcategory": "weapon",
+      "attunement": true,
+      "baseItem": "Glaive, Greatsword, Longsword, Rapier, Scimitar, or Shortsword"
+    },
+    {
+      "id": "magic-talisman-of-pure-good",
+      "name": "Talisman of Pure Good",
+      "category": "magic",
+      "page": 248,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Legendary",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-talisman-of-the-sphere",
+      "name": "Talisman of the Sphere",
+      "category": "magic",
+      "page": 249,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Legendary",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-talisman-of-ultimate-evil",
+      "name": "Talisman of Ultimate Evil",
+      "category": "magic",
+      "page": 249,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Legendary",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-thunderous-greatclub",
+      "name": "Thunderous Greatclub",
+      "category": "magic",
+      "page": 249,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Very Rare",
+      "subcategory": "weapon",
+      "attunement": true,
+      "baseItem": "Greatclub"
+    },
+    {
+      "id": "magic-tome-of-clear-thought",
+      "name": "Tome of Clear Thought",
+      "category": "magic",
+      "page": 249,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-tome-of-leadership-and-influence",
+      "name": "Tome of Leadership and Influence",
+      "category": "magic",
+      "page": 249,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-tome-of-understanding",
+      "name": "Tome of Understanding",
+      "category": "magic",
+      "page": 250,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-trident-of-fish-command",
+      "name": "Trident of Fish Command",
+      "category": "magic",
+      "page": 250,
+      "price": {
+        "amount": 405,
+        "currency": "GP"
+      },
+      "pricing": "rarity-with-base",
+      "rarity": "Uncommon",
+      "subcategory": "weapon",
+      "attunement": true,
+      "baseItem": "equipment-trident"
+    },
+    {
+      "id": "magic-universal-solvent",
+      "name": "Universal Solvent",
+      "category": "magic",
+      "page": 250,
+      "price": {
+        "amount": 100000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Legendary",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-vicious-weapon",
+      "name": "Vicious Weapon",
+      "category": "magic",
+      "page": 250,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Rare",
+      "subcategory": "weapon",
+      "attunement": false,
+      "baseItem": "Any Simple or Martial"
+    },
+    {
+      "id": "magic-vorpal-sword",
+      "name": "Vorpal Sword",
+      "category": "magic",
+      "page": 250,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Legendary",
+      "subcategory": "weapon",
+      "attunement": true,
+      "baseItem": "Glaive, Greatsword, Longsword, or Scimitar"
+    },
+    {
+      "id": "magic-wand-of-binding",
+      "name": "Wand of Binding",
+      "category": "magic",
+      "page": 250,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wand",
+      "attunement": true
+    },
+    {
+      "id": "magic-wand-of-enemy-detection",
+      "name": "Wand of Enemy Detection",
+      "category": "magic",
+      "page": 250,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wand",
+      "attunement": true
+    },
+    {
+      "id": "magic-wand-of-fear",
+      "name": "Wand of Fear",
+      "category": "magic",
+      "page": 250,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wand",
+      "attunement": true
+    },
+    {
+      "id": "magic-wand-of-fireballs",
+      "name": "Wand of Fireballs",
+      "category": "magic",
+      "page": 250,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wand",
+      "attunement": true
+    },
+    {
+      "id": "magic-wand-of-lightning-bolts",
+      "name": "Wand of Lightning Bolts",
+      "category": "magic",
+      "page": 251,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wand",
+      "attunement": true
+    },
+    {
+      "id": "magic-wand-of-magic-detection",
+      "name": "Wand of Magic Detection",
+      "category": "magic",
+      "page": 251,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wand",
+      "attunement": false
+    },
+    {
+      "id": "magic-wand-of-magic-missiles",
+      "name": "Wand of Magic Missiles",
+      "category": "magic",
+      "page": 251,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wand",
+      "attunement": false
+    },
+    {
+      "id": "magic-wand-of-paralysis",
+      "name": "Wand of Paralysis",
+      "category": "magic",
+      "page": 251,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wand",
+      "attunement": true
+    },
+    {
+      "id": "magic-wand-of-polymorph",
+      "name": "Wand of Polymorph",
+      "category": "magic",
+      "page": 251,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wand",
+      "attunement": true
+    },
+    {
+      "id": "magic-wand-of-secrets",
+      "name": "Wand of Secrets",
+      "category": "magic",
+      "page": 251,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wand",
+      "attunement": false
+    },
+    {
+      "id": "magic-wand-of-the-war-mage-1",
+      "name": "Wand of the War Mage (+1)",
+      "category": "magic",
+      "page": 251,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wand",
+      "attunement": true
+    },
+    {
+      "id": "magic-wand-of-the-war-mage-2",
+      "name": "Wand of the War Mage (+2)",
+      "category": "magic",
+      "page": 251,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wand",
+      "attunement": true
+    },
+    {
+      "id": "magic-wand-of-the-war-mage-3",
+      "name": "Wand of the War Mage (+3)",
+      "category": "magic",
+      "page": 251,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Very Rare",
+      "subcategory": "wand",
+      "attunement": true
+    },
+    {
+      "id": "magic-wand-of-web",
+      "name": "Wand of Web",
+      "category": "magic",
+      "page": 251,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wand",
+      "attunement": true
+    },
+    {
+      "id": "magic-wand-of-wonder",
+      "name": "Wand of Wonder",
+      "category": "magic",
+      "page": 251,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wand",
+      "attunement": true
+    },
+    {
+      "id": "magic-weapon-1",
+      "name": "Weapon (+1)",
+      "category": "magic",
+      "page": 253,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Uncommon",
+      "subcategory": "weapon",
+      "attunement": false,
+      "baseItem": "Any Simple or Martial"
+    },
+    {
+      "id": "magic-weapon-2",
+      "name": "Weapon (+2)",
+      "category": "magic",
+      "page": 253,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Rare",
+      "subcategory": "weapon",
+      "attunement": false,
+      "baseItem": "Any Simple or Martial"
+    },
+    {
+      "id": "magic-weapon-3",
+      "name": "Weapon (+3)",
+      "category": "magic",
+      "page": 253,
+      "price": {
+        "amount": 40000,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Very Rare",
+      "subcategory": "weapon",
+      "attunement": false,
+      "baseItem": "Any Simple or Martial"
+    },
+    {
+      "id": "magic-weapon-of-warning",
+      "name": "Weapon of Warning",
+      "category": "magic",
+      "page": 253,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity-plus-base",
+      "rarity": "Uncommon",
+      "subcategory": "weapon",
+      "attunement": true,
+      "baseItem": "Any Simple or Martial"
+    },
+    {
+      "id": "magic-well-of-many-worlds",
+      "name": "Well of Many Worlds",
+      "category": "magic",
+      "page": 253,
+      "price": {
+        "amount": 200000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Legendary",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-wind-fan",
+      "name": "Wind Fan",
+      "category": "magic",
+      "page": 253,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": false
+    },
+    {
+      "id": "magic-winged-boots",
+      "name": "Winged Boots",
+      "category": "magic",
+      "page": 253,
+      "price": {
+        "amount": 400,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Uncommon",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "magic-wings-of-flying",
+      "name": "Wings of Flying",
+      "category": "magic",
+      "page": 253,
+      "price": {
+        "amount": 4000,
+        "currency": "GP"
+      },
+      "pricing": "rarity",
+      "rarity": "Rare",
+      "subcategory": "wondrous item",
+      "attunement": true
+    },
+    {
+      "id": "potion-elixir-of-health",
+      "name": "Elixir of Health",
+      "category": "potion",
+      "page": 220,
+      "price": {
+        "amount": 2000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Rare",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "potion-oil-of-etherealness",
+      "name": "Oil of Etherealness",
+      "category": "potion",
+      "page": 233,
+      "price": {
+        "amount": 2000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Rare",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "potion-oil-of-sharpness",
+      "name": "Oil of Sharpness",
+      "category": "potion",
+      "page": 233,
+      "price": {
+        "amount": 20000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Very Rare",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "potion-oil-of-slipperiness",
+      "name": "Oil of Slipperiness",
+      "category": "potion",
+      "page": 233,
+      "price": {
+        "amount": 200,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Uncommon",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "potion-philter-of-love",
+      "name": "Philter of Love",
+      "category": "potion",
+      "page": 234,
+      "price": {
+        "amount": 200,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Uncommon",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "potion-potion-of-animal-friendship",
+      "name": "Potion of Animal Friendship",
+      "category": "potion",
+      "page": 235,
+      "price": {
+        "amount": 200,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Uncommon",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "potion-potion-of-clairvoyance",
+      "name": "Potion of Clairvoyance",
+      "category": "potion",
+      "page": 235,
+      "price": {
+        "amount": 2000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Rare",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "potion-potion-of-climbing",
+      "name": "Potion of Climbing",
+      "category": "potion",
+      "page": 235,
+      "price": {
+        "amount": 50,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Common",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "potion-potion-of-diminution",
+      "name": "Potion of Diminution",
+      "category": "potion",
+      "page": 235,
+      "price": {
+        "amount": 2000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Rare",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "potion-potion-of-flying",
+      "name": "Potion of Flying",
+      "category": "potion",
+      "page": 235,
+      "price": {
+        "amount": 20000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Very Rare",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "potion-potion-of-gaseous-form",
+      "name": "Potion of Gaseous Form",
+      "category": "potion",
+      "page": 235,
+      "price": {
+        "amount": 2000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Rare",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "potion-potion-of-giant-strength-cloud",
+      "name": "Potion of Giant Strength (Cloud)",
+      "category": "potion",
+      "page": 235,
+      "price": {
+        "amount": 20000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Very Rare",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "potion-potion-of-giant-strength-fire",
+      "name": "Potion of Giant Strength (Fire)",
+      "category": "potion",
+      "page": 235,
+      "price": {
+        "amount": 2000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Rare",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "potion-potion-of-giant-strength-frost",
+      "name": "Potion of Giant Strength (Frost)",
+      "category": "potion",
+      "page": 235,
+      "price": {
+        "amount": 2000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Rare",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "potion-potion-of-giant-strength-hill",
+      "name": "Potion of Giant Strength (Hill)",
+      "category": "potion",
+      "page": 235,
+      "price": {
+        "amount": 200,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Uncommon",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "potion-potion-of-giant-strength-stone",
+      "name": "Potion of Giant Strength (Stone)",
+      "category": "potion",
+      "page": 235,
+      "price": {
+        "amount": 2000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Rare",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "potion-potion-of-giant-strength-storm",
+      "name": "Potion of Giant Strength (Storm)",
+      "category": "potion",
+      "page": 235,
+      "price": {
+        "amount": 100000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Legendary",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "potion-potion-of-growth",
+      "name": "Potion of Growth",
+      "category": "potion",
+      "page": 235,
+      "price": {
+        "amount": 200,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Uncommon",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "potion-potion-of-healing",
+      "name": "Potion of Healing",
+      "category": "potion",
+      "page": 99,
+      "price": {
+        "amount": 50,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "rarity": "Common",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "potion-potion-of-healing-greater",
+      "name": "Potion of Healing (Greater)",
+      "category": "potion",
+      "page": 236,
+      "price": {
+        "amount": 200,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Uncommon",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "potion-potion-of-healing-superior",
+      "name": "Potion of Healing (Superior)",
+      "category": "potion",
+      "page": 236,
+      "price": {
+        "amount": 2000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Rare",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "potion-potion-of-healing-supreme",
+      "name": "Potion of Healing (Supreme)",
+      "category": "potion",
+      "page": 236,
+      "price": {
+        "amount": 20000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Very Rare",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "potion-potion-of-heroism",
+      "name": "Potion of Heroism",
+      "category": "potion",
+      "page": 236,
+      "price": {
+        "amount": 2000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Rare",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "potion-potion-of-invisibility",
+      "name": "Potion of Invisibility",
+      "category": "potion",
+      "page": 236,
+      "price": {
+        "amount": 2000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Rare",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "potion-potion-of-invulnerability",
+      "name": "Potion of Invulnerability",
+      "category": "potion",
+      "page": 236,
+      "price": {
+        "amount": 2000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Rare",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "potion-potion-of-longevity",
+      "name": "Potion of Longevity",
+      "category": "potion",
+      "page": 236,
+      "price": {
+        "amount": 20000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Very Rare",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "potion-potion-of-mind-reading",
+      "name": "Potion of Mind Reading",
+      "category": "potion",
+      "page": 236,
+      "price": {
+        "amount": 2000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Rare",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "potion-potion-of-poison",
+      "name": "Potion of Poison",
+      "category": "potion",
+      "page": 236,
+      "price": {
+        "amount": 200,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Uncommon",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "potion-potion-of-resistance",
+      "name": "Potion of Resistance",
+      "category": "potion",
+      "page": 236,
+      "price": {
+        "amount": 200,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Uncommon",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "potion-potion-of-speed",
+      "name": "Potion of Speed",
+      "category": "potion",
+      "page": 236,
+      "price": {
+        "amount": 20000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Very Rare",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "potion-potion-of-vitality",
+      "name": "Potion of Vitality",
+      "category": "potion",
+      "page": 236,
+      "price": {
+        "amount": 20000,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Very Rare",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "potion-potion-of-water-breathing",
+      "name": "Potion of Water Breathing",
+      "category": "potion",
+      "page": 236,
+      "price": {
+        "amount": 200,
+        "currency": "GP"
+      },
+      "pricing": "consumable-rarity",
+      "rarity": "Uncommon",
+      "subcategory": "potion",
+      "attunement": false
+    },
+    {
+      "id": "scroll-spell-scroll-cantrip",
+      "name": "Spell Scroll (Cantrip)",
+      "category": "scroll",
+      "page": 99,
+      "price": {
+        "amount": 30,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "rarity": "Common",
+      "spellLevel": 0,
+      "subcategory": "scroll"
+    },
+    {
+      "id": "scroll-spell-scroll-level-1",
+      "name": "Spell Scroll (Level 1)",
+      "category": "scroll",
+      "page": 99,
+      "price": {
+        "amount": 50,
+        "currency": "GP"
+      },
+      "pricing": "listed",
+      "rarity": "Common",
+      "spellLevel": 1,
+      "subcategory": "scroll"
+    },
+    {
+      "id": "scroll-spell-scroll-level-2",
+      "name": "Spell Scroll (Level 2)",
+      "category": "scroll",
+      "page": 103,
+      "price": {
+        "amount": 200,
+        "currency": "GP"
+      },
+      "pricing": "double-scribing",
+      "rarity": "Uncommon",
+      "spellLevel": 2,
+      "subcategory": "scroll"
+    },
+    {
+      "id": "scroll-spell-scroll-level-3",
+      "name": "Spell Scroll (Level 3)",
+      "category": "scroll",
+      "page": 103,
+      "price": {
+        "amount": 300,
+        "currency": "GP"
+      },
+      "pricing": "double-scribing",
+      "rarity": "Uncommon",
+      "spellLevel": 3,
+      "subcategory": "scroll"
+    },
+    {
+      "id": "scroll-spell-scroll-level-4",
+      "name": "Spell Scroll (Level 4)",
+      "category": "scroll",
+      "page": 103,
+      "price": {
+        "amount": 2000,
+        "currency": "GP"
+      },
+      "pricing": "double-scribing",
+      "rarity": "Rare",
+      "spellLevel": 4,
+      "subcategory": "scroll"
+    },
+    {
+      "id": "scroll-spell-scroll-level-5",
+      "name": "Spell Scroll (Level 5)",
+      "category": "scroll",
+      "page": 103,
+      "price": {
+        "amount": 3000,
+        "currency": "GP"
+      },
+      "pricing": "double-scribing",
+      "rarity": "Rare",
+      "spellLevel": 5,
+      "subcategory": "scroll"
+    },
+    {
+      "id": "scroll-spell-scroll-level-6",
+      "name": "Spell Scroll (Level 6)",
+      "category": "scroll",
+      "page": 103,
+      "price": {
+        "amount": 20000,
+        "currency": "GP"
+      },
+      "pricing": "double-scribing",
+      "rarity": "Very Rare",
+      "spellLevel": 6,
+      "subcategory": "scroll"
+    },
+    {
+      "id": "scroll-spell-scroll-level-7",
+      "name": "Spell Scroll (Level 7)",
+      "category": "scroll",
+      "page": 103,
+      "price": {
+        "amount": 25000,
+        "currency": "GP"
+      },
+      "pricing": "double-scribing",
+      "rarity": "Very Rare",
+      "spellLevel": 7,
+      "subcategory": "scroll"
+    },
+    {
+      "id": "scroll-spell-scroll-level-8",
+      "name": "Spell Scroll (Level 8)",
+      "category": "scroll",
+      "page": 103,
+      "price": {
+        "amount": 30000,
+        "currency": "GP"
+      },
+      "pricing": "double-scribing",
+      "rarity": "Very Rare",
+      "spellLevel": 8,
+      "subcategory": "scroll"
+    },
+    {
+      "id": "scroll-spell-scroll-level-9",
+      "name": "Spell Scroll (Level 9)",
+      "category": "scroll",
+      "page": 103,
+      "price": {
+        "amount": 100000,
+        "currency": "GP"
+      },
+      "pricing": "double-scribing",
+      "rarity": "Legendary",
+      "spellLevel": 9,
+      "subcategory": "scroll"
+    }
+  ],
+  "taxonomySources": {
+    "equipment": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+    "magic": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items#MagicItemCategories"
+  }
+}

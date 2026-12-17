@@ -3,7 +3,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { renderDocument } from '../src/render.ts';
 import { content } from '../src/content.ts';
-import { site, bestiaryDownload } from '../src/config.ts';
+import { site, bestiaryDownload, itemsDownload } from '../src/config.ts';
 
 test('both languages have static content, matching SEO links and a real app entry', () => {
   for (const language of ['it', 'en'] as const) {
@@ -32,6 +32,8 @@ test('current release and bestiary coverage remain consistent in both static lan
     const html = renderDocument(language);
     assert.ok(html.includes(`href="${site.repository}/releases/tag/${site.appRelease}"`));
     assert.ok(html.includes(`href="${bestiaryDownload}"`));
+    assert.ok(html.includes(`href="${itemsDownload}" download`));
+    assert.ok(html.includes('href="#database">Database</a>'));
     assert.ok(html.includes(`href="${site.bestiary}/tree/main/collections"`));
     assert.ok(html.includes('id="bestiary"'));
     assert.ok(html.includes(`/assets/bestiary-valdombra-${language}.jpg`));

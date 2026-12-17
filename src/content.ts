@@ -4,7 +4,7 @@ export const content = {
     description:
       'Una plancia gratuita e open source per giocare di ruolo dal vivo. Mappe sulla TV, miniature fisiche e nebbia gestita dal Master. Anche offline.',
     skip: 'Vai al contenuto',
-    nav: ['Il tavolo', 'Come funziona', 'Installazione', 'Il progetto', 'Bestiario'],
+    nav: ['Il tavolo', 'Come funziona', 'Installazione', 'Il progetto', 'Database'],
     menu: 'Apri il menu',
     eyebrow: 'PER CHI SI RITROVA AL TAVOLO',
     heading: 'Il tuo mondo.',
@@ -37,7 +37,7 @@ export const content = {
     day: 'Giorno',
     night: 'Notte',
     caption:
-      'La demo inclusa nell’app: rovine, caverne e spazi all’aperto. Esplora la console Master, il taccuino, il bestiario e ciò che vedono i giocatori. Menu separati per pin e aree, drawer leggibili e stato applicato con Salva.',
+      'La demo inclusa nell’app: rovine, caverne e spazi all’aperto. Esplora la console Master, il taccuino, il database e ciò che vedono i giocatori. Menu separati per pin e aree, drawer leggibili e stato applicato con Salva.',
     journal: {
       label: 'IL TACCUINO DEL MASTER',
       heading: 'Il contesto,\naccanto alla mappa.',
@@ -60,28 +60,29 @@ export const content = {
       note: 'Scheda · Situazione · Materiali · Legami. Modifichi, poi salvi: Annulla scarta la bozza.',
     },
     bestiary: {
-      tab: 'Bestiario',
-      label: 'LE CREATURE, PRONTE AL TAVOLO',
-      heading: 'Un bestiario personale.\nTante avventure possibili.',
+      tab: 'Database',
+      label: 'CREATURE E OGGETTI',
+      heading: 'Database di D&D',
       intro:
-        'Carica una collection, prepara le schede e ritrovale durante la sessione. Il bestiario resta separato dalle campagne: ogni creatura aggiunta alla mappa ha i propri PF e appunti.',
+        'Consulta creature, equipaggiamento e oggetti magici. I cataloghi sono separati dalle campagne, dove ogni creatura piazzata ha PF e appunti propri.',
       coverage:
         'La collection D&D 2014 include creature illustrate dal SRD 5.1 e i modelli homebrew Pixie e Bullywug, con GS indicativo. Nomi e descrizioni IT/EN. Statistiche e azioni in inglese.',
       points: [
         [
           'Carica una collection',
-          'Scarica il JSON e scegli Bestiario → Carica nell’app. Immagini e statistiche sono nello stesso file, disponibile offline dopo l’importazione.',
+          'Nel menu Database dell’app scegli Carica e importa il JSON. Le schede delle creature restano disponibili offline.',
         ],
         [
-          'Rendilo tuo',
-          'Da Gestisci il bestiario crei, modifichi ed elimini i tuoi modelli. Il filtro Collection distingue i cataloghi; esporta la copia personale per conservarla.',
+          'Consulta i prezzi',
+          'In Catalogo oggetti trovi prezzi e categorie dell’SRD 2024, da armi e armature a pozioni e pergamene.',
         ],
         [
           'Porta una creatura sulla mappa',
-          'Aggiungi pin → Creatura apre subito la scelta dal bestiario. Puoi anche crearne una soltanto sulla mappa. Le miniature restano fisiche; dalla scheda mostri ai giocatori il ritratto quando vuoi.',
+          'Aggiungi pin → Creatura apre subito la scelta dal database. Puoi anche crearne una soltanto sulla mappa. Le miniature restano fisiche; dalla scheda mostri ai giocatori il ritratto quando vuoi.',
         ],
       ],
-      download: 'Scarica la collection 2014',
+      download: 'Scarica le creature 2014',
+      itemsDownload: 'Scarica gli oggetti 2024',
       collections: 'Esplora le collection',
       fileNote: 'JSON con ritratti · senza account',
       licenseNote: 'Dati SRD: CC BY 4.0. Testi homebrew e ritratti originali: MIT.',
@@ -94,7 +95,7 @@ export const content = {
         'Lupo nel bosco innevato',
         'Armatura animata',
       ],
-      legend: 'Scegli una scheda dal bestiario oppure crea una creatura solo sulla mappa.',
+      legend: 'Scegli una scheda dal database oppure crea una creatura solo sulla mappa.',
     },
     featureLabel: 'LA REGIA RESTA A TE',
     featureHeading: 'Uno schermo in più.\nTutto il vostro immaginario.',
@@ -229,7 +230,7 @@ export const content = {
     description:
       'A free, open-source tabletop RPG companion. Maps on your TV, physical miniatures and fog controlled by the Game Master. Works offline, too.',
     skip: 'Skip to content',
-    nav: ['The table', 'How it works', 'Installation', 'The project', 'Bestiary'],
+    nav: ['The table', 'How it works', 'Installation', 'The project', 'Database'],
     menu: 'Open menu',
     eyebrow: 'FOR PEOPLE WHO GATHER AROUND A TABLE',
     heading: 'Your world.',
@@ -258,7 +259,7 @@ export const content = {
     day: 'Day',
     night: 'Night',
     caption:
-      'The demo included in the app: ruins, caves and outdoor areas. Explore the GM console, the notebook, the bestiary and what the players see. Separate pin and area menus, readable drawers and changes applied on Save.',
+      'The demo included in the app: ruins, caves and outdoor areas. Explore the GM console, the notebook, the database and what the players see. Separate pin and area menus, readable drawers and changes applied on Save.',
     journal: {
       label: 'THE GM’S NOTEBOOK',
       heading: 'The context,\nright beside the map.',
@@ -281,28 +282,29 @@ export const content = {
       note: 'Profile · Current situation · Materials · Connections. Edit, then save: Cancel discards the draft.',
     },
     bestiary: {
-      tab: 'Bestiary',
-      label: 'CREATURES READY FOR YOUR TABLE',
-      heading: 'A personal bestiary.\nMany adventures ahead.',
+      tab: 'Database',
+      label: 'CREATURES AND ITEMS',
+      heading: 'D&D database',
       intro:
-        'Load a collection, prepare profiles and find them during your session. Your bestiary stays separate from campaigns: each creature added to a map has its own HP and notes.',
+        'Browse creatures, equipment, and magic items. Catalogs live outside campaigns, where each placed creature has its own HP and notes.',
       coverage:
         'The D&D 2014 starter collection includes illustrated SRD 5.1 creatures and the homebrew entries Pixie and Bullywug, with estimated CR. Names and descriptions in IT/EN. Statistics and actions are in English.',
       points: [
         [
           'Load a collection',
-          'Download the JSON and choose Bestiary → Load in the app. Images and statistics share one file, available offline after importing.',
+          'In the app, choose Database → Load and import the JSON. Creature profiles are available offline.',
         ],
         [
-          'Make it yours',
-          'Manage bestiary lets you create, edit and delete your own templates. The Collection filter separates catalogs; export your personal copy for backup.',
+          'Check prices',
+          'The item catalog lists 2024 SRD prices and categories, from weapons and armor to potions and scrolls.',
         ],
         [
           'Place a creature on the map',
-          'Add pin → Creature opens the bestiary picker immediately. You can also create a creature only on the map. Miniatures remain physical; show players a portrait from its profile when you choose.',
+          'Add pin → Creature opens the creature picker immediately. You can also create a creature only on the map. Miniatures remain physical; show players a portrait from its profile when you choose.',
         ],
       ],
-      download: 'Download the 2014 collection',
+      download: 'Download 2014 creatures',
+      itemsDownload: 'Download 2024 items',
       collections: 'Explore collections',
       fileNote: 'JSON with portraits · no account needed',
       licenseNote: 'SRD data: CC BY 4.0. Homebrew text and original portraits: MIT.',
@@ -314,7 +316,7 @@ export const content = {
         'Wolf in a snowy forest',
         'Animated armor',
       ],
-      legend: 'Choose a bestiary profile or create a creature only on the map.',
+      legend: 'Choose a creature from the database or create a creature only on the map.',
     },
     featureLabel: 'YOU DIRECT THE ADVENTURE',
     featureHeading: 'One more screen.\nAll your imagination.',
