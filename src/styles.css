@@ -284,7 +284,7 @@ h1 em {
 }
 .installation-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 24px;
   align-items: start;
 }
@@ -607,7 +607,7 @@ h2 {
   margin-bottom: 40px;
 }
 .faq-list {
-  max-width: 900px;
+  width: 100%;
 }
 .faq details {
   border-bottom: 1px solid #ffffff14;
@@ -985,10 +985,10 @@ h2 {
   border-radius: 8px;
 }
 .bestiary-points {
-  grid-column: 1 / -1;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 32px;
+  margin-top: 32px;
 }
 .bestiary-points h3 {
   font-family: Georgia, serif;
