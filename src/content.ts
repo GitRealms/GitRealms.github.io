@@ -69,7 +69,7 @@ export const content = {
       points: [
         [
           'Un solo file',
-          'Il JSON contiene tutti i cataloghi. Nell’app, usa Database → Carica per importare creature e oggetti. La consultazione degli incantesimi è in arrivo.',
+          'Il JSON contiene creature, oggetti, incantesimi, trucchetti e divinità. Nell’app, usa Database → Carica per importarli tutti e consulta ogni catalogo offline.',
         ],
         [
           'Consulta gli oggetti',
@@ -94,8 +94,6 @@ export const content = {
         'Armatura animata',
         'Mimic in agguato',
         'Spada volante',
-        'Tappeto animato',
-        'Guardiano dello scudo',
       ],
       legend: 'Scegli una scheda dal database oppure crea una creatura solo sulla mappa.',
     },
@@ -293,7 +291,7 @@ export const content = {
       points: [
         [
           'One file',
-          'The JSON contains all three catalogs. In the app, use Database → Load to import creatures and items. Spell browsing is coming to the app.',
+          'The JSON contains creatures, items, spells, cantrips and deities. In the app, use Database → Load to import everything and browse every catalog offline.',
         ],
         [
           'Browse items',
@@ -317,8 +315,6 @@ export const content = {
         'Animated armor',
         'Mimic lying in wait',
         'Flying sword',
-        'Animated rug',
-        'Shield guardian',
       ],
       legend: 'Choose a creature from the database or create a creature only on the map.',
     },

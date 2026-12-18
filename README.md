@@ -57,6 +57,6 @@ Le mappe sorgente storiche sono in `demo/maps/`; gli screenshot usano la demo ef
 
 La versione dell’app è visibile accanto all’invito principale, nelle anteprime e nella sezione Progetto; tutti i valori e i link ai sorgenti derivano da `appRelease`.
 
-La sezione Database offre un solo download JSON con creature, oggetti, incantesimi e trucchetti. La copia in `public/downloads/` proviene dal [repository DnD-Database](https://github.com/GitRealms/DnD-Database) e include i ritratti incorporati. Licenze e provenienza sono indicate nella pagina e nei file di crediti.
+La sezione Database offre un solo download JSON con creature, oggetti, incantesimi, trucchetti e divinità Forgotten Realms. La copia in `public/downloads/` proviene dal [repository DnD-Database](https://github.com/GitRealms/DnD-Database) e include i ritratti incorporati. Licenze e provenienza sono indicate nella pagina e nei file di crediti.
 
 Le immagini della sezione sono ritratti originali riutilizzati dalla collection; il tab Database mostra il vero selettore dell’app, con filtro Collection, GS e scelta della creatura personalizzata sulla mappa. Per aggiornare gli screenshot usa lo script di cattura dopo aver incluso la PWA nella build, poi ricompila il sito e riesegui `include-app.ts` per includere i JPEG appena acquisiti e ripristinare `/app/` dopo la build.
