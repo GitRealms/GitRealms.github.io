@@ -14,7 +14,7 @@ test('static Italian and English pages, keyboard view tabs and FAQ work', async 
   await expect(page.locator('.purpose')).toContainText('Baldur’s Gate II');
   await page.locator('#navigation a[href="#installation"]').click();
   await expect(page.locator('#installation h2')).toContainText('Non serve essere programmatori.');
-  await expect(page.locator('.local-install pre')).toHaveText('npm install\nnpm run dev');
+  await expect(page.locator('#installation .recommended')).toBeVisible();
   await expect(
     page.getByRole('link', { name: `Scarica ZIP · ${site.appRelease}` }),
   ).toHaveAttribute('href', sourceZip);
@@ -138,7 +138,7 @@ test('the website remains readable with JavaScript disabled', async ({ browser }
     '/assets/master-valdombra-en.jpg',
   );
   await expect(page.locator('.journal-showcase')).toContainText('One person, one profile');
-  await expect(page.locator('#installation pre')).toHaveText('npm install\nnpm run dev');
+  await expect(page.locator('#installation h2')).toContainText('No programming skills needed.');
   await expect(
     page.getByRole('link', { name: `Download ZIP · ${site.appRelease}` }),
   ).toHaveAttribute('href', sourceZip);
