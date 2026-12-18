@@ -59,7 +59,7 @@ test('current release and bestiary coverage remain consistent in both static lan
   }
 });
 
-test('one direct download includes all three catalogs', async () => {
+test('one direct download includes all four catalogs', async () => {
   const pack = JSON.parse(
     await readFile(new URL(`../public${bestiaryDownload}`, import.meta.url), 'utf8'),
   );
@@ -73,6 +73,7 @@ test('one direct download includes all three catalogs', async () => {
   );
   assert.equal(pack.bestiary.entries.length, 409);
   assert.equal(pack.items.entries.length, 520);
+  assert.equal(pack.deities.entries.length, 37);
   assert.equal(
     pack.spells.entries.filter((entry: { language: string }) => entry.language === 'it').length,
     658,

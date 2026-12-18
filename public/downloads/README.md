@@ -1,6 +1,6 @@
 # Database downloads
 
-`DND-Database.json` is the complete package published by GitRealms/DnD-Database at commit `1c9f2fda0a0507cbeaae16e238254cbf058d0fc5`. It includes creatures, items, spells, and cantrips. The website hosts the same file for a direct, account-free download.
+`DND-Database.json` is the complete package published by GitRealms/DnD-Database at commit `33ffbdbaf41fa9c0cdf8b983594b6538b930ec7f`. It includes creatures, items, spells, cantrips and 37 Forgotten Realms deities. The website hosts the same file for a direct, account-free download.
 
 `DND-2014-Starter.json` is the published starter from https://github.com/GitRealms/DnD-Database, version 0.2.0, commit `d308c68dd32236340ed2c0bcdf76a939738d2f4b`.
 
