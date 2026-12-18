@@ -140,7 +140,9 @@ test('the website remains readable with JavaScript disabled', async ({ browser }
   await expect(
     page.getByRole('link', { name: `Download ZIP · ${site.appRelease}` }),
   ).toHaveAttribute('href', sourceZip);
-  await expect(page.locator('#bestiary')).toContainText('Names and descriptions in IT/EN');
+  await expect(page.locator('#bestiary')).toContainText(
+    'Spells, cantrips, items, and creatures in one downloadable database.',
+  );
   await expect(page.locator('.bestiary-download')).toHaveAttribute('href', bestiaryDownload);
   await expect(page.locator('.release-badge')).toContainText(site.appRelease);
   await expect(page.locator('.faq summary').first()).toBeVisible();
