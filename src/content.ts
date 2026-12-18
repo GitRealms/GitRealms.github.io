@@ -61,30 +61,28 @@ export const content = {
     },
     bestiary: {
       tab: 'Database',
-      label: 'CREATURE E OGGETTI',
-      heading: 'Database di D&D',
-      intro:
-        'Consulta creature, equipaggiamento e oggetti magici. I cataloghi sono separati dalle campagne, dove ogni creatura piazzata ha PF e appunti propri.',
+      label: 'CONTENUTI D&D',
+      heading: 'Database SRD per D&D',
+      intro: 'Incantesimi, trucchetti, oggetti e creature in un unico database da scaricare.',
       coverage:
-        'La collection D&D 2014 include creature illustrate dal SRD 5.1 e i modelli homebrew Pixie e Bullywug, con GS indicativo. Nomi e descrizioni IT/EN. Statistiche e azioni in inglese.',
+        'Riunisce contenuti SRD 5.1 e 5.2.1, con fonti ed edizioni indicate nelle schede. Include anche creature homebrew e ritratti originali.',
       points: [
         [
-          'Carica una collection',
-          'Nel menu Database dell’app scegli Carica e importa il JSON. Le schede delle creature restano disponibili offline.',
+          'Un solo file',
+          'Il JSON contiene tutti i cataloghi. Nell’app, usa Database → Carica per importare creature e oggetti. La consultazione degli incantesimi è in arrivo.',
         ],
         [
-          'Consulta i prezzi',
-          'In Catalogo oggetti trovi prezzi e categorie dell’SRD 2024, da armi e armature a pozioni e pergamene.',
+          'Consulta gli oggetti',
+          'Nel Catalogo oggetti trovi categorie e prezzi, dalle armi e armature alle pozioni e pergamene.',
         ],
         [
           'Porta una creatura sulla mappa',
-          'Aggiungi pin → Creatura apre subito la scelta dal database. Puoi anche crearne una soltanto sulla mappa. Le miniature restano fisiche; dalla scheda mostri ai giocatori il ritratto quando vuoi.',
+          'Aggiungi pin → Creatura apre il catalogo. Dalla scheda puoi mostrare il ritratto ai giocatori.',
         ],
       ],
-      download: 'Scarica le creature 2014',
-      itemsDownload: 'Scarica gli oggetti 2024',
-      collections: 'Esplora le collection',
-      fileNote: 'JSON con ritratti · senza account',
+      download: 'Scarica il database completo',
+      collections: 'Esplora le fonti',
+      fileNote: 'Un unico file JSON · senza account',
       licenseNote: 'Dati SRD: CC BY 4.0. Testi homebrew e ritratti originali: MIT.',
       license: 'Fonti e licenze',
       screenshotAlt:
@@ -283,30 +281,28 @@ export const content = {
     },
     bestiary: {
       tab: 'Database',
-      label: 'CREATURES AND ITEMS',
-      heading: 'D&D database',
-      intro:
-        'Browse creatures, equipment, and magic items. Catalogs live outside campaigns, where each placed creature has its own HP and notes.',
+      label: 'D&D CONTENT',
+      heading: 'D&D SRD database',
+      intro: 'Spells, cantrips, items, and creatures in one downloadable database.',
       coverage:
-        'The D&D 2014 starter collection includes illustrated SRD 5.1 creatures and the homebrew entries Pixie and Bullywug, with estimated CR. Names and descriptions in IT/EN. Statistics and actions are in English.',
+        'Includes material from SRD 5.1 and 5.2.1, with sources and editions shown on the cards. Also includes homebrew creatures and original portraits.',
       points: [
         [
-          'Load a collection',
-          'In the app, choose Database → Load and import the JSON. Creature profiles are available offline.',
+          'One file',
+          'The JSON contains all three catalogs. In the app, use Database → Load to import creatures and items. Spell browsing is coming to the app.',
         ],
         [
-          'Check prices',
-          'The item catalog lists 2024 SRD prices and categories, from weapons and armor to potions and scrolls.',
+          'Browse items',
+          'The item catalog lists categories and prices, from weapons and armor to potions and scrolls.',
         ],
         [
           'Place a creature on the map',
-          'Add pin → Creature opens the creature picker immediately. You can also create a creature only on the map. Miniatures remain physical; show players a portrait from its profile when you choose.',
+          'Add pin → Creature opens the catalog. Show the creature’s portrait to players from its card.',
         ],
       ],
-      download: 'Download 2014 creatures',
-      itemsDownload: 'Download 2024 items',
-      collections: 'Explore collections',
-      fileNote: 'JSON with portraits · no account needed',
+      download: 'Download the complete database',
+      collections: 'Explore the sources',
+      fileNote: 'One JSON file · no account needed',
       licenseNote: 'SRD data: CC BY 4.0. Homebrew text and original portraits: MIT.',
       license: 'Sources and licenses',
       screenshotAlt: 'GitRealms creature picker with Collection filter, CR and portrait preview',

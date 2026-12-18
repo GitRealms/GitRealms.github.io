@@ -8,7 +8,9 @@ test('static Italian and English pages, keyboard view tabs and FAQ work', async 
   await expect(page.locator('h1')).toContainText('Il tuo mondo.');
   await expect(page.locator('.release-badge')).toContainText(site.appRelease);
   await expect(page.locator('.bestiary-download')).toHaveAttribute('href', bestiaryDownload);
-  await expect(page.locator('#bestiary')).toContainText('Nomi e descrizioni IT/EN');
+  await expect(page.locator('#bestiary')).toContainText(
+    'Incantesimi, trucchetti, oggetti e creature in un unico database da scaricare.',
+  );
   await expect(page.locator('.purpose')).toContainText('Baldur’s Gate II');
   await page.locator('#navigation a[href="#installation"]').click();
   await expect(page.locator('#installation h2')).toContainText('Non serve essere programmatori.');
@@ -140,7 +142,9 @@ test('the website remains readable with JavaScript disabled', async ({ browser }
   await expect(
     page.getByRole('link', { name: `Download ZIP · ${site.appRelease}` }),
   ).toHaveAttribute('href', sourceZip);
-  await expect(page.locator('#bestiary')).toContainText('Names and descriptions in IT/EN');
+  await expect(page.locator('#bestiary')).toContainText(
+    'Spells, cantrips, items, and creatures in one downloadable database.',
+  );
   await expect(page.locator('.bestiary-download')).toHaveAttribute('href', bestiaryDownload);
   await expect(page.locator('.release-badge')).toContainText(site.appRelease);
   await expect(page.locator('.faq summary').first()).toBeVisible();
@@ -193,11 +197,14 @@ test('bestiary downloads directly as a portable JSON without navigating away or 
   const event = page.waitForEvent('download');
   await page.locator('.bestiary-download').click();
   const file = await event;
-  expect(file.suggestedFilename()).toBe(`${site.bestiaryCollection}.json`);
+  expect(file.suggestedFilename()).toBe(site.databaseFile);
   const { readFile } = await import('node:fs/promises');
   const pack = JSON.parse(await readFile((await file.path())!, 'utf8'));
-  expect(pack.entries).toHaveLength(pack.collection.coverage.total);
-  expect(pack.entries.every((entry: { descriptionIt?: string }) => entry.descriptionIt)).toBe(true);
-  expect(pack.collection.id).toBe(site.bestiaryCollection);
+  expect(pack.format).toBe('gitrealms-database');
+  expect(pack.bestiary.entries).toHaveLength(409);
+  expect(pack.items.entries).toHaveLength(520);
+  expect(
+    pack.spells.entries.filter((entry: { language: string }) => entry.language === 'it'),
+  ).toHaveLength(658);
   expect(new URL(page.url()).pathname).toBe('/');
 });

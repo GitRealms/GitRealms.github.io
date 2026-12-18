@@ -3,7 +3,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { renderDocument } from '../src/render.ts';
 import { content } from '../src/content.ts';
-import { site, bestiaryDownload, itemsDownload } from '../src/config.ts';
+import { site, bestiaryDownload } from '../src/config.ts';
 
 test('both languages have static content, matching SEO links and a real app entry', () => {
   for (const language of ['it', 'en'] as const) {
@@ -32,13 +32,20 @@ test('current release and bestiary coverage remain consistent in both static lan
     const html = renderDocument(language);
     assert.ok(html.includes(`href="${site.repository}/releases/tag/${site.appRelease}"`));
     assert.ok(html.includes(`href="${bestiaryDownload}"`));
-    assert.ok(html.includes(`href="${itemsDownload}" download`));
     assert.ok(html.includes('href="#database">Database</a>'));
     assert.ok(html.includes(`href="${site.bestiary}/tree/main/collections"`));
     assert.ok(html.includes('id="bestiary"'));
     assert.ok(html.includes(`/assets/bestiary-valdombra-${language}.jpg`));
-    assert.ok(content[language].bestiary.coverage.includes('IT/EN'));
-    assert.ok(content[language].bestiary.coverage.includes('2014'));
+    assert.ok(
+      content[language].bestiary.coverage.includes('5.1 and 5.2.1') ||
+        content[language].bestiary.coverage.includes('5.1 e 5.2.1'),
+    );
+    assert.match(
+      content[language].bestiary.intro,
+      language === 'it'
+        ? /Incantesimi, trucchetti, oggetti e creature/
+        : /Spells, cantrips, items, and creatures/,
+    );
     assert.ok(content[language].bestiary.coverage.includes('homebrew'));
     assert.doesNotMatch(
       content[language].bestiary.coverage,
@@ -52,29 +59,24 @@ test('current release and bestiary coverage remain consistent in both static lan
   }
 });
 
-test('direct bestiary download is a complete portable collection with embedded portraits and source attribution', async () => {
+test('one direct download includes all three catalogs', async () => {
   const pack = JSON.parse(
     await readFile(new URL(`../public${bestiaryDownload}`, import.meta.url), 'utf8'),
   );
-  assert.equal(pack.format, 'gitrealms-bestiary');
+  assert.equal(pack.format, 'gitrealms-database');
   assert.equal(pack.version, 1);
-  assert.equal(pack.collection.id, site.bestiaryCollection);
-  assert.equal(pack.collection.version, '0.2.0');
-  assert.equal(pack.entries.length, pack.collection.coverage.total);
-  assert.ok(
-    pack.entries.every(
-      (beast: {
-        portrait: string;
-        englishName: string;
-        description: string;
-        descriptionIt: string;
-      }) =>
-        /^data:image\/webp;base64,/.test(beast.portrait) &&
-        beast.englishName &&
-        beast.description &&
-        beast.descriptionIt,
-    ),
+  assert.equal(
+    new Set(
+      pack.bestiary.entries.map((entry: { collection: { id: string } }) => entry.collection.id),
+    ).size,
+    1,
   );
-  assert.ok(pack.attribution.includes('Creative Commons Attribution 4.0'));
-  assert.ok(renderDocument('it').includes(`download="${site.bestiaryCollection}.json"`));
+  assert.equal(pack.bestiary.entries.length, 409);
+  assert.equal(pack.items.entries.length, 520);
+  assert.equal(
+    pack.spells.entries.filter((entry: { language: string }) => entry.language === 'it').length,
+    658,
+  );
+  assert.ok(pack.bestiary.attribution.includes('Creative Commons Attribution 4.0'));
+  assert.ok(renderDocument('it').includes(`download="${site.databaseFile}"`));
 });
