@@ -8,7 +8,9 @@ test('static Italian and English pages, keyboard view tabs and FAQ work', async 
   await expect(page.locator('h1')).toContainText('Il tuo mondo.');
   await expect(page.locator('.release-badge')).toContainText(site.appRelease);
   await expect(page.locator('.bestiary-download')).toHaveAttribute('href', bestiaryDownload);
-  await expect(page.locator('#bestiary')).toContainText('Nomi e descrizioni IT/EN');
+  await expect(page.locator('#bestiary')).toContainText(
+    'Incantesimi, trucchetti, oggetti e creature in un unico database da scaricare.',
+  );
   await expect(page.locator('.purpose')).toContainText('Baldur’s Gate II');
   await page.locator('#navigation a[href="#installation"]').click();
   await expect(page.locator('#installation h2')).toContainText('Non serve essere programmatori.');
