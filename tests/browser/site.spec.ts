@@ -193,11 +193,14 @@ test('bestiary downloads directly as a portable JSON without navigating away or 
   const event = page.waitForEvent('download');
   await page.locator('.bestiary-download').click();
   const file = await event;
-  expect(file.suggestedFilename()).toBe(`${site.bestiaryCollection}.json`);
+  expect(file.suggestedFilename()).toBe(site.databaseFile);
   const { readFile } = await import('node:fs/promises');
   const pack = JSON.parse(await readFile((await file.path())!, 'utf8'));
-  expect(pack.entries).toHaveLength(pack.collection.coverage.total);
-  expect(pack.entries.every((entry: { descriptionIt?: string }) => entry.descriptionIt)).toBe(true);
-  expect(pack.collection.id).toBe(site.bestiaryCollection);
+  expect(pack.format).toBe('gitrealms-database');
+  expect(pack.bestiary.entries).toHaveLength(409);
+  expect(pack.items.entries).toHaveLength(520);
+  expect(
+    pack.spells.entries.filter((entry: { language: string }) => entry.language === 'it'),
+  ).toHaveLength(658);
   expect(new URL(page.url()).pathname).toBe('/');
 });
