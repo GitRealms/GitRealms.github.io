@@ -191,7 +191,7 @@ export const content = {
     projectLabel: 'COSTRUITO PER IL TUO MONDO',
     projectHeading: 'Un piccolo progetto.\nUn mondo che resta.',
     projectBody:
-      'GitRealms è un progetto indipendente, gratuito e distribuito con licenza MIT. Puoi usarlo per costruire il tuo mondo, studiarlo, modificarlo e contribuire a farlo crescere.',
+      'GitRealms è un progetto indipendente, gratuito e distribuito con licenza MIT. Puoi usarlo per costruire il tuo mondo, studiarlo, modificarlo e contribuire a farlo crescere. Include anche un server MCP sperimentale per collegare un assistente AI locale: l’AI cerca e prepara proposte, ma ogni modifica richiede la conferma del Master.',
     contribute: 'Contribuisci su GitHub',
     releases: 'Versioni e novità',
     report: 'Segnala un problema',
@@ -217,6 +217,10 @@ export const content = {
       [
         'Come posso contribuire?',
         'Apri un’issue per un problema o una proposta, oppure invia una pull request. Le modifiche al codice passano da revisione e test automatici.',
+      ],
+      [
+        'Posso collegare un assistente AI?',
+        'Sì, in via sperimentale. Il server MCP locale può cercare luoghi, NPC e fatti del mondo e preparare modifiche. I dati restano sul tuo computer e ogni proposta richiede la conferma del Master prima di essere applicata.',
       ],
     ],
     closing: 'Il prossimo luogo\ncomincia al vostro tavolo.',
@@ -412,7 +416,7 @@ export const content = {
     projectLabel: 'BUILT FOR YOUR WORLD',
     projectHeading: 'A small project.\nA world that stays.',
     projectBody:
-      'GitRealms is an independent, free project distributed under the MIT License. Use it to build your world, study it, modify it and help it grow.',
+      'GitRealms is an independent, free project distributed under the MIT License. Use it to build your world, study it, modify it and help it grow. It also includes an experimental MCP server for connecting a local AI assistant: the AI searches and prepares proposals, while every change still requires the GM’s confirmation.',
     contribute: 'Contribute on GitHub',
     releases: 'Releases and updates',
     report: 'Report an issue',
@@ -438,6 +442,10 @@ export const content = {
       [
         'How can I contribute?',
         'Open an issue for a bug or idea, or submit a pull request. Code changes go through review and automated tests.',
+      ],
+      [
+        'Can I connect an AI assistant?',
+        'Yes, experimentally. The local MCP server can search places, NPCs and world facts and prepare changes. Your data stays on your computer, and every proposal requires the GM’s confirmation before it is applied.',
       ],
     ],
     closing: 'The next place\nbegins around your table.',

@@ -17,7 +17,7 @@ La sezione Installazione distingue l’app pronta, installabile dal browser senz
 
 ## Pubblicazione
 
-Il workflow Website compila e testa il minisito, scarica la release software indicata da `appRelease`, la compila con base `/app/` e pubblica tutto su GitHub Pages. Il codice della PWA rimane nel suo repository. La PWA usa un service worker limitato a `/app/`, senza intercettare il minisito.
+Il workflow Website compila e testa il minisito, scarica la revisione software indicata da `appRef`, la compila con base `/app/` e pubblica tutto su GitHub Pages. Il codice della PWA rimane nel suo repository. La PWA usa un service worker limitato a `/app/`, senza intercettare il minisito.
 
 Per aggiornare l'app pubblicata, cambia `appRef` in `src/config.ts` con un tag ufficiale esistente e apri una PR. Per aggiornare solo il sito, modifica i suoi contenuti: non occorre una nuova versione del software.
 
