@@ -5,7 +5,7 @@ export const site = {
   databaseFile: 'DND-Database.json',
   organization: 'https://github.com/GitRealms',
   appPath: '/app/',
-  appRelease: 'v0.4.0',
+  appRelease: 'v0.4.1',
   donateUrl: 'https://ko-fi.com/gitrealms',
 } as const;
 export type Language = 'it' | 'en';
