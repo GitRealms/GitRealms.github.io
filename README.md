@@ -13,7 +13,7 @@ npm run dev
 
 Il sito viene generato come HTML statico in italiano e inglese. I contenuti sono in `src/content.ts`, la configurazione in `src/config.ts`, lo stile in `src/styles.css`. Usa il logo fantasy e le icone ufficiali provenienti dal repository software, conservati in `public/assets/`.
 
-La sezione Installazione distingue l’app pronta, installabile dal browser senza Node.js, dall’avvio locale dei sorgenti con Node.js e due comandi. Il download ZIP punta alla revisione `appRef` incorporata, normalmente un tag `appRelease`: aggiornando quel valore si aggiornano insieme app e collegamento ai sorgenti. Non è un installer desktop. La sezione introduttiva racconta l’origine del progetto e l’ispirazione visiva a Baldur’s Gate II, mantenendo la gestione del gioco al tavolo.
+La sezione Installazione distingue l’app pronta, installabile dal browser senza Node.js, dall’avvio locale dei sorgenti con Node.js e due comandi. Il download ZIP punta alla revisione `appRef` incorporata, normalmente un tag `appRelease` o un commit preciso: aggiornando quel valore si aggiornano insieme app e collegamento ai sorgenti. Non è un installer desktop. La sezione introduttiva racconta l’origine del progetto e l’ispirazione visiva a Baldur’s Gate II, mantenendo la gestione del gioco al tavolo.
 
 ## Pubblicazione
 
