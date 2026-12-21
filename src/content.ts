@@ -2,7 +2,7 @@ export const content = {
   it: {
     title: 'GitRealms — Il tuo mondo. Al vostro tavolo.',
     description:
-      'Una plancia gratuita e open source per giocare di ruolo dal vivo. Mappe sulla TV, miniature fisiche e nebbia gestita dal Master. Anche offline.',
+      'Un atlante interattivo gratuito e open source per costruire un mondo fantasy coerente al tavolo. Mappe sulla TV, luoghi persistenti, miniature fisiche e controllo del Master. Anche offline.',
     skip: 'Vai al contenuto',
     nav: ['Il tavolo', 'Come funziona', 'Installazione', 'Il progetto', 'Database'],
     menu: 'Apri il menu',
@@ -10,16 +10,16 @@ export const content = {
     heading: 'Il tuo mondo.',
     emphasis: 'Al vostro tavolo.',
     intro:
-      'La tua campagna di carta, dadi e miniature prende vita su una mappa. Il Master guida l’esplorazione, il gruppo continua a giocare attorno allo stesso tavolo.',
+      'Costruisci un mondo credibile, collega luoghi e personaggi e portalo al tavolo. La storia cambia il mondo, mentre il Master continua a guidare l’esplorazione insieme al gruppo.',
     open: 'Apri GitRealms',
     source: 'Esplora il codice',
     note: 'Gratuito. Open source. Anche offline.',
-    purposeLabel: 'DAL GIOCO SU CARTA A UN MONDO DA ESPLORARE',
-    purposeHeading: 'L’atmosfera di Baldur’s Gate II.\nLa libertà del vostro tavolo.',
+    purposeLabel: 'DAL GIOCO SU CARTA A UN MONDO VIVO',
+    purposeHeading: 'Un atlante per il tuo mondo.\nLa libertà del vostro tavolo.',
     purposeBody:
-      'GitRealms nasce da una campagna giocata su carta e dal desiderio di darle una dimensione visiva ispirata all’esplorazione di Baldur’s Gate II: scoprire la mappa poco alla volta, aprire una porta e vedere cosa c’è oltre, passare dal giorno alla notte.',
+      'GitRealms nasce dal desiderio di dare una dimensione visiva a un mondo costruito dal Master: città, villaggi, templi, cimiteri e persone che restano riconoscibili quando i giocatori tornano. Puoi aggiungere Pietrargine vicino a Daggerford, segnare un cimitero sulla strada e lasciare che la mappa cresca insieme alla storia.',
     purposePrinciple:
-      'Il gioco di ruolo resta nelle vostre mani. Il Master racconta, interpreta e decide cosa rivelare; i giocatori tirano dadi e muovono miniature vere. Lo schermo accompagna la partita: regole, combattimenti e scelte continuano a essere gestiti dalle persone al tavolo.',
+      'Il gioco di ruolo resta nelle vostre mani. Il Master racconta, interpreta e decide cosa rivelare; i giocatori tirano dadi e muovono miniature vere. GitRealms conserva il mondo e lo mostra al tavolo: non racconta la storia al posto vostro.',
     productLabel: 'IL TAVOLO DEL MASTER',
     productTitle: 'Tu racconti. Il mondo prende vita.',
     master: 'Vista Master',
@@ -42,19 +42,19 @@ export const content = {
       label: 'IL TACCUINO DEL MASTER',
       heading: 'Il contesto,\naccanto alla mappa.',
       intro:
-        'Chi è l’oste? Cosa ha in tasca? Chi conosce? Apri la scheda dal pin o dal taccuino e ritrova le informazioni senza cambiare finestra. Schede, creazione e modifica usano drawer ampi e coerenti, con i comandi sempre raggiungibili, anche sul notebook.',
+        'Chi vive qui? Chi occupa questo ruolo? Cosa è cambiato dall’ultima volta? Apri la scheda dal pin o dalla ricerca del mondo e ritrova le informazioni senza cambiare finestra. Le identità restano stabili anche quando un personaggio compare su più mappe.',
       points: [
         [
           'Una persona, una scheda',
           'Descrizione, ritratto e statistiche facoltative restano insieme. La stessa scheda può essere collegata a pin su mappe diverse.',
         ],
         [
-          'I fatti della vostra partita',
-          'In Situazione annoti ciò che è accaduto davvero, anche un dettaglio inventato al volo. In Legami ritrovi persone e luoghi collegati.',
+          'Il mondo resta coerente',
+          'Segna se una persona è attiva, assente, morta o sostituita. Quando Odran non c’è più, la sua tomba e chi ha preso il suo posto possono restare collegati.',
         ],
         [
           'I materiali, dove servono',
-          'Collega immagini e PDF al pin e mostrali ai giocatori dalla scheda. Gli appunti restano privati; condividi soltanto il materiale scelto.',
+          'Collega immagini e PDF a un luogo o a una persona e mostrali ai giocatori dalla scheda. Gli appunti restano privati; condividi soltanto il materiale scelto.',
         ],
       ],
       note: 'Scheda · Situazione · Materiali · Legami. Modifichi, poi salvi: Annulla scarta la bozza.',
@@ -98,7 +98,7 @@ export const content = {
       legend: 'Scegli una scheda dal database oppure crea una creatura solo sulla mappa.',
     },
     featureLabel: 'LA REGIA RESTA A TE',
-    featureHeading: 'Uno schermo in più.\nTutto il vostro immaginario.',
+    featureHeading: 'Uno schermo in più.\nTutto il vostro mondo.',
     features: [
       [
         'Il tavolo è reale.',
@@ -109,24 +109,24 @@ export const content = {
         'Rivela o copri la nebbia con pennello o poligono, quando serve. Prepara porte, trappole, incontri e appunti nella tua finestra. Decidi tu cosa mostrare.',
       ],
       [
-        'Le campagne sono tue.',
-        'Mappe giorno e notte, immagini e animazioni SVG. Cartelle locali, repository esterni ed esportazione ZIP. Pronte anche senza rete.',
+        'Il mondo è tuo.',
+        'Mappe, luoghi e schede restano nei tuoi file. Aggiungi ciò che manca all’ambientazione, aggiorna lo stato del mondo ed esporta tutto. Pronto anche senza rete.',
       ],
     ],
-    howLabel: 'DALLA MAPPA ALL’AVVENTURA',
-    howHeading: 'Prepara il tavolo.\nPoi lascia parlare i dadi.',
+    howLabel: 'DAL LUOGO AL TAVOLO',
+    howHeading: 'Costruisci il mondo.\nPoi lascia parlare i dadi.',
     steps: [
       [
-        'Apri una campagna',
-        'Prova la demo oppure crea una nuova avventura e carica le tue mappe. Le varianti giorno e notte sono facoltative. Aggiungi pin raccoglie NPC, creature, tesori e porte; Aggiungi area contiene trappole e incantesimi.',
+        'Apri il tuo mondo',
+        'Prova la demo oppure prepara le mappe del tuo mondo. Aggiungi luoghi, NPC, creature, tesori e porte; collega le schede alle mappe e lascia che il Master aggiorni la situazione quando la storia cambia.',
       ],
       [
         'Collega lo schermo',
         'Apri la finestra Player e portala sulla TV o sul proiettore. Regola griglia e scala per le miniature del tuo gruppo.',
       ],
       [
-        'Conduci la sessione',
-        'Mostra solo ciò che serve, quando serve. La nebbia e gli appunti rimangono sotto il tuo controllo.',
+        'Portalo al tavolo',
+        'Mostra solo ciò che serve, quando serve. La nebbia, le informazioni private e lo stato dei luoghi rimangono sotto il tuo controllo.',
       ],
     ],
     install:
@@ -188,10 +188,10 @@ export const content = {
         'Apri http://localhost:5173 nel browser e lascia il terminale aperto mentre giochi. Per avviarla di nuovo basta npm run dev nella stessa cartella. Questo avvio serve l’app dal computer; per installarla e riaprirla offline usa il percorso dal browser oppure la guida completa.',
       zipNote: 'ZIP dei sorgenti · Node.js necessario',
     },
-    projectLabel: 'COSTRUITO PER LA PROSSIMA SESSIONE',
-    projectHeading: 'Un piccolo progetto.\nUn mondo da condividere.',
+    projectLabel: 'COSTRUITO PER IL TUO MONDO',
+    projectHeading: 'Un piccolo progetto.\nUn mondo che resta.',
     projectBody:
-      'GitRealms è un progetto indipendente, gratuito e distribuito con licenza MIT. Puoi usarlo, studiarlo, modificarlo e contribuire a farlo crescere.',
+      'GitRealms è un progetto indipendente, gratuito e distribuito con licenza MIT. Puoi usarlo per costruire il tuo mondo, studiarlo, modificarlo e contribuire a farlo crescere. Include anche un server MCP sperimentale per collegare un assistente AI locale: l’AI cerca e prepara proposte, ma ogni modifica richiede la conferma del Master.',
     contribute: 'Contribuisci su GitHub',
     releases: 'Versioni e novità',
     report: 'Segnala un problema',
@@ -218,8 +218,12 @@ export const content = {
         'Come posso contribuire?',
         'Apri un’issue per un problema o una proposta, oppure invia una pull request. Le modifiche al codice passano da revisione e test automatici.',
       ],
+      [
+        'Posso collegare un assistente AI?',
+        'Sì, in via sperimentale. Il server MCP locale può cercare luoghi, NPC e fatti del mondo e preparare modifiche. I dati restano sul tuo computer e ogni proposta richiede la conferma del Master prima di essere applicata.',
+      ],
     ],
-    closing: 'La prossima avventura\ncomincia al vostro tavolo.',
+    closing: 'Il prossimo luogo\ncomincia al vostro tavolo.',
     footer: 'Per chi gioca insieme, dal vivo.',
     license: 'Licenza MIT',
     guide: 'Manuale e documentazione',
@@ -228,7 +232,7 @@ export const content = {
   en: {
     title: 'GitRealms — Your world. Around your table.',
     description:
-      'A free, open-source tabletop RPG companion. Maps on your TV, physical miniatures and fog controlled by the Game Master. Works offline, too.',
+      'A free, open-source interactive atlas for building a coherent fantasy world around the table. Maps on your TV, persistent places, physical miniatures and GM control. Works offline, too.',
     skip: 'Skip to content',
     nav: ['The table', 'How it works', 'Installation', 'The project', 'Database'],
     menu: 'Open menu',
@@ -236,16 +240,16 @@ export const content = {
     heading: 'Your world.',
     emphasis: 'Around your table.',
     intro:
-      'Bring your pen-and-paper campaign to life on a map, with real dice and miniatures. The GM guides exploration while everyone keeps playing around the same table.',
+      'Build a believable world, connect its places and people, and bring it to the table. The story changes the world while the GM and the group keep playing together.',
     open: 'Open GitRealms',
     source: 'Explore the code',
     note: 'Free. Open source. Works offline.',
-    purposeLabel: 'FROM PEN AND PAPER TO A WORLD TO EXPLORE',
-    purposeHeading: 'The atmosphere of Baldur’s Gate II.\nThe freedom of your table.',
+    purposeLabel: 'FROM PEN AND PAPER TO A LIVING WORLD',
+    purposeHeading: 'An atlas for your world.\nThe freedom of your table.',
     purposeBody:
-      'GitRealms grew out of a pen-and-paper campaign and a wish to give it a visual dimension inspired by exploration in Baldur’s Gate II: uncover the map a little at a time, open a door to see what lies beyond, and watch day turn into night.',
+      'GitRealms grew from a wish to give a GM-built world a visual dimension: cities, villages, temples, cemeteries and people that remain recognizable when players return. Add Pietrargine near Daggerford, mark a graveyard on the road and let the map grow with the story.',
     purposePrinciple:
-      'Roleplaying stays in your hands. The GM narrates, plays the characters and decides what to reveal; players roll real dice and move physical miniatures. The screen supports the session: rules, combat and choices are still handled by the people around the table.',
+      'Roleplaying stays in your hands. The GM narrates, plays the characters and decides what to reveal; players roll real dice and move physical miniatures. GitRealms keeps and shows the world at the table: it does not tell the story for you.',
     productLabel: 'THE GAME MASTER’S TABLE',
     productTitle: 'You tell the story. The world comes alive.',
     master: 'GM view',
@@ -264,19 +268,19 @@ export const content = {
       label: 'THE GM’S NOTEBOOK',
       heading: 'The context,\nright beside the map.',
       intro:
-        'Who is the innkeeper? What is in his pocket? Who does he know? Open a profile from a pin or the notebook and find the details without switching windows. Profiles, creation and editing use consistent wide drawers with actions always within reach, even on a laptop.',
+        'Who lives here? Who holds this role? What changed since the last visit? Open a profile from a pin or the world search and find the details without switching windows. Identities stay stable even when a character appears on several maps.',
       points: [
         [
           'One person, one profile',
           'Keep descriptions, portraits and optional stats together. Link the same profile to pins on different maps.',
         ],
         [
-          'Facts from your game',
-          'Use Current situation to record what actually happened, including details improvised at the table. Use Connections to find related people and places.',
+          'A coherent world',
+          'Mark someone as active, absent, dead or replaced. When Odran is gone, his grave and the person who took his place can remain connected.',
         ],
         [
           'Materials where you need them',
-          'Attach images and PDFs to a pin and show them to players from its profile. Notes stay private; share only the material you choose.',
+          'Attach images and PDFs to a place or person and show them to players from its profile. Notes stay private; share only the material you choose.',
         ],
       ],
       note: 'Profile · Current situation · Materials · Connections. Edit, then save: Cancel discards the draft.',
@@ -318,8 +322,8 @@ export const content = {
       ],
       legend: 'Choose a creature from the database or create a creature only on the map.',
     },
-    featureLabel: 'YOU DIRECT THE ADVENTURE',
-    featureHeading: 'One more screen.\nAll your imagination.',
+    featureLabel: 'YOU DIRECT THE WORLD',
+    featureHeading: 'One more screen.\nYour whole world.',
     features: [
       [
         'The table is real.',
@@ -330,24 +334,24 @@ export const content = {
         'Reveal or cover fog with a brush or polygon, whenever you need. Prepare doors, traps, encounters and notes in your own window. You decide what to share.',
       ],
       [
-        'You own the campaign.',
-        'Day and night maps, handouts and SVG animations. Local folders, external repositories and ZIP exports. Ready without a connection, too.',
+        'The world is yours.',
+        'Maps, places and profiles stay in your files. Add what the setting is missing, update the world’s current state and export everything. Ready without a connection, too.',
       ],
     ],
-    howLabel: 'FROM MAP TO ADVENTURE',
-    howHeading: 'Set the table.\nThen let the dice speak.',
+    howLabel: 'FROM PLACE TO TABLE',
+    howHeading: 'Build the world.\nThen let the dice speak.',
     steps: [
       [
-        'Open a campaign',
-        'Try the demo or create a new adventure and load your maps. Day and night variants are optional. Add pin groups NPCs, creatures, treasure and doors; Add area contains traps and spell areas.',
+        'Open your world',
+        'Try the demo or prepare your world maps. Add places, NPCs, creatures, treasure and doors; connect profiles to maps and let the GM update the situation when the story changes.',
       ],
       [
         'Connect the screen',
         'Open the Player window on your TV or projector. Adjust the grid and physical scale for your group’s miniatures.',
       ],
       [
-        'Run the session',
-        'Show what matters, when it matters. Fog and private notes remain under your control.',
+        'Bring it to the table',
+        'Show what matters, when it matters. Fog, private information and the state of each place remain under your control.',
       ],
     ],
     install:
@@ -409,10 +413,10 @@ export const content = {
         'Open http://localhost:5173 in your browser and leave the terminal open while you play. Next time, just run npm run dev in the same folder. This serves the app from your computer; to install it for offline use, follow the browser route or the full guide.',
       zipNote: 'Source code ZIP · Requires Node.js',
     },
-    projectLabel: 'BUILT FOR THE NEXT SESSION',
-    projectHeading: 'A small project.\nA world to share.',
+    projectLabel: 'BUILT FOR YOUR WORLD',
+    projectHeading: 'A small project.\nA world that stays.',
     projectBody:
-      'GitRealms is an independent, free project distributed under the MIT License. Use it, study it, modify it and help it grow.',
+      'GitRealms is an independent, free project distributed under the MIT License. Use it to build your world, study it, modify it and help it grow. It also includes an experimental MCP server for connecting a local AI assistant: the AI searches and prepares proposals, while every change still requires the GM’s confirmation.',
     contribute: 'Contribute on GitHub',
     releases: 'Releases and updates',
     report: 'Report an issue',
@@ -439,8 +443,12 @@ export const content = {
         'How can I contribute?',
         'Open an issue for a bug or idea, or submit a pull request. Code changes go through review and automated tests.',
       ],
+      [
+        'Can I connect an AI assistant?',
+        'Yes, experimentally. The local MCP server can search places, NPCs and world facts and prepare changes. Your data stays on your computer, and every proposal requires the GM’s confirmation before it is applied.',
+      ],
     ],
-    closing: 'Your next adventure\nbegins around your table.',
+    closing: 'The next place\nbegins around your table.',
     footer: 'For people who play together, in person.',
     license: 'MIT License',
     guide: 'Manual and documentation',

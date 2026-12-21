@@ -13,13 +13,13 @@ npm run dev
 
 Il sito viene generato come HTML statico in italiano e inglese. I contenuti sono in `src/content.ts`, la configurazione in `src/config.ts`, lo stile in `src/styles.css`. Usa il logo fantasy e le icone ufficiali provenienti dal repository software, conservati in `public/assets/`.
 
-La sezione Installazione distingue l’app pronta, installabile dal browser senza Node.js, dall’avvio locale dei sorgenti con Node.js e due comandi. Il download ZIP punta al tag `appRelease`, lo stesso della PWA pubblicata: aggiornando quel valore si aggiornano insieme app e collegamento ai sorgenti. Non è un installer desktop. La sezione introduttiva racconta l’origine del progetto e l’ispirazione visiva a Baldur’s Gate II, mantenendo la gestione del gioco al tavolo.
+La sezione Installazione distingue l’app pronta, installabile dal browser senza Node.js, dall’avvio locale dei sorgenti con Node.js e due comandi. Il download ZIP punta alla revisione `appRef` incorporata, normalmente un tag `appRelease` o un commit preciso: aggiornando quel valore si aggiornano insieme app e collegamento ai sorgenti. Non è un installer desktop. La sezione introduttiva racconta l’origine del progetto e l’ispirazione visiva a Baldur’s Gate II, mantenendo la gestione del gioco al tavolo.
 
 ## Pubblicazione
 
-Il workflow Website compila e testa il minisito, scarica la release software indicata da `appRelease`, la compila con base `/app/` e pubblica tutto su GitHub Pages. Il codice della PWA rimane nel suo repository. La PWA usa un service worker limitato a `/app/`, senza intercettare il minisito.
+Il workflow Website compila e testa il minisito, scarica la revisione software indicata da `appRef`, la compila con base `/app/` e pubblica tutto su GitHub Pages. Il codice della PWA rimane nel suo repository. La PWA usa un service worker limitato a `/app/`, senza intercettare il minisito.
 
-Per aggiornare l'app pubblicata, cambia `appRelease` in `src/config.ts` con un tag ufficiale esistente e apri una PR. Per aggiornare solo il sito, modifica i suoi contenuti: non occorre una nuova versione del software.
+Per aggiornare l'app pubblicata, cambia `appRef` in `src/config.ts` con un tag ufficiale esistente e apri una PR. Per aggiornare solo il sito, modifica i suoi contenuti: non occorre una nuova versione del software.
 
 In Settings → Pages, la sorgente deve essere **GitHub Actions**. Dopo il merge e i controlli superati, la pubblicazione su `main` è automatica.
 
@@ -43,7 +43,7 @@ Imposta un URL HTTPS in `donateUrl` per attivare il pulsante di sostegno. Finch�
 
 Il logo fantasy originale e le icone sono riutilizzati senza modificarli. L'icona `public/assets/icon-512.png` è disponibile anche per il profilo dell'organizzazione GitHub; l'avatar si aggiorna dalle impostazioni dell'organizzazione con un account owner.
 
-Gli screenshot sono acquisiti con GitRealms 0.4.1: mostrano la barra unica della mappa, il conteggio mappe, il toggle sole/luna e la scelta Poligono/Pennello per rivelare o coprire la nebbia. Gli strumenti Stanza non sono più presenti. Il menu laterale dà accesso al taccuino di campagna, alle immagini e alle animazioni. L’anteprima Taccuino mostra la scheda contestuale di un NPC, con fatti attuali e materiali collegati. La pubblicazione richiede che il tag `v0.4.1` sia già disponibile nel repository software.
+Gli screenshot sono acquisiti con GitRealms 0.4.2: mostrano la barra unica della mappa, il conteggio mappe, il toggle sole/luna e la scelta Poligono/Pennello per rivelare o coprire la nebbia. Gli strumenti Stanza non sono più presenti. Il menu laterale dà accesso al mondo, alle immagini e alle animazioni. L’anteprima Taccuino mostra la scheda contestuale di un NPC, con stato del mondo, fatti attuali e materiali collegati. La pubblicazione richiede che il tag `v0.4.2` sia già disponibile nel repository software.
 
 Gli screenshot mostrano le rovine di Valdombra: una mappa originale giorno/notte con dungeon, caverne e spazi all’aperto. Porte segrete, trappole, nebbia e appunti dimostrativi sono renderizzati dalla PWA reale. La console Master, il taccuino e il selettore delle creature hanno screenshot distinti in italiano e inglese. I nuovi menu Campagna/Database sono in alto; gli strumenti di mappa e i menu Aggiungi pin/Aggiungi area sono nella barra sinistra. Dietro lo schermo e i drawer condividono larghezza e tipografia. I pin usano simboli per atteggiamento e conservano i ritratti nelle schede. La homepage presenta schede condivise fra pin e mappe, fatti concreti e materiali immagini/PDF presentabili ai giocatori. La vista giocatori affianca metà dello screenshot diurno e metà di quello notturno tramite CSS: è un confronto delle varianti, non uno schermo diviso durante il gioco.
 
@@ -53,7 +53,7 @@ Le mappe sorgente storiche sono in `demo/maps/`; gli screenshot usano la demo ef
 
 [MIT](LICENSE). Campagne, mappe e materiali importati dagli utenti non fanno parte di questo repository.
 
-## Database e versione 0.4.1
+## Database e versione 0.4.2
 
 La versione dell’app è visibile accanto all’invito principale, nelle anteprime e nella sezione Progetto; tutti i valori e i link ai sorgenti derivano da `appRelease`.
 
