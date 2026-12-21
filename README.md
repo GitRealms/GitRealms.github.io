@@ -13,13 +13,13 @@ npm run dev
 
 Il sito viene generato come HTML statico in italiano e inglese. I contenuti sono in `src/content.ts`, la configurazione in `src/config.ts`, lo stile in `src/styles.css`. Usa il logo fantasy e le icone ufficiali provenienti dal repository software, conservati in `public/assets/`.
 
-La sezione Installazione distingue l’app pronta, installabile dal browser senza Node.js, dall’avvio locale dei sorgenti con Node.js e due comandi. Il download ZIP punta al tag `appRelease`, lo stesso della PWA pubblicata: aggiornando quel valore si aggiornano insieme app e collegamento ai sorgenti. Non è un installer desktop. La sezione introduttiva racconta l’origine del progetto e l’ispirazione visiva a Baldur’s Gate II, mantenendo la gestione del gioco al tavolo.
+La sezione Installazione distingue l’app pronta, installabile dal browser senza Node.js, dall’avvio locale dei sorgenti con Node.js e due comandi. Il download ZIP punta alla revisione `appRef` incorporata, normalmente un tag `appRelease`: aggiornando quel valore si aggiornano insieme app e collegamento ai sorgenti. Non è un installer desktop. La sezione introduttiva racconta l’origine del progetto e l’ispirazione visiva a Baldur’s Gate II, mantenendo la gestione del gioco al tavolo.
 
 ## Pubblicazione
 
 Il workflow Website compila e testa il minisito, scarica la release software indicata da `appRelease`, la compila con base `/app/` e pubblica tutto su GitHub Pages. Il codice della PWA rimane nel suo repository. La PWA usa un service worker limitato a `/app/`, senza intercettare il minisito.
 
-Per aggiornare l'app pubblicata, cambia `appRelease` in `src/config.ts` con un tag ufficiale esistente e apri una PR. Per aggiornare solo il sito, modifica i suoi contenuti: non occorre una nuova versione del software.
+Per aggiornare l'app pubblicata, cambia `appRef` in `src/config.ts` con un tag ufficiale esistente e apri una PR. Per aggiornare solo il sito, modifica i suoi contenuti: non occorre una nuova versione del software.
 
 In Settings → Pages, la sorgente deve essere **GitHub Actions**. Dopo il merge e i controlli superati, la pubblicazione su `main` è automatica.
 

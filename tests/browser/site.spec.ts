@@ -11,7 +11,7 @@ test('static Italian and English pages, keyboard view tabs and FAQ work', async 
   await expect(page.locator('#bestiary')).toContainText(
     'Incantesimi, trucchetti, oggetti e creature in un unico database da scaricare.',
   );
-  await expect(page.locator('.purpose')).toContainText('Baldur’s Gate II');
+  await expect(page.locator('.purpose')).toContainText('Un atlante per il tuo mondo.');
   await page.locator('#navigation a[href="#installation"]').click();
   await expect(page.locator('#installation h2')).toContainText('Non serve essere programmatori.');
   await expect(page.locator('#installation .recommended')).toBeVisible();
@@ -71,7 +71,7 @@ test('static Italian and English pages, keyboard view tabs and FAQ work', async 
     'src',
     '/assets/master-valdombra-en.jpg',
   );
-  await expect(page.locator('.purpose')).toContainText('Baldur’s Gate II');
+  await expect(page.locator('.purpose')).toContainText('An atlas for your world.');
   await expect(page.locator('#installation h2')).toContainText('No programming skills needed.');
   await page.locator('#notebook-tab').click();
   await expect(page.locator('#notebook-preview img')).toHaveAttribute(
