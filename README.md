@@ -43,7 +43,7 @@ Imposta un URL HTTPS in `donateUrl` per attivare il pulsante di sostegno. Finch�
 
 Il logo fantasy originale e le icone sono riutilizzati senza modificarli. L'icona `public/assets/icon-512.png` è disponibile anche per il profilo dell'organizzazione GitHub; l'avatar si aggiorna dalle impostazioni dell'organizzazione con un account owner.
 
-Gli screenshot sono acquisiti con GitRealms 0.3.1: mostrano la barra unica della mappa, il conteggio mappe, il toggle sole/luna e la scelta Poligono/Pennello per rivelare o coprire la nebbia. Gli strumenti Stanza non sono più presenti. Il menu laterale dà accesso al taccuino di campagna, alle immagini e alle animazioni. L’anteprima Taccuino mostra la scheda contestuale di un NPC, con fatti attuali e materiali collegati. La pubblicazione richiede che il tag `v0.4.0` sia già disponibile nel repository software.
+Gli screenshot sono acquisiti con GitRealms 0.4.1: mostrano la barra unica della mappa, il conteggio mappe, il toggle sole/luna e la scelta Poligono/Pennello per rivelare o coprire la nebbia. Gli strumenti Stanza non sono più presenti. Il menu laterale dà accesso al taccuino di campagna, alle immagini e alle animazioni. L’anteprima Taccuino mostra la scheda contestuale di un NPC, con fatti attuali e materiali collegati. La pubblicazione richiede che il tag `v0.4.1` sia già disponibile nel repository software.
 
 Gli screenshot mostrano le rovine di Valdombra: una mappa originale giorno/notte con dungeon, caverne e spazi all’aperto. Porte segrete, trappole, nebbia e appunti dimostrativi sono renderizzati dalla PWA reale. La console Master, il taccuino e il selettore delle creature hanno screenshot distinti in italiano e inglese. I nuovi menu Campagna/Database sono in alto; gli strumenti di mappa e i menu Aggiungi pin/Aggiungi area sono nella barra sinistra. Dietro lo schermo e i drawer condividono larghezza e tipografia. I pin usano simboli per atteggiamento e conservano i ritratti nelle schede. La homepage presenta schede condivise fra pin e mappe, fatti concreti e materiali immagini/PDF presentabili ai giocatori. La vista giocatori affianca metà dello screenshot diurno e metà di quello notturno tramite CSS: è un confronto delle varianti, non uno schermo diviso durante il gioco.
 
@@ -53,7 +53,7 @@ Le mappe sorgente storiche sono in `demo/maps/`; gli screenshot usano la demo ef
 
 [MIT](LICENSE). Campagne, mappe e materiali importati dagli utenti non fanno parte di questo repository.
 
-## Database e versione 0.4.0
+## Database e versione 0.4.1
 
 La versione dell’app è visibile accanto all’invito principale, nelle anteprime e nella sezione Progetto; tutti i valori e i link ai sorgenti derivano da `appRelease`.
 
