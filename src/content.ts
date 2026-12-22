@@ -99,6 +99,8 @@ export const content = {
     },
     featureLabel: 'LA REGIA RESTA A TE',
     featureHeading: 'Uno schermo in più.\nTutto il vostro mondo.',
+    featureIntro:
+      'GitRealms aggiunge una superficie condivisa alla vostra partita senza sostituire ciò che succede al tavolo. Il Master prepara e decide cosa mostrare; il gruppo resta davanti alla mappa, con dadi e miniature reali.',
     features: [
       [
         'Il tavolo è reale.',
@@ -155,6 +157,10 @@ export const content = {
           'Prepara la tua partita',
           'Apri l’app dalla sua icona e carica la campagna. Prima di giocare senza rete, riaprila offline sullo stesso computer per verificare che sia tutto pronto.',
         ],
+        [
+          'Apri GitRealms',
+          'Entra nell’app e porta la finestra Player sulla TV o sul proiettore. Da qui il vostro tavolo è pronto per giocare.',
+        ],
       ],
       browserNote:
         'La prima apertura richiede Internet. Poi l’app e la campagna già caricata possono funzionare offline. Per lavorare direttamente con le cartelle, usa un browser desktop compatibile e concedi l’accesso quando richiesto. Conserva una copia su disco o uno ZIP della campagna.',
@@ -197,7 +203,7 @@ export const content = {
     projectBody:
       'GitRealms è un progetto indipendente, gratuito e distribuito con licenza MIT. Puoi usarlo per costruire il tuo mondo, studiarlo, modificarlo e contribuire a farlo crescere. Include anche un server MCP sperimentale per collegare un assistente AI locale: l’AI cerca e prepara proposte, ma ogni modifica richiede la conferma del Master.',
     contribute: 'Contribuisci su GitHub',
-    releases: 'Versioni e novità',
+    releases: '',
     report: 'Segnala un problema',
     donate: 'Offrimi una birra',
     faqHeading: 'Prima di tirare iniziativa.',
@@ -231,7 +237,6 @@ export const content = {
     footer: 'Per chi gioca insieme, dal vivo.',
     license: 'Licenza MIT',
     guide: 'Manuale e documentazione',
-    releaseLabel: 'Versione attuale',
   },
   en: {
     title: 'GitRealms — Your world. Around your table.',
@@ -328,6 +333,8 @@ export const content = {
     },
     featureLabel: 'YOU DIRECT THE WORLD',
     featureHeading: 'One more screen.\nYour whole world.',
+    featureIntro:
+      'GitRealms adds a shared surface to your game without replacing what happens at the table. The GM prepares and decides what to show; the group stays together with real dice, miniatures and a visible map.',
     features: [
       [
         'The table is real.',
@@ -384,6 +391,10 @@ export const content = {
           'Prepare your session',
           'Launch it from its icon and load your campaign. Before playing without a connection, reopen it offline on the same computer to check everything is ready.',
         ],
+        [
+          'Open GitRealms',
+          'Enter the app and move the Player window to your TV or projector. Your table is ready to play.',
+        ],
       ],
       browserNote:
         'The first visit needs Internet. After that, the app and previously loaded campaign can work offline. For direct folder access, use a compatible desktop browser and grant access when prompted. Keep a disk copy or ZIP backup of your campaign.',
@@ -426,7 +437,7 @@ export const content = {
     projectBody:
       'GitRealms is an independent, free project distributed under the MIT License. Use it to build your world, study it, modify it and help it grow. It also includes an experimental MCP server for connecting a local AI assistant: the AI searches and prepares proposals, while every change still requires the GM’s confirmation.',
     contribute: 'Contribute on GitHub',
-    releases: 'Releases and updates',
+    releases: '',
     report: 'Report an issue',
     donate: 'Buy me a beer',
     faqHeading: 'Before you roll initiative.',
@@ -460,6 +471,5 @@ export const content = {
     footer: 'For people who play together, in person.',
     license: 'MIT License',
     guide: 'Manual and documentation',
-    releaseLabel: 'Current version',
   },
 } as const;

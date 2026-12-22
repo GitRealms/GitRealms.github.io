@@ -203,7 +203,7 @@ try {
   await notebook('en');
   await bestiary('en');
   expect(errors).toEqual([]);
-  console.log(`Captured GitRealms ${site.appRelease} and exported the bundled demo in ${output}`);
+  console.log(`Captured GitRealms demo and exported it in ${output}`);
 } finally {
   await browser.close();
 }
