@@ -15,7 +15,7 @@ test('static Italian and English pages, keyboard view tabs and FAQ work', async 
   await page.locator('#navigation a[href="#installation"]').click();
   await expect(page.locator('#installation h2')).toContainText('Non serve essere programmatori.');
   await expect(page.locator('#installation .recommended')).toBeVisible();
-  await expect(page.locator('.recommended a.button')).toHaveAttribute('href', '/app/');
+  await expect(page.locator('.recommended a.button')).toHaveAttribute('href', site.appPath);
   await expect(page.locator('#master-preview')).toBeVisible();
   await expect(page.locator('#master-preview img')).toHaveJSProperty('naturalHeight', 900);
   await expect(page.locator('#master-preview img')).toHaveAttribute(
@@ -83,7 +83,7 @@ test('static Italian and English pages, keyboard view tabs and FAQ work', async 
   await page.locator('#player-tab').click();
   await expect(page.locator('.day-label')).toHaveText('Day');
   await expect(page.locator('.night-label')).toHaveText('Night');
-  await expect(page.locator('a.button.primary').first()).toHaveAttribute('href', '/app/');
+  await expect(page.locator('a.button.primary').first()).toHaveAttribute('href', site.appPath);
   await expect(page.locator('.product-frame img').first()).toHaveJSProperty('naturalWidth', 1600);
   await page.screenshot({ path: 'test-results/site-desktop.png', fullPage: true });
   expect(errors).toEqual([]);
@@ -140,45 +140,6 @@ test('the website remains readable with JavaScript disabled', async ({ browser }
   await expect(page.locator('.release-badge')).toContainText(site.appRelease);
   await expect(page.locator('.faq summary').first()).toBeVisible();
   await context.close();
-});
-
-test('embedded PWA loads its assets under /app and its offline cache leaves the website intact', async ({
-  page,
-  context,
-}) => {
-  await page.goto('/app/');
-  await expect(page.locator('#app-version')).toHaveText(site.appRelease);
-  await page.locator('#welcome [data-action=demo]').click();
-  await expect(page.locator('#save-status')).toContainText('Backup locale del browser');
-  await page.evaluate(async () => {
-    await navigator.serviceWorker.ready;
-  });
-  await page.reload();
-  await expect(page.locator('#app-version')).toHaveText(site.appRelease);
-  const scope = await page.evaluate(
-    async () => (await navigator.serviceWorker.getRegistration())?.scope,
-  );
-  expect(scope).toBe('http://localhost:4175/app/');
-  await context.setOffline(true);
-  await page.reload();
-  await expect(page.locator('#app-version')).toHaveText(site.appRelease);
-  await page.locator('.rail [data-action=journal]').click();
-  await page.locator('[data-journal-row="demo-bram"]').click();
-  await expect(page.locator('#journal-name')).toHaveText('Bram, l’oste');
-  await page.locator('[data-journal-tab=situation]').click();
-  await expect(page.locator('[data-journal-fact]').first()).toHaveValue(
-    'Ha una chiave d’ottone nella tasca interna del gilet.',
-  );
-  await page.locator('[data-journal-tab=materials]').click();
-  await expect(page.locator('.journal-material img')).toHaveJSProperty('naturalWidth', 600);
-  await context.setOffline(false);
-  await page.goto('/en/');
-  await expect(page.locator('h1')).toContainText('Your world.');
-  await expect(page.locator('#master-preview img')).toHaveAttribute(
-    'src',
-    '/assets/master-valdombra-en.jpg',
-  );
-  expect(await page.evaluate(() => navigator.serviceWorker.controller)).toBeNull();
 });
 
 test('bestiary downloads directly as a portable JSON without navigating away or requiring GitHub', async ({
