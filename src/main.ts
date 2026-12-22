@@ -43,3 +43,22 @@ for (const tab of tabs) {
     next.focus();
   });
 }
+
+const parallaxItems = [...document.querySelectorAll<HTMLElement>('[data-parallax]')];
+for (const image of document.querySelectorAll<HTMLImageElement>('.bestiary-portraits img'))
+  image.loading = 'eager';
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+let parallaxFrame = 0;
+const updateParallax = () => {
+  parallaxFrame = 0;
+  if (reducedMotion.matches || window.innerWidth < 760) return;
+  const offset = Math.min(window.scrollY * -0.08, 36);
+  for (const item of parallaxItems) item.style.transform = `translate3d(0, ${offset}px, 0)`;
+};
+const requestParallax = () => {
+  if (!parallaxFrame) parallaxFrame = requestAnimationFrame(updateParallax);
+};
+window.addEventListener('scroll', requestParallax, { passive: true });
+window.addEventListener('resize', requestParallax, { passive: true });
+reducedMotion.addEventListener('change', requestParallax);
+requestParallax();

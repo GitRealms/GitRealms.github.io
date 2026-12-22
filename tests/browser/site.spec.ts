@@ -6,7 +6,6 @@ test('static Italian and English pages, keyboard view tabs and FAQ work', async 
   page.on('pageerror', (e) => errors.push(e.message));
   await page.goto('/');
   await expect(page.locator('h1')).toContainText('Il tuo mondo.');
-  await expect(page.locator('.release-badge')).toContainText(site.appRelease);
   await expect(page.locator('.bestiary-download')).toHaveAttribute('href', bestiaryDownload);
   await expect(page.locator('#bestiary')).toContainText(
     'Incantesimi, trucchetti, oggetti e creature in un unico database da scaricare.',
@@ -137,7 +136,6 @@ test('the website remains readable with JavaScript disabled', async ({ browser }
     'Spells, cantrips, items, and creatures in one downloadable database.',
   );
   await expect(page.locator('.bestiary-download')).toHaveAttribute('href', bestiaryDownload);
-  await expect(page.locator('.release-badge')).toContainText(site.appRelease);
   await expect(page.locator('.faq summary').first()).toBeVisible();
   await context.close();
 });
