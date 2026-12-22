@@ -12,7 +12,7 @@ test('both languages have static content, matching SEO links and a real app entr
     assert.ok(html.includes(content[language].heading));
     assert.ok(html.includes('hreflang="it"'));
     assert.ok(html.includes('hreflang="en"'));
-    assert.ok(html.includes('href="/app/"'));
+    assert.ok(html.includes(`href="${site.appPath}"`));
     assert.equal(html.includes('href="#"'), false);
     assert.ok(html.includes(site.repository));
     assert.ok(html.includes(`/assets/master-valdombra-${language}.jpg`));
@@ -27,10 +27,10 @@ test('donations appear only when configured and privacy remains specific to camp
   assert.ok(html.includes('licenza MIT'));
 });
 
-test('current release and bestiary coverage remain consistent in both static languages', () => {
+test('latest app link and bestiary coverage remain consistent in both static languages', () => {
   for (const language of ['it', 'en'] as const) {
     const html = renderDocument(language);
-    assert.ok(html.includes(`href="${site.repository}/releases/tag/${site.appRelease}"`));
+    assert.ok(html.includes(`href="${site.repository}/releases"`));
     assert.ok(html.includes(`href="${bestiaryDownload}"`));
     assert.ok(html.includes('href="#database">Database</a>'));
     assert.ok(html.includes(`href="${site.bestiary}/tree/main/collections"`));

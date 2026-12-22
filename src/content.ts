@@ -121,6 +121,10 @@ export const content = {
         'Prova la demo oppure prepara le mappe del tuo mondo. Aggiungi luoghi, NPC, creature, tesori e porte; collega le schede alle mappe e lascia che il Master aggiorni la situazione quando la storia cambia.',
       ],
       [
+        'Segui una prima sessione',
+        'Dall’app scegli Prima sessione guidata: in pochi minuti esplori una scena originale, consulti un elemento collegato al database, apri gli appunti privati del Master e mostri un materiale alla TV senza condividere i segreti.',
+      ],
+      [
         'Collega lo schermo',
         'Apri la finestra Player e portala sulla TV o sul proiettore. Regola griglia e scala per le miniature del tuo gruppo.',
       ],
@@ -344,6 +348,10 @@ export const content = {
       [
         'Open your world',
         'Try the demo or prepare your world maps. Add places, NPCs, creatures, treasure and doors; connect profiles to maps and let the GM update the situation when the story changes.',
+      ],
+      [
+        'Follow a first session',
+        'Choose First session guide in the app: in a few minutes you explore an original scene, inspect a database-linked element, open the GM’s private notes and show one handout on the TV without sharing secrets.',
       ],
       [
         'Connect the screen',
