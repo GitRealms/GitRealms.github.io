@@ -5,9 +5,9 @@ export const site = {
   databaseFile: 'DND-Database.json',
   organization: 'https://github.com/GitRealms',
   appPath: '/app/',
-  appRelease: 'v0.4.2',
-  // Exact MCP-enabled app revision; replace with the merge commit or release tag after merge.
-  appRef: '09e79110734eb40664c705700a8b085ae923bd6d',
+  appRelease: 'v0.5.1',
+  // Pin the embedded app to the 0.5.1 merge commit until the release tag is published.
+  appRef: '82cf8c3c42249fe76d393dd382b8c6b1b98d5d3d',
   donateUrl: 'https://ko-fi.com/gitrealms',
 } as const;
 export type Language = 'it' | 'en';

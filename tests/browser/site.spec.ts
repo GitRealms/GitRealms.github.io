@@ -149,7 +149,7 @@ test('embedded PWA loads its assets under /app and its offline cache leaves the 
   await page.goto('/app/');
   await expect(page.locator('#app-version')).toHaveText(site.appRelease);
   await page.locator('#welcome [data-action=demo]').click();
-  await expect(page.locator('#save-status')).toContainText('Salvato nel browser');
+  await expect(page.locator('#save-status')).toContainText('Backup locale del browser');
   await page.evaluate(async () => {
     await navigator.serviceWorker.ready;
   });
